@@ -11,6 +11,9 @@ h1 { font-size: 1.35rem; margin: 0; color: var(--marca); } h2 { font-size: 1.25r
 .nota { color: var(--tinta2); font-size: .87rem; } p { margin: 0 0 .5rem; }
 .marca { display: inline-block; font-size: .78rem; padding: 0 .45rem; border-radius: 4px; background: var(--aviso); color: var(--aviso-t); }
 #estado[data-viejo] { background: var(--aviso); color: var(--aviso-t); padding: 0 .5rem; border-radius: 4px; }
+.mayor { background: var(--panel); border: 1px solid var(--linea); border-left: 5px solid var(--acento); border-radius: 12px; padding: .9rem 1.15rem; margin: 0 0 1.1rem; }
+.mayor .rotulo { font-size: .8rem; font-weight: 600; color: var(--acento); } .mayor .valores { margin: .5rem 0; } .mayor p { margin: 0 0 .35rem; } .mayor details { margin: 0 0 .5rem; }
+.reportes { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; margin: 0 0 .5rem; padding: 0; font-size: .9rem; }
 .serie { display: inline-block; font-size: .78rem; font-weight: 400; padding: 0 .45rem; border-radius: 4px; background: var(--suave); color: var(--marca); border: 1px solid var(--linea); }
 .lista .titular strong { display: inline; } .dia > summary { font-weight: 600; background: var(--suave); border-bottom: 1px solid var(--linea); }
 .pestanas { display: flex; flex-wrap: wrap; gap: .35rem; margin: .9rem 0 1rem; }
@@ -46,7 +49,7 @@ summary { cursor: pointer; } details { margin: 1rem 0 0; } .lateral details { ma
 footer { margin: 2rem 0; }
 @media (min-width: 900px) { .doble { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 1.1rem; align-items: start; }
   .js .lateral { position: sticky; top: .75rem; max-height: calc(100vh - 1.5rem); overflow-y: auto; } }
-@media (max-width: 899px) { .ancho { padding: 0 .8rem; } .js .volver { display: inline-block; } .js .doble[data-detalle] .lateral, .js .doble:not([data-detalle]) .detalles { display: none; } .ficha, .noticias { padding: .9rem; } .ficha { margin-top: 0; } .detalles .ficha + .ficha { margin-top: 1rem; } }
+@media (max-width: 899px) { .js section:has(.doble[data-detalle]) .mayor { display: none; } .ancho { padding: 0 .8rem; } .js .volver { display: inline-block; } .js .doble[data-detalle] .lateral, .js .doble:not([data-detalle]) .detalles { display: none; } .ficha, .noticias { padding: .9rem; } .ficha { margin-top: 0; } .detalles .ficha + .ficha { margin-top: 1rem; } }
 @media print { .pestanas, .paises, .volver { display: none; } }
 </style></head><body><header>
   <div class="ancho">
@@ -298,6 +301,99 @@ footer { margin: 2rem 0; }
       <strong>21 emergencias</strong>
       en Tumbes, con reportes del 29/11/2026 al 28/12/2026. Se agrupan por la fecha de su último reporte; dentro de cada fecha, primero las de más personas afectadas.
     </p>
+    <aside class="mayor" aria-label="Emergencia con mayor afectación">
+      <div class="rotulo">Emergencia con mayor afectación</div>
+      <h2>Lluvias intensas – departamento de Tumbes</h2>
+      <p class="nota">
+        Sucesos desde el 27/10/2026
+         
+      </p>
+      <div class="valores">
+        <div>
+          <b>356</b>
+          Personas damnificadas
+        </div>
+        <div>
+          <b>2,019</b>
+          Personas afectadas
+        </div>
+        <div>
+          <b>3</b>
+          Viviendas destruidas
+        </div>
+        <div>
+          <b>126</b>
+          Viviendas inhabitables
+        </div>
+        <div>
+          <b>854</b>
+          Viviendas afectadas
+        </div>
+      </div>
+      <p class="nota">Datos al 08/12/2026, según el reporte N.° 17870.</p>
+      <p>
+        <strong>Sus 24 reportes</strong>
+      </p>
+      <ul class="reportes">
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870</a> del 26/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17863-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-30.pdf" rel="noopener noreferrer">N.° 17863</a> del 26/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17522-16DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-29.pdf" rel="noopener noreferrer">N.° 17522</a> del 16/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17303-12DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-28.pdf" rel="noopener noreferrer">N.° 17303</a> del 12/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17260-11DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-27.pdf" rel="noopener noreferrer">N.° 17260</a> del 11/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17137-8DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-26.pdf" rel="noopener noreferrer">N.° 17137</a> del 08/12/2026
+        </li>
+      </ul>
+      <details>
+        <summary>Ver los 18 anteriores</summary>
+        <ul class="reportes">
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17116-8DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-25.pdf" rel="noopener noreferrer">N.° 17116</a> del 08/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17004-6DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-24.pdf" rel="noopener noreferrer">N.° 17004</a> del 06/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-77004-6DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-24.pdf" rel="noopener noreferrer">N.° 77004</a> del 06/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17000-5DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-23.pdf" rel="noopener noreferrer">N.° 17000</a> del 05/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15609-7NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-13.pdf" rel="noopener noreferrer">N.° 15609</a> del 07/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15604-7NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-12.pdf" rel="noopener noreferrer">N.° 15604</a> del 07/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15569-6NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-11.pdf" rel="noopener noreferrer">N.° 15569</a> del 06/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15565-6NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-10.pdf" rel="noopener noreferrer">N.° 15565</a> del 06/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15545-5NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-9.pdf" rel="noopener noreferrer">N.° 15545</a> del 05/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15535-5NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-8.pdf" rel="noopener noreferrer">N.° 15535</a> del 05/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15503-5NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-7.pdf" rel="noopener noreferrer">N.° 15503</a> del 05/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15446-3NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES6-1.pdf" rel="noopener noreferrer">N.° 15446</a> del 03/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15407-3NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES5.pdf" rel="noopener noreferrer">N.° 15407</a> del 03/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15400-3NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES4.pdf" rel="noopener noreferrer">N.° 15400</a> del 03/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15395-3NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES3.pdf" rel="noopener noreferrer">N.° 15395</a> del 03/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15382-2NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES2.pdf" rel="noopener noreferrer">N.° 15382</a> del 02/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15366-2NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES1.pdf" rel="noopener noreferrer">N.° 15366</a> del 02/11/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-PRELIMINAR-N.%C2%BA-1106-2NOV2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES.pdf" rel="noopener noreferrer">N.° 1106</a> del 02/11/2026
+          </li>
+        </ul>
+      </details>
+      <p>
+        <a href="#e1">Ver su ficha y evolución</a>
+      </p>
+      <p class="nota">Es la que tiene más personas damnificadas y afectadas en su último reporte con cifras, entre las emergencias del periodo. Cambia sola cuando otra la supera.</p>
+    </aside>
     <div class="doble">
       <div class="lateral panel">
         <details class="dia" open>
@@ -3013,6 +3109,67 @@ footer { margin: 2rem 0; }
       <strong>56 emergencias</strong>
       en Piura, con reportes del 29/11/2026 al 28/12/2026. Se agrupan por la fecha de su último reporte; dentro de cada fecha, primero las de más personas afectadas.
     </p>
+    <aside class="mayor" aria-label="Emergencia con mayor afectación">
+      <div class="rotulo">Emergencia con mayor afectación</div>
+      <h2>Lluvias intensas – Castilla</h2>
+      <p class="nota">
+        Sucesos desde el 26/11/2026
+         
+      </p>
+      <div class="valores">
+        <div>
+          <b>43</b>
+          Personas damnificadas
+        </div>
+        <div>
+          <b>2,914</b>
+          Personas afectadas
+        </div>
+        <div>
+          <b>9</b>
+          Viviendas inhabitables
+        </div>
+        <div>
+          <b>796</b>
+          Viviendas afectadas
+        </div>
+      </div>
+      <p class="nota">Datos al 19/12/2026, según el reporte N.° 17909.</p>
+      <p>
+        <strong>Sus 10 reportes</strong>
+      </p>
+      <ul class="reportes">
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17909-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-10.pdf" rel="noopener noreferrer">N.° 17909</a> del 27/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17872-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-9.pdf" rel="noopener noreferrer">N.° 17872</a> del 26/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17766-23DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-8.pdf" rel="noopener noreferrer">N.° 17766</a> del 23/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17764-23DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-7.pdf" rel="noopener noreferrer">N.° 17764</a> del 23/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17647-20DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-6.pdf" rel="noopener noreferrer">N.° 17647</a> del 20/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17625-19DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-5.pdf" rel="noopener noreferrer">N.° 17625</a> del 19/12/2026
+        </li>
+      </ul>
+      <details>
+        <summary>Ver los 4 anteriores</summary>
+        <ul class="reportes">
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17614-19DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-4-1.pdf" rel="noopener noreferrer">N.° 17614</a> del 19/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17609-19DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-3.pdf" rel="noopener noreferrer">N.° 17609</a> del 19/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17589-18DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-2.pdf" rel="noopener noreferrer">N.° 17589</a> del 18/12/2026
+          </li>
+          <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17454-15DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-1.pdf" rel="noopener noreferrer">N.° 17454</a> del 15/12/2026
+          </li>
+        </ul>
+      </details>
+      <p>
+        <a href="#e80">Ver su ficha y evolución</a>
+      </p>
+      <p class="nota">Es la que tiene más personas damnificadas y afectadas en su último reporte con cifras, entre las emergencias del periodo. Cambia sola cuando otra la supera.</p>
+    </aside>
     <div class="doble">
       <div class="lateral panel">
         <details class="dia" open>
@@ -7929,6 +8086,44 @@ footer { margin: 2rem 0; }
       <strong>10 emergencias</strong>
       en Lambayeque, con reportes del 29/11/2026 al 28/12/2026. Se agrupan por la fecha de su último reporte; dentro de cada fecha, primero las de más personas afectadas.
     </p>
+    <aside class="mayor" aria-label="Emergencia con mayor afectación">
+      <div class="rotulo">Emergencia con mayor afectación</div>
+      <h2>Lluvias intensas – Olmos</h2>
+      <p class="nota">
+        Sucesos desde el 06/12/2026
+         
+      </p>
+      <div class="valores">
+        <div>
+          <b>105</b>
+          Personas damnificadas
+        </div>
+        <div>
+          <b>1,470</b>
+          Personas afectadas
+        </div>
+        <div>
+          <b>40</b>
+          Viviendas inhabitables
+        </div>
+        <div>
+          <b>556</b>
+          Viviendas afectadas
+        </div>
+      </div>
+      <p class="nota">Datos al 17/12/2026, según el reporte N.° 17550.</p>
+      <p>
+        <strong>Su reporte</strong>
+      </p>
+      <ul class="reportes">
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17550-17DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-OLMOS-LAMBAYEQUE-2.pdf" rel="noopener noreferrer">N.° 17550</a> del 17/12/2026
+        </li>
+      </ul>
+      <p>
+        <a href="#e106">Ver su ficha y evolución</a>
+      </p>
+      <p class="nota">Es la que tiene más personas damnificadas y afectadas en su último reporte con cifras, entre las emergencias del periodo. Cambia sola cuando otra la supera.</p>
+    </aside>
     <div class="doble">
       <div class="lateral panel">
         <details class="dia" open>
@@ -8550,6 +8745,36 @@ footer { margin: 2rem 0; }
       <strong>39 emergencias</strong>
       en Lima, con reportes del 29/11/2026 al 28/12/2026. Se agrupan por la fecha de su último reporte; dentro de cada fecha, primero las de más personas afectadas.
     </p>
+    <aside class="mayor" aria-label="Emergencia con mayor afectación">
+      <div class="rotulo">Emergencia con mayor afectación</div>
+      <h2>Oleaje anómalo – Caleta De Carquín</h2>
+      <p class="nota">
+        Ocurrido el 24/11/2026
+         
+      </p>
+      <div class="valores">
+        <div>
+          <b>24</b>
+          Personas afectadas
+        </div>
+        <div>
+          <b>8</b>
+          Viviendas afectadas
+        </div>
+      </div>
+      <p class="nota">Datos al 30/11/2026, según el reporte N.° 17803.</p>
+      <p>
+        <strong>Su reporte</strong>
+      </p>
+      <ul class="reportes">
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17803-24DIC2026-OLEAJE-ANOMALO-EN-EL-DISTRITO-DE-CALETA-DE-CARQUIN-LIMA-4.pdf" rel="noopener noreferrer">N.° 17803</a> del 24/12/2026
+        </li>
+      </ul>
+      <p>
+        <a href="#e127">Ver su ficha y evolución</a>
+      </p>
+      <p class="nota">Es la que tiene más personas damnificadas y afectadas en su último reporte con cifras, entre las emergencias del periodo. Cambia sola cuando otra la supera.</p>
+    </aside>
     <div class="doble">
       <div class="lateral panel">
         <details class="dia" open>
@@ -11066,6 +11291,50 @@ footer { margin: 2rem 0; }
       <strong>10 emergencias</strong>
       en La Libertad, con reportes del 29/11/2026 al 28/12/2026. Se agrupan por la fecha de su último reporte; dentro de cada fecha, primero las de más personas afectadas.
     </p>
+    <aside class="mayor" aria-label="Emergencia con mayor afectación">
+      <div class="rotulo">Emergencia con mayor afectación</div>
+      <h2>Lluvias intensas – Chicama</h2>
+      <p class="nota">
+        Ocurrido el 27/12/2026
+         
+      </p>
+      <div class="valores">
+        <div>
+          <b>207</b>
+          Personas damnificadas
+        </div>
+        <div>
+          <b>179</b>
+          Personas afectadas
+        </div>
+        <div>
+          <b>90</b>
+          Viviendas con daños (sin precisar)
+        </div>
+      </div>
+      <p class="nota">Datos al 28/12/2026, según el reporte N.° 17918.</p>
+      <p>
+        <strong>Sus 6 reportes</strong>
+      </p>
+      <ul class="reportes">
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17918-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD-5.pdf" rel="noopener noreferrer">N.° 17918</a> del 28/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17917-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD-4.pdf" rel="noopener noreferrer">N.° 17917</a> del 28/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17910-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD-3.pdf" rel="noopener noreferrer">N.° 17910</a> del 27/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17895-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD-2.pdf" rel="noopener noreferrer">N.° 17895</a> del 27/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17889-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD-1.pdf" rel="noopener noreferrer">N.° 17889</a> del 27/12/2026
+        </li>
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-PRELIMINAR-N.o-1270-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD.pdf" rel="noopener noreferrer">N.° 1270</a> del 27/12/2026
+        </li>
+      </ul>
+      <p>
+        <a href="#e310">Ver su ficha y evolución</a>
+      </p>
+      <p class="nota">Es la que tiene más personas damnificadas y afectadas en su último reporte con cifras, entre las emergencias del periodo. Cambia sola cuando otra la supera.</p>
+    </aside>
     <div class="doble">
       <div class="lateral panel">
         <details class="dia" open>
