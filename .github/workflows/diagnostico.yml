@@ -1,0 +1,21 @@
+# Diagnóstico: ¿responde INDECI a los servidores de GitHub? Solo consulta tres páginas.
+name: Diagnostico de conexion
+on:
+  push:
+    branches: [prueba-nube]
+permissions: {}
+jobs:
+  conectar:
+    runs-on: ${{ matrix.equipo }}
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        equipo: [ubuntu-24.04, ubuntu-22.04, windows-2022, windows-2025, macos-15]
+    steps:
+      - shell: bash
+        run: |
+          for u in https://portal.indeci.gob.pe/emergencias/ http://portal.indeci.gob.pe/ https://www.gob.pe/institucion/indeci/noticias; do
+            r=$(curl -sS -o /dev/null --http1.1 -A 'INDECI-MONITOR/0.1 (uso local)' --connect-timeout 20 -m 40 -w 'codigo=%{http_code} conexion=%{time_connect}s total=%{time_total}s' "$u" 2>&1 || true)
+            echo "- $u: $r" | tr '\n' ' ' | tee -a "$GITHUB_STEP_SUMMARY"; echo | tee -a "$GITHUB_STEP_SUMMARY"
+          done
