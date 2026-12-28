@@ -1,0 +1,37 @@
+# Prueba: ¿puede GitHub consultar INDECI y las noticias? Solo se ejecuta en la rama
+# "prueba-nube". No publica la página: sus permisos son de solo lectura.
+name: Prueba en la nube
+on:
+  push:
+    branches: [prueba-nube]
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [indeci, noticias]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Instalar paquetes de R
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libpoppler-cpp-dev
+          Rscript -e 'p <- c("DBI","RSQLite","digest","httr2","jsonlite","rvest","xml2","stringr","stringi","pdftools","htmltools","openssl","ps","shiny","bslib","DT","ggplot2"); install.packages(p, Ncpus = 4); stopifnot(all(p %in% rownames(installed.packages())))'
+      - name: Probar
+        run: Rscript prueba_nube.R . resultado ${{ matrix.parte }}
+      - name: Mostrar informe
+        if: always()
+        run: cat resultado/informe.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resultado-${{ matrix.parte }}
+          path: resultado
+          retention-days: 7
