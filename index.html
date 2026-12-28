@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'sha256-mbm2ZnF4CChZ2qifX6HRWYpbIIc1BzBzYDYgU+E/BcE='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Monitor de emergencias</title><style>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'sha256-iO8mQLfFMzIn3YHml/uDy7EACWIm4cCuR81B4a5NFPg='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Monitor de emergencias</title><style>
 :root { color-scheme: light dark; --fondo:#f6f7f9; --panel:#fff; --suave:#eef2f8; --tinta:#1d2433; --tinta2:#4a5568; --linea:#dde2ea; --acento:#2a5fb0; --marca:#1f3864; --aviso:#fff0c2; --aviso-t:#6b4a00; }
 @media (prefers-color-scheme: dark) { :root { --fondo:#101318; --panel:#191d24; --suave:#242b36; --tinta:#eef1f6; --tinta2:#aab4c3; --linea:#303845; --acento:#86b0f2; --marca:#c9dafa; --aviso:#4a3a10; --aviso-t:#ffe3a0; } }
 * { box-sizing: border-box; }
@@ -13,6 +13,9 @@ h1 { font-size: 1.35rem; margin: 0; color: var(--marca); } h2 { font-size: 1.25r
 #estado[data-viejo] { background: var(--aviso); color: var(--aviso-t); padding: 0 .5rem; border-radius: 4px; }
 .pestanas { display: flex; flex-wrap: wrap; gap: .35rem; margin: .9rem 0 1rem; }
 .pestanas a { padding: .4rem .85rem; border-radius: 8px; text-decoration: none; color: var(--tinta2); background: var(--suave); }
+.paises { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin: 0 0 1rem; border-bottom: 1px solid var(--linea); }
+.paises a { padding: .45rem .1rem; margin-bottom: -1px; border-bottom: 3px solid transparent; font-size: 1.08rem; font-weight: 600; text-decoration: none; color: var(--tinta2); }
+.paises a[aria-current] { color: var(--acento); border-bottom-color: var(--acento); } .dias a { padding: .25rem .65rem; font-size: .9rem; }
 .pestanas a[aria-current] { background: var(--acento); color: var(--panel); font-weight: 600; }
 .js [data-vista][hidden] { display: none; }
 .lista { list-style: none; margin: 0; padding: 0; }
@@ -42,11 +45,11 @@ footer { margin: 2rem 0; }
 @media (min-width: 900px) { .doble { display: grid; grid-template-columns: 340px minmax(0, 1fr); gap: 1.1rem; align-items: start; }
   .js .lateral { position: sticky; top: .75rem; max-height: calc(100vh - 1.5rem); overflow-y: auto; } }
 @media (max-width: 899px) { .ancho { padding: 0 .8rem; } .js .volver { display: inline-block; } .js .doble[data-detalle] .lateral, .js .doble:not([data-detalle]) .detalles { display: none; } .ficha, .noticias { padding: .9rem; } .ficha { margin-top: 0; } .detalles .ficha + .ficha { margin-top: 1rem; } }
-@media print { .pestanas, .volver { display: none; } }
+@media print { .pestanas, .paises, .volver { display: none; } }
 </style></head><body><header>
   <div class="ancho">
     <h1>Monitor de emergencias</h1>
-    <span id="estado" class="nota" data-hora="2026-12-28T07:38:33-05:00">Actualizado el 28/12/2026, 07:38 (hora de Perú)</span>
+    <span id="estado" class="nota" data-hora="2026-12-28T12:00:14-05:00">Actualizado el 28/12/2026, 12:00 (hora de Perú)</span>
   </div>
 </header>
 <main class="ancho">
@@ -182,7 +185,7 @@ footer { margin: 2rem 0; }
           <a href="#e287">
             <strong>Lluvas intensas – Lurigancho Chosica</strong>
             <div class="dato">Sin cifras de personas o viviendas</div>
-            <div class="nota">Reporte N.° 17905 del 27/12/2026, 20:20</div>
+            <div class="nota">Reporte N.° 17916 del 28/12/2026, 07:40</div>
           </a>
         </li>
         <li>
@@ -8114,7 +8117,7 @@ footer { margin: 2rem 0; }
                 <strong>Lluvas intensas – Lurigancho Chosica</strong>
                 <div class="dato">Sin cifras de personas o viviendas</div>
                 <span class="nota">
-                  Reporte del 27/12/2026
+                  Reporte del 28/12/2026
                    · ocurrido el 27/12/2026
                 </span>
               </a>
@@ -9824,10 +9827,10 @@ footer { margin: 2rem 0; }
           <p class="nota">Ocurrido el 27/12/2026</p>
           <p>Los reportes del periodo no traen cifras de personas ni viviendas.</p>
           <p class="nota">
-            Último: <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17905-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LURIGANCHO-CHOSICA-LIMA-1.pdf" rel="noopener noreferrer">reporte N.° 17905</a> del 27/12/2026.
+            Último: <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17916-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LURIGANCHO-CHOSICA-LIMA-2.pdf" rel="noopener noreferrer">reporte N.° 17916</a> del 28/12/2026.
           </p>
           <details>
-            <summary>Cifras en cada reporte (2)</summary>
+            <summary>Cifras en cada reporte (3)</summary>
             <div class="tabla-ancha">
               <table class="tabla">
                 <thead>
@@ -9838,6 +9841,11 @@ footer { margin: 2rem 0; }
                   </tr>
                 </thead>
                 <tbody>
+                  <tr>
+                    <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17916-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LURIGANCHO-CHOSICA-LIMA-2.pdf" rel="noopener noreferrer">N.° 17916</a></td>
+                    <td class="fija">28/12/2026 07:40</td>
+                    <td class="fija">28/12/2026</td>
+                  </tr>
                   <tr>
                     <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17905-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LURIGANCHO-CHOSICA-LIMA-1.pdf" rel="noopener noreferrer">N.° 17905</a></td>
                     <td class="fija">27/12/2026 20:20</td>
@@ -9951,455 +9959,480 @@ footer { margin: 2rem 0; }
     </div>
   </section>
   <section id="noticias" data-vista aria-label="Noticias">
-    <nav class="pestanas dias" aria-label="Día">
-      <a href="#noticias-2026-12-28">28/12</a>
-      <a href="#noticias-2026-12-27">27/12</a>
-      <a href="#noticias-2026-12-26">26/12</a>
-      <a href="#noticias-2026-12-25">25/12</a>
-      <a href="#noticias-2026-12-24">24/12</a>
-      <a href="#noticias-2026-12-23">23/12</a>
-      <a href="#noticias-2026-12-22">22/12</a>
+    <nav class="paises" aria-label="País">
+      <a href="#noticias-peru">Perú</a>
+      <a href="#noticias-ecuador">Ecuador</a>
+      <a href="#noticias-bolivia">Bolivia</a>
     </nav>
-    <article class="noticias panel parte" id="noticias-2026-12-28">
-      <h2>Fenómeno El Niño en Perú, 28/12/2026</h2>
-      <p class="nota">23 publicaciones de 6 medios sobre el Perú, reunidas en 21 hechos y resumidas en 10 puntos. El día no ha terminado: datos hasta las 07:39.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>Sistema eléctrico en emergencia: se oficializa anuncio y estas son las medidas frente a El Niño</strong>
-          <div class="nota">
-            2 medios: <a href="https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://elcomercio.pe/economia/peru/gobierno-pide-ahorrar-energia-entre-las-1100-de-la-manana-y-las-500-de-la-tarde-que-recomendaciones-por-artefacto-electrico-brindo-fenomeno-el-nino-ultimas-noticia/" rel="noopener noreferrer">El Comercio</a></div>
-        </li>
-        <li>
-          <strong>¿Desde cuándo se pagará el Bono FEN de 500 soles y quiénes serán beneficiarios?</strong>
-          <div class="nota">
-            2 medios: <a href="https://elcomercio.pe/respuestas/tramites/desde-cuando-se-pagara-el-bono-fen-de-500-soles-y-quienes-seran-beneficiarios-tdpe-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://gestion.pe/mix/respuestas/link-oficial-bono-fen-de-s200-consulta-aqui-con-dni-si-eres-beneficiario-cuando-pagan-y-donde-cobrar-el-subsidio-del-midis-nnda-nnrt-noticia/" rel="noopener noreferrer">Gestión</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="3">
-        <li>
-          <strong>Lluvias y huaicos por el fenómeno El Niño EN VIVO: Chosica, Tacna, Tumbes, Piura y Lambayeque soportarán precipitaciones este lunes 28 de diciembre</strong>
-          <div class="nota"><a href="https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Emergencia en Chicama: activación de la quebrada El Oso provoca inundaciones, destruye viviendas y deja decenas de damnificados</strong>
-          <div class="nota"><a href="https://www.infobae.com/peru/2026/12/28/emergencia-en-chicama-activacion-de-la-quebrada-el-oso-provoca-inundaciones-destruye-viviendas-y-deja-decenas-de-damnificados/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>¡Atención! ¿Por qué aumentan las infecciones estomacales en verano y cómo prevenirlas?</strong>
-          <div class="nota"><a href="https://andina.pe/agencia/noticia-atencion-por-aumentan-las-infecciones-estomacales-verano-y-como-prevenirlas-1104975.aspx" rel="noopener noreferrer">Andina</a></div>
-        </li>
-        <li>
-          <strong>Senamhi: lluvias y granizadas amenazan campaña agrícola en Cusco y Apurímac</strong>
-          <div class="nota"><a href="https://andina.pe/agencia/noticia-senamhi-lluvias-y-granizadas-amenazan-campana-agricola-cusco-y-apurimac-1105265.aspx" rel="noopener noreferrer">Andina</a></div>
-        </li>
-        <li>
-          <strong>El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?</strong>
-          <div class="nota"><a href="https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/" rel="noopener noreferrer">El Comercio</a></div>
-        </li>
-        <li>
-          <strong>Más de 2,3 millones de personas expuestas a inundaciones en Lambayeque y La Libertad: las zonas más vulnerables ante las lluvias</strong>
-          <div class="nota"><a href="https://elcomercio.pe/peru/la-libertad/mas-de-23-millones-de-personas-expuestas-a-inundaciones-en-lambayeque-y-la-libertad-las-zonas-mas-vulnerables-ante-las-lluvias-noticia/" rel="noopener noreferrer">El Comercio</a></div>
-        </li>
-        <li>
-          <strong>El Niño impulsa inversiones en tratamiento de agua: ¿cómo se preparan las empresas?</strong>
-          <div class="nota"><a href="https://gestion.pe/economia/empresas/el-nino-impulsa-inversiones-en-tratamiento-de-agua-como-se-preparan-las-empresas-segun-water-partners-empresa-de-ingenieria-de-agua-noticia/" rel="noopener noreferrer">Gestión</a></div>
-        </li>
-        <li>
-          <strong>Dengue: vacunación será hoy de 8 a.m. a 6.30 p.m. Conoce aquí los locales habilitados</strong>
-          <div class="nota"><a href="https://andina.pe/agencia/noticia-dengue-vacunacion-sera-hoy-8-am-a-630-pm-conoce-aqui-los-locales-habilitados-1105267.aspx" rel="noopener noreferrer">Andina</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
-    <article class="noticias panel parte" id="noticias-2026-12-27">
-      <h2>Fenómeno El Niño en Perú, 27/12/2026</h2>
-      <p class="nota">144 publicaciones de 22 medios sobre el Perú, reunidas en 78 hechos y resumidas en 20 puntos.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>Dengue: Minsa garantiza disponibilidad de vacunas en centros de salud de Lima y Callao</strong>
-          <div class="nota">
-            6 medios: <a href="https://andina.pe/agencia/noticia-dengue-minsa-garantiza-disponibilidad-vacunas-centros-salud-lima-y-callao-1105225.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://www.gob.pe/institucion/minsa/noticias/1492298-minsa-cerca-de-66-000-ninos-y-jovenes-recibieron-la-vacuna-contra-el-dengue-en-tres-jornadas-en-lima-y-callao" rel="noopener noreferrer">Ministerio de Salud</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/vacunacion-contra-el-dengue-miraflores-registra-largas-colas-mientras-minsa-garantiza-disponibilidad-de-dosis-776979" rel="noopener noreferrer">La República</a>, <a href="https://elcomercio.pe/lima/viceministra-de-salud-asegura-que-se-han-distribuido-80000-vacunas-contra-el-dengue-en-lima-ultimas-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://rpp.pe/politica/gobierno/miraflores-viceministra-de-salud-dice-que-cada-centro-de-salud-tiene-mil-vacunas-contra-el-dengue-para-hoy-noticia-1724576" rel="noopener noreferrer">RPP</a>, <a href="https://www.infobae.com/peru/2026/12/27/vacunacion-contra-el-dengue-en-lima-horario-para-este-domingo-27-de-diciembre-requisitos-a-considerar-y-se-ampliara-la-atencion-el-proximo-fin-de-semana/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Esta es la forma correcta de CONSULTAR tu BONO FEN de 200 soles solo con tu DNI</strong>
-          <div class="nota">
-            5 medios: <a href="https://elcomercio.pe/respuestas/tramites/esta-es-la-forma-correcta-de-consultar-tu-bono-fen-de-200-soles-solo-con-tu-dni-tdpe-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://gestion.pe/mix/respuestas/bono-fen-2026-como-consultar-el-padron-oficial-del-midis-y-verificar-si-tu-hogar-recibira-el-subsidio-de-s200-o-s500-nnda-nnrt-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://www.infobae.com/peru/2026/12/28/bono-fen-de-s200-consulta-si-estas-en-la-lista-de-beneficiarios-y-cuando-podras-cobrar-el-subsidio/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://larepublica.pe/sociedad/2026/12/25/bono-fen-de-s200-link-oficial-del-midis-para-consultar-con-dni-si-eres-beneficiario-1826525" rel="noopener noreferrer">La República</a>, <a href="https://libero.pe/bonos-y-subsidios/peru/2026/12/26/bono-fen-de-s200-fenomeno-nino-link-oficial-consultar-eres-beneficiario-como-cobrar-1525940" rel="noopener noreferrer">Diario Líbero</a></div>
-        </li>
-        <li>
-          <strong>Fuertes lluvias activan quebradas y provocan huaicos en Chosica</strong>
-          <div class="nota">
-            5 medios: <a href="https://gacetaperutv.pe/2026/12/fuertes-lluvias-activan-quebradas-y-provocan-huaicos-en-chosica.html" rel="noopener noreferrer">gacetaperutv</a>, <a href="https://rpp.pe/lima/actualidad/chosica-y-chaclacayo-fuertes-lluvias-activan-quebradas-y-provocan-huaicos-noticia-1724613" rel="noopener noreferrer">RPP</a>, <a href="https://www.infobae.com/peru/2026/12/27/lluvias-generan-descenso-de-huaico-y-activan-quebradas-en-chosica-senamhi-advierte-que-las-precipitaciones-se-extenderan-en-lima/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://diariocorreo.pe/edicion/lima/fuertes-lluvias-provocan-descenso-de-huaicos-en-distintos-sectores-de-lurigancho-chosica-fotos-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/huaico-en-chosica-lluvias-activan-quebradas-tarazona-y-pedregal-y-alertan-a-vecinos-2399139" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>Gobierno declara oficialmente en emergencia el Sistema Eléctrico Nacional hasta mayo de 2027 por fenómeno El Niño</strong>
-          <div class="nota">
-            4 medios: <a href="https://diariocorreo.pe/politica/gobierno-declara-oficialmente-en-emergencia-el-sistema-electrico-nacional-hasta-mayo-de-2027-por-fenomeno-el-nino-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://rpp.pe/politica/gobierno/emergencia-del-sistema-electrico-en-peru-2027-medidas-y-restricciones-por-el-nino-noticia-1724621" rel="noopener noreferrer">RPP</a>, <a href="https://elcomercio.pe/economia/peru/gobierno-oficializa-declaratoria-de-emergencia-al-sistema-electrico-nacional-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://www.infobae.com/peru/2026/12/28/gobierno-emite-decreto-de-emergencia-electrica-ante-el-alza-de-temperaturas-por-el-nino-y-establece-medidas-para-ahorrar-energia-en-peru/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Lluvias en Lima aumentarían su intensidad este lunes 28 de diciembre según Senamhi</strong>
-          <div class="nota">
-            4 medios: <a href="https://www.infobae.com/peru/2026/12/27/lluvias-en-lima-aumentarian-su-intensidad-este-lunes-28-de-diciembre-segun-senamhi/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/senamhi-alerta-lluvias-de-extrema-intensidad-y-temperaturas-de-hasta-37-c-en-la-costa-y-sierra-norte-1154736" rel="noopener noreferrer">La República</a>, <a href="https://willax.pe/actualidad/lima-afronta-lluvias-mas-fuertes-navidad-lunes-28-diciembre" rel="noopener noreferrer">Willax Televisión</a></div>
-        </li>
-        <li>
-          <strong>Puno: Se elevan a 79 los muertos por huaico en San Gabán, mientras reabren parcialmente la Interoceánica</strong>
-          <div class="nota">
-            3 medios: <a href="https://www.infobae.com/peru/2026/12/27/puno-se-elevan-a-79-los-muertos-por-huaico-en-san-gaban-mientras-reabren-parcialmente-la-interoceanica/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/huaico-en-puno-deja-79-fallecidos-familias-damnificadas-piden-reubicacion-y-denuncian-falta-de-prevencion-en-san-gaban-2397438" rel="noopener noreferrer">La República</a>, <a href="https://diariocorreo.pe/edicion/puno/puno-reabren-el-transito-en-el-sector-de-tihuni-tras-cinco-dias-de-bloqueo-por-huaico-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>MIDAGRI anuncia bono, créditos, maquinaria y combustible para proteger la agricultura de Piura ante el fenómeno El Niño</strong>
-          <div class="nota">
-            3 medios: <a href="https://www.gob.pe/institucion/midagri/noticias/1492283-midagri-anuncia-bono-creditos-maquinaria-y-combustible-para-proteger-la-agricultura-de-piura-ante-el-fenomeno-el-nino" rel="noopener noreferrer">Ministerio de Desarrollo Agrario y Riego</a>, <a href="https://andina.pe/agencia/noticia-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-agricultura-piura-1105264.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://www.infobae.com/peru/2026/12/27/gobierno-anuncia-nuevo-bono-creditos-y-combustible-para-proteger-ante-el-fenomeno-el-nino-estos-serian-los-beneficiados/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>La Libertad: Ministerio de Vivienda articula acciones para atender a familias afectadas por activación de quebrada El Oso</strong>
-          <div class="nota">
-            3 medios: <a href="https://www.gob.pe/institucion/vivienda/noticias/1492285-la-libertad-ministerio-de-vivienda-articula-acciones-para-atender-a-familias-afectadas-por-activacion-de-quebrada-el-oso" rel="noopener noreferrer">Ministerio de Vivienda</a>, <a href="https://diariocorreo.pe/peru/la-libertad-desborde-de-quebrada-el-oso-deja-danos-en-redes-electricas-de-chicama-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/quebrada-se-activa-por-intensas-lluvias-e-inunda-calles-de-chicama-en-la-libertad-envian-maquinaria-pesada-y-ayuda-humanitaria-288846" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>Keiko Fujimori exhorta a los padres de Loreto a vacunar a sus hijos contra el dengue</strong>
-          <div class="nota">
-            3 medios: <a href="https://peru21.pe/politica/loreto-keiko-fujimori-pide-vacunar-ninos-ante-mas-casos-de-dengue-video/" rel="noopener noreferrer">Perú21</a>, <a href="https://diariocorreo.pe/politica/loreto-keiko-fujimori-exhorto-a-los-padres-a-vacunar-a-sus-hijos-ante-el-incremento-de-casos-de-dengue-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://rpp.pe/peru/actualidad/loreto-keiko-fujimori-pidio-a-los-padres-llevar-a-sus-hijos-a-vacunarse-contra-el-dengue-noticia-1724573" rel="noopener noreferrer">RPP</a></div>
-        </li>
-        <li>
-          <strong>Dengue: EsSalud advierte que ibuprofeno y naproxeno pueden causar hemorragias</strong>
-          <div class="nota">
-            3 medios: <a href="https://andina.pe/agencia/noticia-dengue-essalud-advierte-ibuprofeno-y-naproxeno-pueden-causar-hemorragias-1105215.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://diariocorreo.pe/peru/essalud-advierte-que-el-uso-de-ibuprofeno-y-naproxeno-puede-agravar-el-dengue-y-provocar-hemorragias-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.infobae.com/peru/2026/12/27/dengue-advierten-que-automedicarse-con-ibuprofeno-o-naproxeno-aumenta-el-riesgo-de-hemorragias-en-pacientes/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Áncash: Niña de 9 años con grave cuadro de dengue y neumonía fue trasladada a Lima de emergencia</strong>
-          <div class="nota">
-            3 medios: <a href="https://diariocorreo.pe/peru/ancash-nina-de-9-anos-con-grave-cuadro-de-dengue-y-neumonia-fue-trasladada-a-lima-de-emergencia-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://rpp.pe/peru/ancash/ancash-nina-de-9-anos-que-presenta-grave-cuadro-de-dengue-y-neumonia-fue-trasladada-de-emergencia-a-lima-noticia-1724596" rel="noopener noreferrer">RPP</a>, <a href="https://www.infobae.com/peru/2026/12/27/lambayeque-lima-y-ancash-entre-las-regiones-con-mas-letalidad-por-dengue-en-2026/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Arequipa: Evacuación y ayuda humanitaria a pasajeros afectados por huaicos en Panamericana Sur</strong>
-          <div class="nota">
-            2 medios: <a href="https://www.gob.pe/institucion/vivienda/noticias/1492261-arequipa-evacuacion-y-ayuda-humanitaria-a-pasajeros-afectados-por-huaicos-en-panamericana-sur" rel="noopener noreferrer">Ministerio de Vivienda</a>, <a href="https://diariocorreo.pe/edicion/lima/llegan-a-lima-85-pasajeros-varados-por-huaicos-en-arequipa-a-bordo-del-avion-presidencial-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>Comando FEN: MTC anuncia ruta alterna que conecta Lima y Arequipa</strong>
-          <div class="nota">
-            2 medios: <a href="https://andina.pe/agencia/noticia-comando-fen-mtc-anuncia-ruta-alterna-conecta-lima-y-arequipa-1105260.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://www.infobae.com/peru/2026/12/28/panamericana-sur-permanecera-cerrada-durante-15-dias-por-huaicos-mtc-instalara-puente-modular-en-ocona-y-habilitara-ruta-alterna/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Crecida del río Piura pone en alerta al Bajo Piura</strong>
-          <div class="nota">
-            2 medios: <a href="https://diariocorreo.pe/edicion/piura/crecida-del-rio-piura-pone-en-alerta-al-bajo-piura-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.infobae.com/peru/2026/12/27/alerta-naranja-en-piura-por-el-aumento-del-caudal-del-rio-y-el-avance-de-la-crecida-hacia-el-bajo-piura/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Fuertes lluvias en Tacna provocan huaicos en la vía Costanera</strong>
-          <div class="nota">
-            2 medios: <a href="https://gestion.pe/peru/fuertes-lluvias-en-tacna-provocan-huaicos-en-la-via-costanera-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://rpp.pe/peru/actualidad/tacna-transito-cerrado-en-los-kilometros-68-y-108-de-la-via-costanera-por-las-fuertes-lluvias-noticia-1724592" rel="noopener noreferrer">RPP</a></div>
-        </li>
-        <li>
-          <strong>Keiko Fujimori sobre huaico en San Gabán: "Todavía faltan encontrar seis o siete cuerpos"</strong>
-          <div class="nota">
-            2 medios: <a href="https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-que-aun-faltan-encontrar-seis-o-siete-cuerpos-tras-huaico-ocurrido-en-san-gaban-noticia-1724624" rel="noopener noreferrer">RPP</a>, <a href="https://diariocorreo.pe/politica/keiko-fujimori-se-pronuncia-sobre-huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>Premier Luis Galarreta ya no viajará a la cena del Escudo de las Américas</strong>
-          <div class="nota">
-            2 medios: <a href="https://gestion.pe/peru/premier-luis-galarreta-participara-en-cena-de-lideres-del-escudo-de-las-americas-la-agenda-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://rpp.pe/politica/gobierno/keiko-fujimori-luis-galarreta-ya-no-viajara-a-miami-para-asistir-a-la-invitacion-de-la-cena-del-presidente-de-estados-unidos-donald-trump-noticia-1724627" rel="noopener noreferrer">RPP</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="18">
-        <li>
-          <strong>El Niño provoca decenas de muertos en Latinoamérica en medio de las festividades de fin de año</strong>
-          <div class="nota"><a href="https://www.rfi.fr/es/am%C3%A9ricas/20261227-el-ni%C3%B1o-provoca-decenas-de-muertos-en-latinoam%C3%A9rica-en-medio-de-las-festividades-de-fin-de-a%C3%B1o" rel="noopener noreferrer">RFI Américas</a></div>
-        </li>
-        <li>
-          <strong>Percy Fiestas denuncia equipos desaparecidos y falta de prevención ante El Niño en Veintiséis de Octubre</strong>
-          <div class="nota"><a href="https://walac.pe/percy-fiestas-denuncia-equipos-desaparecidos-y-falta-de-prevencion-ante-el-nino-en-veintiseis-de-octubre/" rel="noopener noreferrer">Walac (Piura)</a></div>
-        </li>
-        <li>
-          <strong>Preocupación por el dengue en Ica: la región ya registra 5 muertes y más de 2500 casos</strong>
-          <div class="nota"><a href="https://diariocorreo.pe/edicion/ica/ica-mas-de-2500-contagios-de-dengue-frente-a-los-512-registrados-en-2025-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
-    <article class="noticias panel parte" id="noticias-2026-12-26">
-      <h2>Fenómeno El Niño en Perú, 26/12/2026</h2>
-      <p class="nota">72 publicaciones de 20 medios sobre el Perú, reunidas en 44 hechos y resumidas en 19 puntos.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>SENAMHI advierte riesgo de desbordes e inundaciones por crecidas de ríos en la costa norte</strong>
-          <div class="nota">
-            5 medios: <a href="https://www.gob.pe/institucion/senamhi/noticias/1492224-senamhi-advierte-riesgo-de-desbordes-e-inundaciones-por-crecidas-de-rios-en-la-costa-norte" rel="noopener noreferrer">SENAMHI</a>, <a href="https://walac.pe/senamhi-advierte-riesgo-de-desbordes-en-los-rios-chira-piura-y-tumbes-por-intensas-lluvias/" rel="noopener noreferrer">Walac (Piura)</a>, <a href="https://diariocorreo.pe/edicion/piura/rio-piura-senamhi-advierte-crecida-hacia-el-bajo-piura-y-alerta-por-caudal-de-hasta-1700-ms-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.expreso.com.pe/actualidad/piura-y-tumbes-en-alerta-por-crecida-de-rios-senamhi-advierte-posibles-inundaciones-clima-noticia/1342792/" rel="noopener noreferrer">Diario Expreso</a>, <a href="https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-ultimas-noticias-zonas-afectadas-y-pronostico-del-clima-hoy-segun-el-senamhi-coen-indeci-piura-tumbes-indeci-lbposting-noticia/" rel="noopener noreferrer">El Comercio</a></div>
-        </li>
-        <li>
-          <strong>Bono FEN de S/ 200: conoce los 7 requisitos para acceder al subsidio</strong>
-          <div class="nota">
-            4 medios: <a href="https://larepublica.pe/sociedad/2026/12/26/bono-fen-de-s-200-conoce-los-7-requisitos-para-acceder-al-subsidio-1621750" rel="noopener noreferrer">La República</a>, <a href="https://www.infobae.com/peru/2026/12/24/bono-fen-de-s200-link-ya-se-puede-consultar-con-dni-para-saber-si-cobraras/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://gestion.pe/mix/respuestas/link-para-consultar-bono-fen-de-s200-requisitos-y-quienes-quedan-excluidos-del-pago-nnda-nnrt-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://elpopular.pe/actualidad/2026/12/26/bono-fen-de-s200-y-s500-quienes-pueden-cobrar-ambos-subsidios-y-obtener-s700-revisa-el-link-de-consulta-via-pension-65-1905410" rel="noopener noreferrer">Diario el Popular</a></div>
-        </li>
-        <li>
-          <strong>Minsa: cerca de 31 mil personas se vacunaron contra el dengue en dos jornadas en Lima Metropolitana y el Callao</strong>
-          <div class="nota">
-            3 medios: <a href="https://www.gob.pe/institucion/minsa/noticias/1492233-minsa-cerca-de-31-mil-personas-se-vacunaron-contra-el-dengue-en-dos-jornadas-en-lima-metropolitana-y-el-callao" rel="noopener noreferrer">Ministerio de Salud</a>, <a href="https://diariocorreo.pe/edicion/lima/dengue-mas-de-30-mil-ciudadanos-recibieron-vacuna-gratuita-en-lima-y-callao-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://larepublica.pe/sociedad/2026/12/26/vacunacion-contra-el-dengue-padres-esperan-hasta-5-horas-bajo-el-sol-para-inmunizar-a-sus-hijos-en-lima-y-callao-1728454" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>Senamhi advierte lluvias de hasta 80 mm y temperaturas de 37 °C en el norte del país</strong>
-          <div class="nota">
-            3 medios: <a href="https://walac.pe/senamhi-advierte-lluvias-de-hasta-80-mm-y-temperaturas-de-37-c-en-el-norte-del-pais/" rel="noopener noreferrer">Walac (Piura)</a>, <a href="https://larepublica.pe/sociedad/2026/12/26/norte-del-pais-soportara-lluvias-de-hasta-80-mm-y-temperaturas-de-37-c-alerta-senamhi-961792" rel="noopener noreferrer">La República</a>, <a href="https://diariocorreo.pe/edicion/lambayeque/senamhi-alerta-por-lluvias-y-calor-extremo-de-hasta-37-c-en-lambayeque-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>Ministro de Vivienda coordina traslado de pasajeros varados y trabajos de limpieza en la Panamericana Sur por huaicos en Arequipa</strong>
-          <div class="nota">
-            2 medios: <a href="https://www.gob.pe/institucion/vivienda/noticias/1492234-ministro-de-vivienda-coordina-traslado-de-pasajeros-varados-y-trabajos-de-limpieza-en-la-panamericana-sur-por-huaicos-en-arequipa" rel="noopener noreferrer">Ministerio de Vivienda</a>, <a href="https://diariocorreo.pe/edicion/arequipa/arequipa-huaico-provoco-otro-forado-en-la-panamericana-sur-en-chira-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>El Niño deja más de 300 muertos en Sudamérica tras aludes y crecidas</strong>
-          <div class="nota">
-            2 medios: <a href="https://eldeber.com.bo/pais/nino-deja-300-muertos-sudamerica-aludes-crecidas_1798374980" rel="noopener noreferrer">EL DEBER</a>, <a href="https://larepublica.pe/mundo/2026/12/26/fenomeno-de-el-nino-golpea-ecuador-peru-paraguay-y-brasil-con-inundaciones-temperaturas-record-y-decenas-de-muertos-1007188" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>Carretera Central: se restablece el paso vehicular tras afectación de la vía por huaico en San Mateo</strong>
-          <div class="nota">
-            2 medios: <a href="https://larepublica.pe/sociedad/2026/12/26/carretera-central-se-restablece-el-paso-vehicular-tras-afectacion-de-la-via-por-huaico-en-san-mateo-1715012" rel="noopener noreferrer">La República</a>, <a href="https://gestion.pe/peru/carretera-central-permanece-bloqueada-en-san-mateo-tras-huaico-reportan-vehiculos-varados-noticia/" rel="noopener noreferrer">Gestión</a></div>
-        </li>
-        <li>
-          <strong>Cierran puentes Sánchez Cerro y Cáceres ante crecida del río Piura</strong>
-          <div class="nota">
-            2 medios: <a href="https://walac.pe/cierran-puente-sanchez-cerro-y-caceres-ante-crecida-del-rio-piura/" rel="noopener noreferrer">Walac (Piura)</a>, <a href="https://www.cutivalu.pe/cierran-puentes-sanchez-cerro-y-caceres-por-crecida-del-rio-piura-que-supera-los-1000-m%c2%b3-s/" rel="noopener noreferrer">Radio Cutivalú (Piura)</a></div>
-        </li>
-        <li>
-          <strong>El Niño: Ejecutivo asumirá operación de los SARE y motobombas para acelerar respuesta</strong>
-          <div class="nota">
-            2 medios: <a href="https://gestion.pe/peru/el-nino-ejecutivo-asumira-operacion-de-los-sare-y-motobombas-para-acelerar-respuesta-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://www.gob.pe/institucion/pcm/noticias/1492190-ejecutivo-asumira-operacion-de-los-sare-y-las-motobombas-para-acelerar-respuesta-ante-lluvias-intensas-por-el-fenomeno-el-nino" rel="noopener noreferrer">Presidencia del Consejo de Ministros</a></div>
-        </li>
-        <li>
-          <strong>Río Rímac supera el umbral amarillo tras incremento de su caudal por las lluvias en Lima</strong>
-          <div class="nota">
-            2 medios: <a href="https://diariocorreo.pe/edicion/lima/rio-rimac-supera-el-umbral-amarillo-tras-incremento-de-su-caudal-por-las-lluvias-en-lima-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a>, <a href="https://larepublica.pe/sociedad/2026/12/26/crece-el-caudal-del-rio-rimac-supera-el-umbral-amarillo-y-preven-lluvias-hasta-el-28-de-diciembre-1799980" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>La Libertad: Lluvias golpean la costa en plena Nochebuena</strong>
-          <div class="nota">
-            2 medios: <a href="https://diariocorreo.pe/edicion/la-libertad/la-libertad-lluvias-golpean-la-costa-en-plena-nochebuena-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a>, <a href="https://evidencia.pe/lluvias-golpean-el-sur-huaicos-inundaciones-y-vias-bloqueadas/" rel="noopener noreferrer">evidencia.pe</a></div>
-        </li>
-        <li>
-          <strong>Trabajadores podrán denunciar ante Sunafil cambios laborales irregulares por el Fenómeno El Niño</strong>
-          <div class="nota">
-            2 medios: <a href="https://larepublica.pe/sociedad/2026/12/26/trabajadores-podran-denunciar-ante-sunafil-cambios-laborales-irregulares-por-el-fenomeno-el-nino-1912508" rel="noopener noreferrer">La República</a>, <a href="https://diariocorreo.pe/politica/fenomeno-el-nino-ministerio-de-trabajo-abrira-ventanilla-para-denunciar-anonimamente-abusos-laborales-ante-sunafil-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>Cusco: OEFA inspecciona botadero municipal tras emergencia por deslizamiento de basura</strong>
-          <div class="nota">
-            2 medios: <a href="https://diariocorreo.pe/edicion/cusco/cusco-oefa-inspecciona-botadero-municipal-tras-emergencia-por-deslizamiento-de-basura-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.gob.pe/institucion/oefa/noticias/1492216-minam-oefa-intensifica-supervision-en-botadero-de-jaquira-tras-deslizamiento-de-residuos-en-cusco" rel="noopener noreferrer">Ministerio del Ambiente</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="14">
-        <li>
-          <strong>Ecuador sufre un deslave que deja más de 17 muertos y recuerda la tragedia de Puno, donde un huaico que deja 74 fallecidos</strong>
-          <div class="nota"><a href="https://www.infobae.com/peru/2026/12/27/ecuador-sufre-un-deslave-que-deja-mas-de-17-muertos-y-recuerda-la-tragedia-de-puno-donde-un-huaico-que-deja-74-fallecidos/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Pisco reporta tres fallecidos a causa del dengue mientras otro deceso está en investigación</strong>
-          <div class="nota"><a href="https://diariocorreo.pe/edicion/ica/ica-reportan-tres-fallecidos-a-causa-del-dengue-mientras-otro-deceso-esta-en-investigacion-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>Lluvias y fuertes vientos derriban estructuras eléctricas y dejan sin luz a localidades del Alto Piura</strong>
-          <div class="nota"><a href="https://walac.pe/lluvias-y-fuertes-vientos-derriban-estructuras-electricas-y-dejan-sin-luz-a-localidades-del-alto-piura/" rel="noopener noreferrer">Walac (Piura)</a></div>
-        </li>
-        <li>
-          <strong>Lluvias y altas temperaturas por El Niño reducen la cosecha de arroz en la costa norte, ¿dónde se produce más y qué pasa con los precios?</strong>
-          <div class="nota"><a href="https://elcomercio.pe/economia/lluvias-y-altas-temperaturas-por-el-nino-reducen-la-cosecha-de-arroz-en-la-costa-norte-donde-se-produce-mas-y-que-pasa-con-los-precios-noticia/" rel="noopener noreferrer">El Comercio</a></div>
-        </li>
-        <li>
-          <strong>Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño</strong>
-          <div class="nota"><a href="https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/" rel="noopener noreferrer">Mongabay Latam</a></div>
-        </li>
-        <li>
-          <strong>Dengue mata a obstetra y a sereno en la región La Libertad</strong>
-          <div class="nota"><a href="https://diariocorreo.pe/edicion/la-libertad/la-libertad-dengue-mata-a-obstetra-y-a-sereno-en-la-region-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
-    <article class="noticias panel parte" id="noticias-2026-12-25">
-      <h2>Fenómeno El Niño en Perú, 25/12/2026</h2>
-      <p class="nota">20 publicaciones de 13 medios sobre el Perú, reunidas en 16 hechos y resumidas en 7 puntos.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>Arequipa: huaicos y derrumbes mantienen bloqueados cuatro tramos de la Panamericana Sur</strong>
-          <div class="nota">
-            2 medios: <a href="https://diariocorreo.pe/edicion/arequipa/arequipa-huaicos-y-derrumbes-mantienen-bloqueados-cuatro-tramos-de-la-panamericana-sur-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a>, <a href="https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>Carretera Central sigue bloqueada desde Nochebuena: huaico en San Mateo mantiene varados a cientos de vehículos y viajeros</strong>
-          <div class="nota">
-            2 medios: <a href="https://larepublica.pe/sociedad/2026/12/25/carretera-central-sigue-bloqueada-desde-nochebuena-huaico-en-san-mateo-mantiene-varados-a-cientos-de-vehiculos-y-viajeros-1431900" rel="noopener noreferrer">La República</a>, <a href="http://peru21.pe/lima/no-hay-pase-huancayo-carretera-central-esta-bloqueada-por-huaico-en-plena-navidad-video/" rel="noopener noreferrer">Perú21</a></div>
-        </li>
-        <li>
-          <strong>Senamhi alerta por tres días de lluvias intensas en Lima y otras regiones: precipitaciones llegarán hasta los 100 mm/día</strong>
-          <div class="nota">
-            2 medios: <a href="https://www.exitosanoticias.pe/actualidad/senamhi-alerta-tres-dias-lluvias-intensas-lima-otras-regiones-precipitaciones-llegaran-100-mmdia-n191178" rel="noopener noreferrer">Exitosa Noticias</a>, <a href="https://caretas.pe/sociedad/navidad-con-lluvias-y-calor-en-lima-senamhi-alerta-por-precipitaciones-y-temperaturas-de-mas-de-33-c-en-la-capital/" rel="noopener noreferrer">Caretas</a></div>
-        </li>
-        <li>
-          <strong>Fenómeno El Niño: Gobierno aprueba medidas extraordinarias para enfrentar la emergencia hasta fines de 2027</strong>
-          <div class="nota">
-            2 medios: <a href="http://peru21.pe/peru/fenomeno-el-nino-gobierno-aprueba-medidas-de-emergencia-hasta-2027/" rel="noopener noreferrer">Perú21</a>, <a href="https://www.gob.pe/institucion/vivienda/noticias/1492187-gobierno-aprueba-medidas-extraordinarias-para-fortalecer-respuesta-ante-el-fenomeno-el-nino" rel="noopener noreferrer">Ministerio de Vivienda</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="5">
-        <li>
-          <strong>Lambayeque enfrenta una alerta sanitaria por lluvias: seis muertos por leptospirosis y más de 31 mil casos de dengue</strong>
-          <div class="nota"><a href="https://www.infobae.com/peru/2026/12/25/lambayeque-enfrenta-una-alerta-sanitaria-por-lluvias-seis-muertos-por-leptospirosis-y-mas-de-31-mil-casos-de-dengue/" rel="noopener noreferrer">Infobae Perú</a></div>
-        </li>
-        <li>
-          <strong>Dengue en Lambayeque: dos trabajadoras de salud mueren y 84 empleados se infectan</strong>
-          <div class="nota"><a href="https://diariocorreo.pe/edicion/lambayeque/dengue-en-lambayeque-dos-trabajadoras-de-salud-mueren-y-84-empleados-se-infectan-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a></div>
-        </li>
-        <li>
-          <strong>Produce pide no recoger ni consumir peces varados en las playas</strong>
-          <div class="nota"><a href="https://gestion.pe/peru/produce-sobre-varazon-masiva-de-peces-en-playas-no-recoger-ni-consumir-noticia/" rel="noopener noreferrer">Gestión</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
-    <article class="noticias panel parte" id="noticias-2026-12-24">
-      <h2>Fenómeno El Niño en Perú, 24/12/2026</h2>
-      <p class="nota">13 publicaciones de 11 medios sobre el Perú, reunidas en 10 hechos y resumidas en 4 puntos.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>Senamhi alerta lluvias extremas en Tumbes, Piura y Lambayeque durante la Navidad</strong>
-          <div class="nota">
-            3 medios: <a href="https://gestion.pe/peru/senamhi-alerta-lluvias-extremas-en-tumbes-piura-y-lambayeque-durante-la-navidad-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://www.exitosanoticias.pe/exitosa-peru/senamhi-anuncia-lluvias-extremas-plena-navidad-11-provincias-tumbes-piura-lambayeque-n191077" rel="noopener noreferrer">Exitosa Noticias</a>, <a href="https://diariocorreo.pe/peru/senamhi-alerta-por-lluvias-extremas-en-11-provincias-de-tumbes-piura-y-lambayeque-durante-navidad-noticia/" rel="noopener noreferrer">Correo</a></div>
-        </li>
-        <li>
-          <strong>El Niño azota a Sudamérica con inundaciones, deslizamientos y decenas de víctimas fatales</strong>
-          <div class="nota">
-            2 medios: <a href="https://www.perfil.com/sociedad/el-nino-azota-a-sudamerica-con-inundaciones-deslizamientos-y-decenas-de-victimas-fatales-a50-aim6N1V42H0H" rel="noopener noreferrer">Perfil</a>, <a href="https://www.canal12misiones.com/noticias-de-misiones/internacionales-2/el-nino-golpea-a-sudamerica" rel="noopener noreferrer">Canal Doce Misiones</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="3">
-        <li>
-          <strong>Dengue en Perú: casos superan los 200.000 y SINADEF identifica 621 fallecidos asociados</strong>
-          <div class="nota"><a href="https://larepublica.pe/sociedad/2026/12/24/peru-registra-mas-de-196000-casos-de-dengue-y-393-fallecidos-en-medio-de-la-emergencia-sanitaria-2050968" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>El Niño amenaza al Perú con huaicos,</strong>
-          <div class="nota"><a href="https://diarioelpueblo.com.pe/2026/12/24/8-1-134/" rel="noopener noreferrer">Diario El Pueblo</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
-    <article class="noticias panel parte" id="noticias-2026-12-23">
-      <h2>Fenómeno El Niño en Perú, 23/12/2026</h2>
-      <p class="nota">19 publicaciones de 13 medios sobre el Perú, reunidas en 17 hechos y resumidas en 9 puntos.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>Tras su recuperación: liberan seis aves marinas que fueron afectadas por el fenómeno El Niño</strong>
-          <div class="nota">
-            2 medios: <a href="https://www.actualidadambiental.pe/tras-su-recuperacion-liberan-seis-aves-marinas-que-fueron-afectadas-por-el-fenomeno-el-nino/" rel="noopener noreferrer">Actualidad Ambiental</a>, <a href="https://inforegion.pe/liberan-a-seis-aves-marinas-afectadas-por-el-fenomeno-el-nino-tras-recuperarse-en-centro-especializado-de-lima/" rel="noopener noreferrer">Inforegión</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="2">
-        <li>
-          <strong>SENAMHI: Lima y Callao registran récords históricos de temperatura en diciembre por El Niño Costero</strong>
-          <div class="nota"><a href="https://www.gob.pe/institucion/senamhi/noticias/1491848-senamhi-lima-y-callao-registran-records-historicos-de-temperatura-en-diciembre-por-el-nino-costero" rel="noopener noreferrer">SENAMHI</a></div>
-        </li>
-        <li>
-          <strong>Perú intensifica la búsqueda de víctimas de deslizamiento de lodo y roca que deja al menos 34 muertos</strong>
-          <div class="nota"><a href="https://es.mongabay.com/2026/12/peru-intensifica-busqueda-victimas-deslizamiento-lodo-roca-34-muertos/" rel="noopener noreferrer">Mongabay Latam</a></div>
-        </li>
-        <li>
-          <strong>Fenómeno El Niño: Tumbes, Piura y Lambayeque en alerta por pronóstico de lluvias extremas</strong>
-          <div class="nota"><a href="https://andina.pe/agencia/noticia-fenomeno-nino-tumbes-piura-y-lambayeque-alerta-pronostico-lluvias-extremas-1105015.aspx" rel="noopener noreferrer">Andina</a></div>
-        </li>
-        <li>
-          <strong>Comando FEN: ANA supera los 4.6 millones de m³ de material retirado y alcanza cerca de 70 kilómetros de ríos intervenidos</strong>
-          <div class="nota"><a href="https://www.gob.pe/institucion/ana/noticias/1491710-comando-fen-ana-supera-los-4-6-millones-de-m-de-material-retirado-y-alcanza-cerca-de-70-kilometros-de-rios-intervenidos" rel="noopener noreferrer">Autoridad Nacional del Agua (ANA)</a></div>
-        </li>
-        <li>
-          <strong>Pobreza en Perú: IPE advierte que hasta 350.000 personas podrían caer en esta condición por El Niño y la inflación</strong>
-          <div class="nota"><a href="https://caretas.pe/sociedad/pobreza-en-peru-ipe-advierte-que-hasta-350-000-personas-podrian-caer-en-esta-condicion-por-el-nino-y-la-inflacion/" rel="noopener noreferrer">Caretas</a></div>
-        </li>
-        <li>
-          <strong>Sudamérica soporta los embates de El Niño en Navidad</strong>
-          <div class="nota"><a href="https://fpp.org.pe/sudamerica-soporta-los-embates-del-fenomeno-el-nino/" rel="noopener noreferrer">fpp</a></div>
-        </li>
-        <li>
-          <strong>Minsa impulsa inversión de más de S/ 2 millones para fortalecer la atención frente al dengue en Lambayeque</strong>
-          <div class="nota"><a href="https://www.gob.pe/institucion/minsa/noticias/1491887-minsa-impulsa-inversion-de-mas-de-s-2-millones-para-fortalecer-la-atencion-frente-al-dengue-en-lambayeque" rel="noopener noreferrer">Ministerio de Salud</a></div>
-        </li>
-        <li>
-          <strong>Lima: Ministerio de Vivienda trabaja en cinco puntos críticos para proteger a más de 11 mil pobladores ante el FEN</strong>
-          <div class="nota"><a href="https://www.gob.pe/institucion/vivienda/noticias/1491844-lima-ministerio-de-vivienda-trabaja-en-cinco-puntos-criticos-para-proteger-a-mas-de-11-mil-pobladores-ante-el-fen" rel="noopener noreferrer">Ministerio de Vivienda</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
-    <article class="noticias panel parte" id="noticias-2026-12-22">
-      <h2>Fenómeno El Niño en Perú, 22/12/2026</h2>
-      <p class="nota">15 publicaciones de 10 medios sobre el Perú, reunidas en 13 hechos y resumidas en 8 puntos.</p>
-      <h3>Lo que cuentan varios medios</h3>
-      <ol start="1">
-        <li>
-          <strong>Huancavelica: Minsa garantiza atención médica a familias afectadas por deslizamiento en Ascensión</strong>
-          <div class="nota">
-            2 medios: <a href="https://www.gob.pe/institucion/minsa/noticias/1491290-huancavelica-minsa-garantiza-atencion-medica-a-familias-afectadas-por-deslizamiento-en-ascension" rel="noopener noreferrer">Ministerio de Salud</a>, <a href="https://www.gob.pe/institucion/vivienda/noticias/1491459-huancavelica-gobierno-entrega-modulos-temporales-de-vivienda-a-familias-afectadas-por-deslizamiento-en-ascension" rel="noopener noreferrer">Ministerio de Vivienda</a></div>
-        </li>
-      </ol>
-      <h3>Además, en un solo medio</h3>
-      <ol start="2">
-        <li>
-          <strong>MEF estima que fenómeno El Niño restará 1,5 puntos al PBI de Perú en 2027</strong>
-          <div class="nota"><a href="https://larepublica.pe/economia/2026/12/22/mef-estima-que-fenomeno-el-nino-restara-15-puntos-al-pbi-de-peru-en-2027-hnews-527340" rel="noopener noreferrer">La República</a></div>
-        </li>
-        <li>
-          <strong>Perú: con la muerte masiva de conchas de abanico por El Niño, toca fondo la crisis de sus cultivadores en Sechura</strong>
-          <div class="nota"><a href="https://es.mongabay.com/2026/12/peru-muerte-masiva-conchas-abanico-el-nino-toca-fondo-crisis-cultivadores-sechura/" rel="noopener noreferrer">Mongabay Latam</a></div>
-        </li>
-        <li>
-          <strong>Lambayeque: Ejército recibe apoyo de empresa privada para afrontar emergencias por El Niño</strong>
-          <div class="nota"><a href="https://andina.pe/agencia/noticia-lambayeque-ejercito-recibe-apoyo-empresa-privada-para-afrontar-emergencias-por-nino-1104903.aspx" rel="noopener noreferrer">Andina</a></div>
-        </li>
-        <li>
-          <strong>Ministro Vinelli anuncia herramientas para mitigar impactos del Fenómeno El Niño en Lima</strong>
-          <div class="nota"><a href="https://www.gob.pe/institucion/midagri/noticias/1491318-ministro-vinelli-anuncia-herramientas-para-mitigar-impactos-del-fenomeno-el-nino-en-lima" rel="noopener noreferrer">Ministerio de Desarrollo Agrario y Riego</a></div>
-        </li>
-        <li>
-          <strong>Senamhi alerta por lluvias intensas en Piura, Tumbes, Lambayeque y otras regiones durante Navidad</strong>
-          <div class="nota"><a href="https://www.exitosanoticias.pe/exitosa-peru/senamhi-alerta-lluvias-intensas-piura-tumbes-lambayeque-otras-regiones-durante-navidad-n190940" rel="noopener noreferrer">Exitosa Noticias</a></div>
-        </li>
-        <li>
-          <strong>Llata reunió a productores en su primera expoferia ganadera en medio de pérdidas agropecuarias por déficit hídrico</strong>
-          <div class="nota"><a href="https://inforegion.pe/llata-reunio-a-productores-en-su-primera-expoferia-ganadera-en-medio-de-perdidas-agropecuarias-por-deficit-hidrico/" rel="noopener noreferrer">Inforegión</a></div>
-        </li>
-        <li>
-          <strong>SENAMHI coordina acciones preventivas ante El Niño con autoridades electas de Piura</strong>
-          <div class="nota"><a href="https://www.gob.pe/institucion/senamhi/noticias/1490848-senamhi-coordina-acciones-preventivas-ante-el-nino-con-autoridades-electas-de-piura" rel="noopener noreferrer">SENAMHI</a></div>
-        </li>
-      </ol>
-      <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
-    </article>
+    <div class="pais" id="noticias-peru">
+      <nav class="pestanas dias" aria-label="Día, Perú">
+        <a href="#noticias-peru-2026-12-28">28/12</a>
+        <a href="#noticias-peru-2026-12-27">27/12</a>
+        <a href="#noticias-peru-2026-12-26">26/12</a>
+        <a href="#noticias-peru-2026-12-25">25/12</a>
+        <a href="#noticias-peru-2026-12-24">24/12</a>
+        <a href="#noticias-peru-2026-12-23">23/12</a>
+        <a href="#noticias-peru-2026-12-22">22/12</a>
+      </nav>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-28">
+        <h2>Fenómeno El Niño en Perú, 28/12/2026</h2>
+        <p class="nota">23 publicaciones de 6 medios sobre el Perú, reunidas en 21 hechos y resumidas en 10 puntos. El día no ha terminado: datos hasta las 07:39.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>Sistema eléctrico en emergencia: se oficializa anuncio y estas son las medidas frente a El Niño</strong>
+            <div class="nota">
+              2 medios: <a href="https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://elcomercio.pe/economia/peru/gobierno-pide-ahorrar-energia-entre-las-1100-de-la-manana-y-las-500-de-la-tarde-que-recomendaciones-por-artefacto-electrico-brindo-fenomeno-el-nino-ultimas-noticia/" rel="noopener noreferrer">El Comercio</a></div>
+          </li>
+          <li>
+            <strong>¿Desde cuándo se pagará el Bono FEN de 500 soles y quiénes serán beneficiarios?</strong>
+            <div class="nota">
+              2 medios: <a href="https://elcomercio.pe/respuestas/tramites/desde-cuando-se-pagara-el-bono-fen-de-500-soles-y-quienes-seran-beneficiarios-tdpe-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://gestion.pe/mix/respuestas/link-oficial-bono-fen-de-s200-consulta-aqui-con-dni-si-eres-beneficiario-cuando-pagan-y-donde-cobrar-el-subsidio-del-midis-nnda-nnrt-noticia/" rel="noopener noreferrer">Gestión</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="3">
+          <li>
+            <strong>Lluvias y huaicos por el fenómeno El Niño EN VIVO: Chosica, Tacna, Tumbes, Piura y Lambayeque soportarán precipitaciones este lunes 28 de diciembre</strong>
+            <div class="nota"><a href="https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Emergencia en Chicama: activación de la quebrada El Oso provoca inundaciones, destruye viviendas y deja decenas de damnificados</strong>
+            <div class="nota"><a href="https://www.infobae.com/peru/2026/12/28/emergencia-en-chicama-activacion-de-la-quebrada-el-oso-provoca-inundaciones-destruye-viviendas-y-deja-decenas-de-damnificados/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>¡Atención! ¿Por qué aumentan las infecciones estomacales en verano y cómo prevenirlas?</strong>
+            <div class="nota"><a href="https://andina.pe/agencia/noticia-atencion-por-aumentan-las-infecciones-estomacales-verano-y-como-prevenirlas-1104975.aspx" rel="noopener noreferrer">Andina</a></div>
+          </li>
+          <li>
+            <strong>Senamhi: lluvias y granizadas amenazan campaña agrícola en Cusco y Apurímac</strong>
+            <div class="nota"><a href="https://andina.pe/agencia/noticia-senamhi-lluvias-y-granizadas-amenazan-campana-agricola-cusco-y-apurimac-1105265.aspx" rel="noopener noreferrer">Andina</a></div>
+          </li>
+          <li>
+            <strong>El gobierno busca reorganizar al menos siete ministerios: ¿Implica una reducción de personal? ¿Va hacia una fusión de oficinas?</strong>
+            <div class="nota"><a href="https://elcomercio.pe/politica/el-gobierno-busca-reorganizar-al-menos-siete-ministerios-implica-una-reduccion-de-personal-va-hacia-una-fusion-de-oficinas-noticia/" rel="noopener noreferrer">El Comercio</a></div>
+          </li>
+          <li>
+            <strong>Más de 2,3 millones de personas expuestas a inundaciones en Lambayeque y La Libertad: las zonas más vulnerables ante las lluvias</strong>
+            <div class="nota"><a href="https://elcomercio.pe/peru/la-libertad/mas-de-23-millones-de-personas-expuestas-a-inundaciones-en-lambayeque-y-la-libertad-las-zonas-mas-vulnerables-ante-las-lluvias-noticia/" rel="noopener noreferrer">El Comercio</a></div>
+          </li>
+          <li>
+            <strong>El Niño impulsa inversiones en tratamiento de agua: ¿cómo se preparan las empresas?</strong>
+            <div class="nota"><a href="https://gestion.pe/economia/empresas/el-nino-impulsa-inversiones-en-tratamiento-de-agua-como-se-preparan-las-empresas-segun-water-partners-empresa-de-ingenieria-de-agua-noticia/" rel="noopener noreferrer">Gestión</a></div>
+          </li>
+          <li>
+            <strong>Dengue: vacunación será hoy de 8 a.m. a 6.30 p.m. Conoce aquí los locales habilitados</strong>
+            <div class="nota"><a href="https://andina.pe/agencia/noticia-dengue-vacunacion-sera-hoy-8-am-a-630-pm-conoce-aqui-los-locales-habilitados-1105267.aspx" rel="noopener noreferrer">Andina</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-27">
+        <h2>Fenómeno El Niño en Perú, 27/12/2026</h2>
+        <p class="nota">144 publicaciones de 22 medios sobre el Perú, reunidas en 78 hechos y resumidas en 20 puntos.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>Dengue: Minsa garantiza disponibilidad de vacunas en centros de salud de Lima y Callao</strong>
+            <div class="nota">
+              6 medios: <a href="https://andina.pe/agencia/noticia-dengue-minsa-garantiza-disponibilidad-vacunas-centros-salud-lima-y-callao-1105225.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://www.gob.pe/institucion/minsa/noticias/1492298-minsa-cerca-de-66-000-ninos-y-jovenes-recibieron-la-vacuna-contra-el-dengue-en-tres-jornadas-en-lima-y-callao" rel="noopener noreferrer">Ministerio de Salud</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/vacunacion-contra-el-dengue-miraflores-registra-largas-colas-mientras-minsa-garantiza-disponibilidad-de-dosis-776979" rel="noopener noreferrer">La República</a>, <a href="https://elcomercio.pe/lima/viceministra-de-salud-asegura-que-se-han-distribuido-80000-vacunas-contra-el-dengue-en-lima-ultimas-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://rpp.pe/politica/gobierno/miraflores-viceministra-de-salud-dice-que-cada-centro-de-salud-tiene-mil-vacunas-contra-el-dengue-para-hoy-noticia-1724576" rel="noopener noreferrer">RPP</a>, <a href="https://www.infobae.com/peru/2026/12/27/vacunacion-contra-el-dengue-en-lima-horario-para-este-domingo-27-de-diciembre-requisitos-a-considerar-y-se-ampliara-la-atencion-el-proximo-fin-de-semana/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Esta es la forma correcta de CONSULTAR tu BONO FEN de 200 soles solo con tu DNI</strong>
+            <div class="nota">
+              5 medios: <a href="https://elcomercio.pe/respuestas/tramites/esta-es-la-forma-correcta-de-consultar-tu-bono-fen-de-200-soles-solo-con-tu-dni-tdpe-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://gestion.pe/mix/respuestas/bono-fen-2026-como-consultar-el-padron-oficial-del-midis-y-verificar-si-tu-hogar-recibira-el-subsidio-de-s200-o-s500-nnda-nnrt-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://www.infobae.com/peru/2026/12/28/bono-fen-de-s200-consulta-si-estas-en-la-lista-de-beneficiarios-y-cuando-podras-cobrar-el-subsidio/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://larepublica.pe/sociedad/2026/12/25/bono-fen-de-s200-link-oficial-del-midis-para-consultar-con-dni-si-eres-beneficiario-1826525" rel="noopener noreferrer">La República</a>, <a href="https://libero.pe/bonos-y-subsidios/peru/2026/12/26/bono-fen-de-s200-fenomeno-nino-link-oficial-consultar-eres-beneficiario-como-cobrar-1525940" rel="noopener noreferrer">Diario Líbero</a></div>
+          </li>
+          <li>
+            <strong>Fuertes lluvias activan quebradas y provocan huaicos en Chosica</strong>
+            <div class="nota">
+              5 medios: <a href="https://gacetaperutv.pe/2026/12/fuertes-lluvias-activan-quebradas-y-provocan-huaicos-en-chosica.html" rel="noopener noreferrer">gacetaperutv</a>, <a href="https://rpp.pe/lima/actualidad/chosica-y-chaclacayo-fuertes-lluvias-activan-quebradas-y-provocan-huaicos-noticia-1724613" rel="noopener noreferrer">RPP</a>, <a href="https://www.infobae.com/peru/2026/12/27/lluvias-generan-descenso-de-huaico-y-activan-quebradas-en-chosica-senamhi-advierte-que-las-precipitaciones-se-extenderan-en-lima/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://diariocorreo.pe/edicion/lima/fuertes-lluvias-provocan-descenso-de-huaicos-en-distintos-sectores-de-lurigancho-chosica-fotos-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/huaico-en-chosica-lluvias-activan-quebradas-tarazona-y-pedregal-y-alertan-a-vecinos-2399139" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>Gobierno declara oficialmente en emergencia el Sistema Eléctrico Nacional hasta mayo de 2027 por fenómeno El Niño</strong>
+            <div class="nota">
+              4 medios: <a href="https://diariocorreo.pe/politica/gobierno-declara-oficialmente-en-emergencia-el-sistema-electrico-nacional-hasta-mayo-de-2027-por-fenomeno-el-nino-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://rpp.pe/politica/gobierno/emergencia-del-sistema-electrico-en-peru-2027-medidas-y-restricciones-por-el-nino-noticia-1724621" rel="noopener noreferrer">RPP</a>, <a href="https://elcomercio.pe/economia/peru/gobierno-oficializa-declaratoria-de-emergencia-al-sistema-electrico-nacional-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://www.infobae.com/peru/2026/12/28/gobierno-emite-decreto-de-emergencia-electrica-ante-el-alza-de-temperaturas-por-el-nino-y-establece-medidas-para-ahorrar-energia-en-peru/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Lluvias en Lima aumentarían su intensidad este lunes 28 de diciembre según Senamhi</strong>
+            <div class="nota">
+              4 medios: <a href="https://www.infobae.com/peru/2026/12/27/lluvias-en-lima-aumentarian-su-intensidad-este-lunes-28-de-diciembre-segun-senamhi/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/" rel="noopener noreferrer">El Comercio</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/senamhi-alerta-lluvias-de-extrema-intensidad-y-temperaturas-de-hasta-37-c-en-la-costa-y-sierra-norte-1154736" rel="noopener noreferrer">La República</a>, <a href="https://willax.pe/actualidad/lima-afronta-lluvias-mas-fuertes-navidad-lunes-28-diciembre" rel="noopener noreferrer">Willax Televisión</a></div>
+          </li>
+          <li>
+            <strong>Puno: Se elevan a 79 los muertos por huaico en San Gabán, mientras reabren parcialmente la Interoceánica</strong>
+            <div class="nota">
+              3 medios: <a href="https://www.infobae.com/peru/2026/12/27/puno-se-elevan-a-79-los-muertos-por-huaico-en-san-gaban-mientras-reabren-parcialmente-la-interoceanica/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/huaico-en-puno-deja-79-fallecidos-familias-damnificadas-piden-reubicacion-y-denuncian-falta-de-prevencion-en-san-gaban-2397438" rel="noopener noreferrer">La República</a>, <a href="https://diariocorreo.pe/edicion/puno/puno-reabren-el-transito-en-el-sector-de-tihuni-tras-cinco-dias-de-bloqueo-por-huaico-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>MIDAGRI anuncia bono, créditos, maquinaria y combustible para proteger la agricultura de Piura ante el fenómeno El Niño</strong>
+            <div class="nota">
+              3 medios: <a href="https://www.gob.pe/institucion/midagri/noticias/1492283-midagri-anuncia-bono-creditos-maquinaria-y-combustible-para-proteger-la-agricultura-de-piura-ante-el-fenomeno-el-nino" rel="noopener noreferrer">Ministerio de Desarrollo Agrario y Riego</a>, <a href="https://andina.pe/agencia/noticia-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-agricultura-piura-1105264.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://www.infobae.com/peru/2026/12/27/gobierno-anuncia-nuevo-bono-creditos-y-combustible-para-proteger-ante-el-fenomeno-el-nino-estos-serian-los-beneficiados/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>La Libertad: Ministerio de Vivienda articula acciones para atender a familias afectadas por activación de quebrada El Oso</strong>
+            <div class="nota">
+              3 medios: <a href="https://www.gob.pe/institucion/vivienda/noticias/1492285-la-libertad-ministerio-de-vivienda-articula-acciones-para-atender-a-familias-afectadas-por-activacion-de-quebrada-el-oso" rel="noopener noreferrer">Ministerio de Vivienda</a>, <a href="https://diariocorreo.pe/peru/la-libertad-desborde-de-quebrada-el-oso-deja-danos-en-redes-electricas-de-chicama-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://larepublica.pe/sociedad/2026/12/27/quebrada-se-activa-por-intensas-lluvias-e-inunda-calles-de-chicama-en-la-libertad-envian-maquinaria-pesada-y-ayuda-humanitaria-288846" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>Keiko Fujimori exhorta a los padres de Loreto a vacunar a sus hijos contra el dengue</strong>
+            <div class="nota">
+              3 medios: <a href="https://peru21.pe/politica/loreto-keiko-fujimori-pide-vacunar-ninos-ante-mas-casos-de-dengue-video/" rel="noopener noreferrer">Perú21</a>, <a href="https://diariocorreo.pe/politica/loreto-keiko-fujimori-exhorto-a-los-padres-a-vacunar-a-sus-hijos-ante-el-incremento-de-casos-de-dengue-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://rpp.pe/peru/actualidad/loreto-keiko-fujimori-pidio-a-los-padres-llevar-a-sus-hijos-a-vacunarse-contra-el-dengue-noticia-1724573" rel="noopener noreferrer">RPP</a></div>
+          </li>
+          <li>
+            <strong>Dengue: EsSalud advierte que ibuprofeno y naproxeno pueden causar hemorragias</strong>
+            <div class="nota">
+              3 medios: <a href="https://andina.pe/agencia/noticia-dengue-essalud-advierte-ibuprofeno-y-naproxeno-pueden-causar-hemorragias-1105215.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://diariocorreo.pe/peru/essalud-advierte-que-el-uso-de-ibuprofeno-y-naproxeno-puede-agravar-el-dengue-y-provocar-hemorragias-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.infobae.com/peru/2026/12/27/dengue-advierten-que-automedicarse-con-ibuprofeno-o-naproxeno-aumenta-el-riesgo-de-hemorragias-en-pacientes/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Áncash: Niña de 9 años con grave cuadro de dengue y neumonía fue trasladada a Lima de emergencia</strong>
+            <div class="nota">
+              3 medios: <a href="https://diariocorreo.pe/peru/ancash-nina-de-9-anos-con-grave-cuadro-de-dengue-y-neumonia-fue-trasladada-a-lima-de-emergencia-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://rpp.pe/peru/ancash/ancash-nina-de-9-anos-que-presenta-grave-cuadro-de-dengue-y-neumonia-fue-trasladada-de-emergencia-a-lima-noticia-1724596" rel="noopener noreferrer">RPP</a>, <a href="https://www.infobae.com/peru/2026/12/27/lambayeque-lima-y-ancash-entre-las-regiones-con-mas-letalidad-por-dengue-en-2026/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Arequipa: Evacuación y ayuda humanitaria a pasajeros afectados por huaicos en Panamericana Sur</strong>
+            <div class="nota">
+              2 medios: <a href="https://www.gob.pe/institucion/vivienda/noticias/1492261-arequipa-evacuacion-y-ayuda-humanitaria-a-pasajeros-afectados-por-huaicos-en-panamericana-sur" rel="noopener noreferrer">Ministerio de Vivienda</a>, <a href="https://diariocorreo.pe/edicion/lima/llegan-a-lima-85-pasajeros-varados-por-huaicos-en-arequipa-a-bordo-del-avion-presidencial-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>Comando FEN: MTC anuncia ruta alterna que conecta Lima y Arequipa</strong>
+            <div class="nota">
+              2 medios: <a href="https://andina.pe/agencia/noticia-comando-fen-mtc-anuncia-ruta-alterna-conecta-lima-y-arequipa-1105260.aspx" rel="noopener noreferrer">Andina</a>, <a href="https://www.infobae.com/peru/2026/12/28/panamericana-sur-permanecera-cerrada-durante-15-dias-por-huaicos-mtc-instalara-puente-modular-en-ocona-y-habilitara-ruta-alterna/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Crecida del río Piura pone en alerta al Bajo Piura</strong>
+            <div class="nota">
+              2 medios: <a href="https://diariocorreo.pe/edicion/piura/crecida-del-rio-piura-pone-en-alerta-al-bajo-piura-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.infobae.com/peru/2026/12/27/alerta-naranja-en-piura-por-el-aumento-del-caudal-del-rio-y-el-avance-de-la-crecida-hacia-el-bajo-piura/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Fuertes lluvias en Tacna provocan huaicos en la vía Costanera</strong>
+            <div class="nota">
+              2 medios: <a href="https://gestion.pe/peru/fuertes-lluvias-en-tacna-provocan-huaicos-en-la-via-costanera-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://rpp.pe/peru/actualidad/tacna-transito-cerrado-en-los-kilometros-68-y-108-de-la-via-costanera-por-las-fuertes-lluvias-noticia-1724592" rel="noopener noreferrer">RPP</a></div>
+          </li>
+          <li>
+            <strong>Keiko Fujimori sobre huaico en San Gabán: "Todavía faltan encontrar seis o siete cuerpos"</strong>
+            <div class="nota">
+              2 medios: <a href="https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-que-aun-faltan-encontrar-seis-o-siete-cuerpos-tras-huaico-ocurrido-en-san-gaban-noticia-1724624" rel="noopener noreferrer">RPP</a>, <a href="https://diariocorreo.pe/politica/keiko-fujimori-se-pronuncia-sobre-huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>Premier Luis Galarreta ya no viajará a la cena del Escudo de las Américas</strong>
+            <div class="nota">
+              2 medios: <a href="https://gestion.pe/peru/premier-luis-galarreta-participara-en-cena-de-lideres-del-escudo-de-las-americas-la-agenda-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://rpp.pe/politica/gobierno/keiko-fujimori-luis-galarreta-ya-no-viajara-a-miami-para-asistir-a-la-invitacion-de-la-cena-del-presidente-de-estados-unidos-donald-trump-noticia-1724627" rel="noopener noreferrer">RPP</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="18">
+          <li>
+            <strong>El Niño provoca decenas de muertos en Latinoamérica en medio de las festividades de fin de año</strong>
+            <div class="nota"><a href="https://www.rfi.fr/es/am%C3%A9ricas/20261227-el-ni%C3%B1o-provoca-decenas-de-muertos-en-latinoam%C3%A9rica-en-medio-de-las-festividades-de-fin-de-a%C3%B1o" rel="noopener noreferrer">RFI Américas</a></div>
+          </li>
+          <li>
+            <strong>Percy Fiestas denuncia equipos desaparecidos y falta de prevención ante El Niño en Veintiséis de Octubre</strong>
+            <div class="nota"><a href="https://walac.pe/percy-fiestas-denuncia-equipos-desaparecidos-y-falta-de-prevencion-ante-el-nino-en-veintiseis-de-octubre/" rel="noopener noreferrer">Walac (Piura)</a></div>
+          </li>
+          <li>
+            <strong>Preocupación por el dengue en Ica: la región ya registra 5 muertes y más de 2500 casos</strong>
+            <div class="nota"><a href="https://diariocorreo.pe/edicion/ica/ica-mas-de-2500-contagios-de-dengue-frente-a-los-512-registrados-en-2025-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-26">
+        <h2>Fenómeno El Niño en Perú, 26/12/2026</h2>
+        <p class="nota">72 publicaciones de 20 medios sobre el Perú, reunidas en 44 hechos y resumidas en 20 puntos.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>SENAMHI advierte riesgo de desbordes e inundaciones por crecidas de ríos en la costa norte</strong>
+            <div class="nota">
+              5 medios: <a href="https://www.gob.pe/institucion/senamhi/noticias/1492224-senamhi-advierte-riesgo-de-desbordes-e-inundaciones-por-crecidas-de-rios-en-la-costa-norte" rel="noopener noreferrer">SENAMHI</a>, <a href="https://walac.pe/senamhi-advierte-riesgo-de-desbordes-en-los-rios-chira-piura-y-tumbes-por-intensas-lluvias/" rel="noopener noreferrer">Walac (Piura)</a>, <a href="https://diariocorreo.pe/edicion/piura/rio-piura-senamhi-advierte-crecida-hacia-el-bajo-piura-y-alerta-por-caudal-de-hasta-1700-ms-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.expreso.com.pe/actualidad/piura-y-tumbes-en-alerta-por-crecida-de-rios-senamhi-advierte-posibles-inundaciones-clima-noticia/1342792/" rel="noopener noreferrer">Diario Expreso</a>, <a href="https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-ultimas-noticias-zonas-afectadas-y-pronostico-del-clima-hoy-segun-el-senamhi-coen-indeci-piura-tumbes-indeci-lbposting-noticia/" rel="noopener noreferrer">El Comercio</a></div>
+          </li>
+          <li>
+            <strong>Bono FEN de S/ 200: conoce los 7 requisitos para acceder al subsidio</strong>
+            <div class="nota">
+              4 medios: <a href="https://larepublica.pe/sociedad/2026/12/26/bono-fen-de-s-200-conoce-los-7-requisitos-para-acceder-al-subsidio-1621750" rel="noopener noreferrer">La República</a>, <a href="https://www.infobae.com/peru/2026/12/24/bono-fen-de-s200-link-ya-se-puede-consultar-con-dni-para-saber-si-cobraras/" rel="noopener noreferrer">Infobae Perú</a>, <a href="https://gestion.pe/mix/respuestas/link-para-consultar-bono-fen-de-s200-requisitos-y-quienes-quedan-excluidos-del-pago-nnda-nnrt-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://elpopular.pe/actualidad/2026/12/26/bono-fen-de-s200-y-s500-quienes-pueden-cobrar-ambos-subsidios-y-obtener-s700-revisa-el-link-de-consulta-via-pension-65-1905410" rel="noopener noreferrer">Diario el Popular</a></div>
+          </li>
+          <li>
+            <strong>Minsa: cerca de 31 mil personas se vacunaron contra el dengue en dos jornadas en Lima Metropolitana y el Callao</strong>
+            <div class="nota">
+              3 medios: <a href="https://www.gob.pe/institucion/minsa/noticias/1492233-minsa-cerca-de-31-mil-personas-se-vacunaron-contra-el-dengue-en-dos-jornadas-en-lima-metropolitana-y-el-callao" rel="noopener noreferrer">Ministerio de Salud</a>, <a href="https://diariocorreo.pe/edicion/lima/dengue-mas-de-30-mil-ciudadanos-recibieron-vacuna-gratuita-en-lima-y-callao-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://larepublica.pe/sociedad/2026/12/26/vacunacion-contra-el-dengue-padres-esperan-hasta-5-horas-bajo-el-sol-para-inmunizar-a-sus-hijos-en-lima-y-callao-1728454" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>Senamhi advierte lluvias de hasta 80 mm y temperaturas de 37 °C en el norte del país</strong>
+            <div class="nota">
+              3 medios: <a href="https://walac.pe/senamhi-advierte-lluvias-de-hasta-80-mm-y-temperaturas-de-37-c-en-el-norte-del-pais/" rel="noopener noreferrer">Walac (Piura)</a>, <a href="https://larepublica.pe/sociedad/2026/12/26/norte-del-pais-soportara-lluvias-de-hasta-80-mm-y-temperaturas-de-37-c-alerta-senamhi-961792" rel="noopener noreferrer">La República</a>, <a href="https://diariocorreo.pe/edicion/lambayeque/senamhi-alerta-por-lluvias-y-calor-extremo-de-hasta-37-c-en-lambayeque-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>Ministro de Vivienda coordina traslado de pasajeros varados y trabajos de limpieza en la Panamericana Sur por huaicos en Arequipa</strong>
+            <div class="nota">
+              2 medios: <a href="https://www.gob.pe/institucion/vivienda/noticias/1492234-ministro-de-vivienda-coordina-traslado-de-pasajeros-varados-y-trabajos-de-limpieza-en-la-panamericana-sur-por-huaicos-en-arequipa" rel="noopener noreferrer">Ministerio de Vivienda</a>, <a href="https://diariocorreo.pe/edicion/arequipa/arequipa-huaico-provoco-otro-forado-en-la-panamericana-sur-en-chira-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>El Niño deja más de 300 muertos en Sudamérica tras aludes y crecidas</strong>
+            <div class="nota">
+              2 medios: <a href="https://eldeber.com.bo/pais/nino-deja-300-muertos-sudamerica-aludes-crecidas_1798374980" rel="noopener noreferrer">EL DEBER</a>, <a href="https://larepublica.pe/mundo/2026/12/26/fenomeno-de-el-nino-golpea-ecuador-peru-paraguay-y-brasil-con-inundaciones-temperaturas-record-y-decenas-de-muertos-1007188" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>Carretera Central: se restablece el paso vehicular tras afectación de la vía por huaico en San Mateo</strong>
+            <div class="nota">
+              2 medios: <a href="https://larepublica.pe/sociedad/2026/12/26/carretera-central-se-restablece-el-paso-vehicular-tras-afectacion-de-la-via-por-huaico-en-san-mateo-1715012" rel="noopener noreferrer">La República</a>, <a href="https://gestion.pe/peru/carretera-central-permanece-bloqueada-en-san-mateo-tras-huaico-reportan-vehiculos-varados-noticia/" rel="noopener noreferrer">Gestión</a></div>
+          </li>
+          <li>
+            <strong>Cierran puentes Sánchez Cerro y Cáceres ante crecida del río Piura</strong>
+            <div class="nota">
+              2 medios: <a href="https://walac.pe/cierran-puente-sanchez-cerro-y-caceres-ante-crecida-del-rio-piura/" rel="noopener noreferrer">Walac (Piura)</a>, <a href="https://www.cutivalu.pe/cierran-puentes-sanchez-cerro-y-caceres-por-crecida-del-rio-piura-que-supera-los-1000-m%c2%b3-s/" rel="noopener noreferrer">Radio Cutivalú (Piura)</a></div>
+          </li>
+          <li>
+            <strong>El Niño: Ejecutivo asumirá operación de los SARE y motobombas para acelerar respuesta</strong>
+            <div class="nota">
+              2 medios: <a href="https://gestion.pe/peru/el-nino-ejecutivo-asumira-operacion-de-los-sare-y-motobombas-para-acelerar-respuesta-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://www.gob.pe/institucion/pcm/noticias/1492190-ejecutivo-asumira-operacion-de-los-sare-y-las-motobombas-para-acelerar-respuesta-ante-lluvias-intensas-por-el-fenomeno-el-nino" rel="noopener noreferrer">Presidencia del Consejo de Ministros</a></div>
+          </li>
+          <li>
+            <strong>Río Rímac supera el umbral amarillo tras incremento de su caudal por las lluvias en Lima</strong>
+            <div class="nota">
+              2 medios: <a href="https://diariocorreo.pe/edicion/lima/rio-rimac-supera-el-umbral-amarillo-tras-incremento-de-su-caudal-por-las-lluvias-en-lima-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a>, <a href="https://larepublica.pe/sociedad/2026/12/26/crece-el-caudal-del-rio-rimac-supera-el-umbral-amarillo-y-preven-lluvias-hasta-el-28-de-diciembre-1799980" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>La Libertad: Lluvias golpean la costa en plena Nochebuena</strong>
+            <div class="nota">
+              2 medios: <a href="https://diariocorreo.pe/edicion/la-libertad/la-libertad-lluvias-golpean-la-costa-en-plena-nochebuena-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a>, <a href="https://evidencia.pe/lluvias-golpean-el-sur-huaicos-inundaciones-y-vias-bloqueadas/" rel="noopener noreferrer">evidencia.pe</a></div>
+          </li>
+          <li>
+            <strong>Trabajadores podrán denunciar ante Sunafil cambios laborales irregulares por el Fenómeno El Niño</strong>
+            <div class="nota">
+              2 medios: <a href="https://larepublica.pe/sociedad/2026/12/26/trabajadores-podran-denunciar-ante-sunafil-cambios-laborales-irregulares-por-el-fenomeno-el-nino-1912508" rel="noopener noreferrer">La República</a>, <a href="https://diariocorreo.pe/politica/fenomeno-el-nino-ministerio-de-trabajo-abrira-ventanilla-para-denunciar-anonimamente-abusos-laborales-ante-sunafil-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>Cusco: OEFA inspecciona botadero municipal tras emergencia por deslizamiento de basura</strong>
+            <div class="nota">
+              2 medios: <a href="https://diariocorreo.pe/edicion/cusco/cusco-oefa-inspecciona-botadero-municipal-tras-emergencia-por-deslizamiento-de-basura-noticia/" rel="noopener noreferrer">Correo</a>, <a href="https://www.gob.pe/institucion/oefa/noticias/1492216-minam-oefa-intensifica-supervision-en-botadero-de-jaquira-tras-deslizamiento-de-residuos-en-cusco" rel="noopener noreferrer">Ministerio del Ambiente</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="14">
+          <li>
+            <strong>Ecuador sufre un deslave que deja más de 17 muertos y recuerda la tragedia de Puno, donde un huaico que deja 74 fallecidos</strong>
+            <div class="nota"><a href="https://www.infobae.com/peru/2026/12/27/ecuador-sufre-un-deslave-que-deja-mas-de-17-muertos-y-recuerda-la-tragedia-de-puno-donde-un-huaico-que-deja-74-fallecidos/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Gobierno de Keiko Fujimori declara en emergencia el sistema eléctrico del Perú hasta mayo de 2027 por El Niño: ¿qué medidas regirán?</strong>
+            <div class="nota"><a href="https://caretas.pe/politica/gobierno-de-keiko-fujimori-declara-en-emergencia-el-sistema-electrico-del-peru-hasta-mayo-de-2027-por-el-nino-que-medidas-regiran/" rel="noopener noreferrer">Caretas</a></div>
+          </li>
+          <li>
+            <strong>Dengue mata a obstetra y a sereno en la región La Libertad</strong>
+            <div class="nota"><a href="https://diariocorreo.pe/edicion/la-libertad/la-libertad-dengue-mata-a-obstetra-y-a-sereno-en-la-region-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>Pisco reporta tres fallecidos a causa del dengue mientras otro deceso está en investigación</strong>
+            <div class="nota"><a href="https://diariocorreo.pe/edicion/ica/ica-reportan-tres-fallecidos-a-causa-del-dengue-mientras-otro-deceso-esta-en-investigacion-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>Carretera Sullana-Tambogrande colapsa por fuertes lluvias en Piura: pobladores de seis caseríos quedan aislados</strong>
+            <div class="nota"><a href="https://www.infobae.com/peru/2026/12/27/carretera-sullana-tambogrande-colapsa-por-fuertes-lluvias-en-piura-pobladores-de-seis-caserios-quedan-aislados/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Lluvias y altas temperaturas por El Niño reducen la cosecha de arroz en la costa norte, ¿dónde se produce más y qué pasa con los precios?</strong>
+            <div class="nota"><a href="https://elcomercio.pe/economia/lluvias-y-altas-temperaturas-por-el-nino-reducen-la-cosecha-de-arroz-en-la-costa-norte-donde-se-produce-mas-y-que-pasa-con-los-precios-noticia/" rel="noopener noreferrer">El Comercio</a></div>
+          </li>
+          <li>
+            <strong>Perú: científicos y recolectores se unen para monitorear la pérdida de praderas de macroalgas por El Niño</strong>
+            <div class="nota"><a href="https://es.mongabay.com/2026/12/peru-cientificos-recolectores-monitorear-perdida-praderas-macroalgas-el-nino/" rel="noopener noreferrer">Mongabay Latam</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-25">
+        <h2>Fenómeno El Niño en Perú, 25/12/2026</h2>
+        <p class="nota">20 publicaciones de 13 medios sobre el Perú, reunidas en 16 hechos y resumidas en 7 puntos.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>Arequipa: huaicos y derrumbes mantienen bloqueados cuatro tramos de la Panamericana Sur</strong>
+            <div class="nota">
+              2 medios: <a href="https://diariocorreo.pe/edicion/arequipa/arequipa-huaicos-y-derrumbes-mantienen-bloqueados-cuatro-tramos-de-la-panamericana-sur-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a>, <a href="https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>Carretera Central sigue bloqueada desde Nochebuena: huaico en San Mateo mantiene varados a cientos de vehículos y viajeros</strong>
+            <div class="nota">
+              2 medios: <a href="https://larepublica.pe/sociedad/2026/12/25/carretera-central-sigue-bloqueada-desde-nochebuena-huaico-en-san-mateo-mantiene-varados-a-cientos-de-vehiculos-y-viajeros-1431900" rel="noopener noreferrer">La República</a>, <a href="http://peru21.pe/lima/no-hay-pase-huancayo-carretera-central-esta-bloqueada-por-huaico-en-plena-navidad-video/" rel="noopener noreferrer">Perú21</a></div>
+          </li>
+          <li>
+            <strong>Senamhi alerta por tres días de lluvias intensas en Lima y otras regiones: precipitaciones llegarán hasta los 100 mm/día</strong>
+            <div class="nota">
+              2 medios: <a href="https://www.exitosanoticias.pe/actualidad/senamhi-alerta-tres-dias-lluvias-intensas-lima-otras-regiones-precipitaciones-llegaran-100-mmdia-n191178" rel="noopener noreferrer">Exitosa Noticias</a>, <a href="https://caretas.pe/sociedad/navidad-con-lluvias-y-calor-en-lima-senamhi-alerta-por-precipitaciones-y-temperaturas-de-mas-de-33-c-en-la-capital/" rel="noopener noreferrer">Caretas</a></div>
+          </li>
+          <li>
+            <strong>Fenómeno El Niño: Gobierno aprueba medidas extraordinarias para enfrentar la emergencia hasta fines de 2027</strong>
+            <div class="nota">
+              2 medios: <a href="http://peru21.pe/peru/fenomeno-el-nino-gobierno-aprueba-medidas-de-emergencia-hasta-2027/" rel="noopener noreferrer">Perú21</a>, <a href="https://www.gob.pe/institucion/vivienda/noticias/1492187-gobierno-aprueba-medidas-extraordinarias-para-fortalecer-respuesta-ante-el-fenomeno-el-nino" rel="noopener noreferrer">Ministerio de Vivienda</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="5">
+          <li>
+            <strong>Lambayeque enfrenta una alerta sanitaria por lluvias: seis muertos por leptospirosis y más de 31 mil casos de dengue</strong>
+            <div class="nota"><a href="https://www.infobae.com/peru/2026/12/25/lambayeque-enfrenta-una-alerta-sanitaria-por-lluvias-seis-muertos-por-leptospirosis-y-mas-de-31-mil-casos-de-dengue/" rel="noopener noreferrer">Infobae Perú</a></div>
+          </li>
+          <li>
+            <strong>Dengue en Lambayeque: dos trabajadoras de salud mueren y 84 empleados se infectan</strong>
+            <div class="nota"><a href="https://diariocorreo.pe/edicion/lambayeque/dengue-en-lambayeque-dos-trabajadoras-de-salud-mueren-y-84-empleados-se-infectan-noticia/" rel="noopener noreferrer">Correo, ediciones regionales</a></div>
+          </li>
+          <li>
+            <strong>Produce pide no recoger ni consumir peces varados en las playas</strong>
+            <div class="nota"><a href="https://gestion.pe/peru/produce-sobre-varazon-masiva-de-peces-en-playas-no-recoger-ni-consumir-noticia/" rel="noopener noreferrer">Gestión</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-24">
+        <h2>Fenómeno El Niño en Perú, 24/12/2026</h2>
+        <p class="nota">13 publicaciones de 11 medios sobre el Perú, reunidas en 10 hechos y resumidas en 5 puntos.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>Senamhi alerta lluvias extremas en Tumbes, Piura y Lambayeque durante la Navidad</strong>
+            <div class="nota">
+              3 medios: <a href="https://gestion.pe/peru/senamhi-alerta-lluvias-extremas-en-tumbes-piura-y-lambayeque-durante-la-navidad-noticia/" rel="noopener noreferrer">Gestión</a>, <a href="https://www.exitosanoticias.pe/exitosa-peru/senamhi-anuncia-lluvias-extremas-plena-navidad-11-provincias-tumbes-piura-lambayeque-n191077" rel="noopener noreferrer">Exitosa Noticias</a>, <a href="https://diariocorreo.pe/peru/senamhi-alerta-por-lluvias-extremas-en-11-provincias-de-tumbes-piura-y-lambayeque-durante-navidad-noticia/" rel="noopener noreferrer">Correo</a></div>
+          </li>
+          <li>
+            <strong>El Niño azota a Sudamérica con inundaciones, deslizamientos y decenas de víctimas fatales</strong>
+            <div class="nota">
+              2 medios: <a href="https://www.perfil.com/sociedad/el-nino-azota-a-sudamerica-con-inundaciones-deslizamientos-y-decenas-de-victimas-fatales-a50-aim6N1V42H0H" rel="noopener noreferrer">Perfil</a>, <a href="https://www.canal12misiones.com/noticias-de-misiones/internacionales-2/el-nino-golpea-a-sudamerica" rel="noopener noreferrer">Canal Doce Misiones</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="3">
+          <li>
+            <strong>¿Habrá apagón masivo en Perú? Gobierno declara en EMERGENCIA el sistema eléctrico a nivel nacional: esto se sabe</strong>
+            <div class="nota"><a href="https://elpopular.pe/actualidad/2026/12/24/habra-cortes-de-luz-continuos-gobierno-declara-en-emergencia-el-sistema-electrico-a-nivel-nacional-esto-se-sabe-2165040" rel="noopener noreferrer">Diario el Popular</a></div>
+          </li>
+          <li>
+            <strong>Dengue en Perú: casos superan los 200.000 y SINADEF identifica 621 fallecidos asociados</strong>
+            <div class="nota"><a href="https://larepublica.pe/sociedad/2026/12/24/peru-registra-mas-de-196000-casos-de-dengue-y-393-fallecidos-en-medio-de-la-emergencia-sanitaria-2050968" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>El Niño amenaza al Perú con huaicos,</strong>
+            <div class="nota"><a href="https://diarioelpueblo.com.pe/2026/12/24/8-1-134/" rel="noopener noreferrer">Diario El Pueblo</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-23">
+        <h2>Fenómeno El Niño en Perú, 23/12/2026</h2>
+        <p class="nota">19 publicaciones de 13 medios sobre el Perú, reunidas en 17 hechos y resumidas en 9 puntos.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>Tras su recuperación: liberan seis aves marinas que fueron afectadas por el fenómeno El Niño</strong>
+            <div class="nota">
+              2 medios: <a href="https://www.actualidadambiental.pe/tras-su-recuperacion-liberan-seis-aves-marinas-que-fueron-afectadas-por-el-fenomeno-el-nino/" rel="noopener noreferrer">Actualidad Ambiental</a>, <a href="https://inforegion.pe/liberan-a-seis-aves-marinas-afectadas-por-el-fenomeno-el-nino-tras-recuperarse-en-centro-especializado-de-lima/" rel="noopener noreferrer">Inforegión</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="2">
+          <li>
+            <strong>SENAMHI: Lima y Callao registran récords históricos de temperatura en diciembre por El Niño Costero</strong>
+            <div class="nota"><a href="https://www.gob.pe/institucion/senamhi/noticias/1491848-senamhi-lima-y-callao-registran-records-historicos-de-temperatura-en-diciembre-por-el-nino-costero" rel="noopener noreferrer">SENAMHI</a></div>
+          </li>
+          <li>
+            <strong>Perú intensifica la búsqueda de víctimas de deslizamiento de lodo y roca que deja al menos 34 muertos</strong>
+            <div class="nota"><a href="https://es.mongabay.com/2026/12/peru-intensifica-busqueda-victimas-deslizamiento-lodo-roca-34-muertos/" rel="noopener noreferrer">Mongabay Latam</a></div>
+          </li>
+          <li>
+            <strong>Fenómeno El Niño: Tumbes, Piura y Lambayeque en alerta por pronóstico de lluvias extremas</strong>
+            <div class="nota"><a href="https://andina.pe/agencia/noticia-fenomeno-nino-tumbes-piura-y-lambayeque-alerta-pronostico-lluvias-extremas-1105015.aspx" rel="noopener noreferrer">Andina</a></div>
+          </li>
+          <li>
+            <strong>Comando FEN: ANA supera los 4.6 millones de m³ de material retirado y alcanza cerca de 70 kilómetros de ríos intervenidos</strong>
+            <div class="nota"><a href="https://www.gob.pe/institucion/ana/noticias/1491710-comando-fen-ana-supera-los-4-6-millones-de-m-de-material-retirado-y-alcanza-cerca-de-70-kilometros-de-rios-intervenidos" rel="noopener noreferrer">Autoridad Nacional del Agua (ANA)</a></div>
+          </li>
+          <li>
+            <strong>Pobreza en Perú: IPE advierte que hasta 350.000 personas podrían caer en esta condición por El Niño y la inflación</strong>
+            <div class="nota"><a href="https://caretas.pe/sociedad/pobreza-en-peru-ipe-advierte-que-hasta-350-000-personas-podrian-caer-en-esta-condicion-por-el-nino-y-la-inflacion/" rel="noopener noreferrer">Caretas</a></div>
+          </li>
+          <li>
+            <strong>Sudamérica soporta los embates de El Niño en Navidad</strong>
+            <div class="nota"><a href="https://fpp.org.pe/sudamerica-soporta-los-embates-del-fenomeno-el-nino/" rel="noopener noreferrer">fpp</a></div>
+          </li>
+          <li>
+            <strong>Minsa impulsa inversión de más de S/ 2 millones para fortalecer la atención frente al dengue en Lambayeque</strong>
+            <div class="nota"><a href="https://www.gob.pe/institucion/minsa/noticias/1491887-minsa-impulsa-inversion-de-mas-de-s-2-millones-para-fortalecer-la-atencion-frente-al-dengue-en-lambayeque" rel="noopener noreferrer">Ministerio de Salud</a></div>
+          </li>
+          <li>
+            <strong>Lima: Ministerio de Vivienda trabaja en cinco puntos críticos para proteger a más de 11 mil pobladores ante el FEN</strong>
+            <div class="nota"><a href="https://www.gob.pe/institucion/vivienda/noticias/1491844-lima-ministerio-de-vivienda-trabaja-en-cinco-puntos-criticos-para-proteger-a-mas-de-11-mil-pobladores-ante-el-fen" rel="noopener noreferrer">Ministerio de Vivienda</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+      <article class="noticias panel parte" id="noticias-peru-2026-12-22">
+        <h2>Fenómeno El Niño en Perú, 22/12/2026</h2>
+        <p class="nota">15 publicaciones de 10 medios sobre el Perú, reunidas en 13 hechos y resumidas en 8 puntos.</p>
+        <h3>Lo que cuentan varios medios</h3>
+        <ol start="1">
+          <li>
+            <strong>Huancavelica: Minsa garantiza atención médica a familias afectadas por deslizamiento en Ascensión</strong>
+            <div class="nota">
+              2 medios: <a href="https://www.gob.pe/institucion/minsa/noticias/1491290-huancavelica-minsa-garantiza-atencion-medica-a-familias-afectadas-por-deslizamiento-en-ascension" rel="noopener noreferrer">Ministerio de Salud</a>, <a href="https://www.gob.pe/institucion/vivienda/noticias/1491459-huancavelica-gobierno-entrega-modulos-temporales-de-vivienda-a-familias-afectadas-por-deslizamiento-en-ascension" rel="noopener noreferrer">Ministerio de Vivienda</a></div>
+          </li>
+        </ol>
+        <h3>Además, en un solo medio</h3>
+        <ol start="2">
+          <li>
+            <strong>MEF estima que fenómeno El Niño restará 1,5 puntos al PBI de Perú en 2027</strong>
+            <div class="nota"><a href="https://larepublica.pe/economia/2026/12/22/mef-estima-que-fenomeno-el-nino-restara-15-puntos-al-pbi-de-peru-en-2027-hnews-527340" rel="noopener noreferrer">La República</a></div>
+          </li>
+          <li>
+            <strong>Perú: con la muerte masiva de conchas de abanico por El Niño, toca fondo la crisis de sus cultivadores en Sechura</strong>
+            <div class="nota"><a href="https://es.mongabay.com/2026/12/peru-muerte-masiva-conchas-abanico-el-nino-toca-fondo-crisis-cultivadores-sechura/" rel="noopener noreferrer">Mongabay Latam</a></div>
+          </li>
+          <li>
+            <strong>Lambayeque: Ejército recibe apoyo de empresa privada para afrontar emergencias por El Niño</strong>
+            <div class="nota"><a href="https://andina.pe/agencia/noticia-lambayeque-ejercito-recibe-apoyo-empresa-privada-para-afrontar-emergencias-por-nino-1104903.aspx" rel="noopener noreferrer">Andina</a></div>
+          </li>
+          <li>
+            <strong>Ministro Vinelli anuncia herramientas para mitigar impactos del Fenómeno El Niño en Lima</strong>
+            <div class="nota"><a href="https://www.gob.pe/institucion/midagri/noticias/1491318-ministro-vinelli-anuncia-herramientas-para-mitigar-impactos-del-fenomeno-el-nino-en-lima" rel="noopener noreferrer">Ministerio de Desarrollo Agrario y Riego</a></div>
+          </li>
+          <li>
+            <strong>Senamhi alerta por lluvias intensas en Piura, Tumbes, Lambayeque y otras regiones durante Navidad</strong>
+            <div class="nota"><a href="https://www.exitosanoticias.pe/exitosa-peru/senamhi-alerta-lluvias-intensas-piura-tumbes-lambayeque-otras-regiones-durante-navidad-n190940" rel="noopener noreferrer">Exitosa Noticias</a></div>
+          </li>
+          <li>
+            <strong>Llata reunió a productores en su primera expoferia ganadera en medio de pérdidas agropecuarias por déficit hídrico</strong>
+            <div class="nota"><a href="https://inforegion.pe/llata-reunio-a-productores-en-su-primera-expoferia-ganadera-en-medio-de-perdidas-agropecuarias-por-deficit-hidrico/" rel="noopener noreferrer">Inforegión</a></div>
+          </li>
+          <li>
+            <strong>SENAMHI coordina acciones preventivas ante El Niño con autoridades electas de Piura</strong>
+            <div class="nota"><a href="https://www.gob.pe/institucion/senamhi/noticias/1490848-senamhi-coordina-acciones-preventivas-ante-el-nino-con-autoridades-electas-de-piura" rel="noopener noreferrer">SENAMHI</a></div>
+          </li>
+        </ol>
+        <p class="nota">Selección hecha con reglas, sin interpretar ni contrastar cifras. Los títulos son textuales de los medios. Que varios coincidan no lo confirma: pueden repetir el mismo comunicado.</p>
+      </article>
+    </div>
+    <div class="pais" id="noticias-ecuador">
+      <p>Todavía no hay noticias de Ecuador.</p>
+    </div>
+    <div class="pais" id="noticias-bolivia">
+      <p>Todavía no hay noticias de Bolivia.</p>
+    </div>
   </section>
   <footer class="nota">
-    <p>Página no oficial, elaborada con los reportes que publica INDECI. Cada cifra es la del reporte más reciente y reemplaza a la anterior: puede subir o bajar. No se suman reportes ni emergencias. Ante cualquier duda, vale el reporte original enlazado.</p>
+    <p>Página no oficial. Las emergencias son solo del Perú y salen de los reportes que publica INDECI; las noticias, de los medios e instituciones enlazados. Cada cifra es la del reporte más reciente y reemplaza a la anterior: puede subir o bajar. No se suman reportes ni emergencias. Ante cualquier duda, vale el reporte original enlazado.</p>
   </footer>
 </main><script>
 (function () {
   var d = document, raiz = d.documentElement, vistas = d.querySelectorAll('[data-vista]'), alto = 0, por = {}; raiz.className = 'js';
   // Sin identificadores, el navegador no desplaza la página por su cuenta al cambiar de sección.
-  d.querySelectorAll('[data-vista], .parte').forEach(function (x) { por[x.id] = x; x.dataset.id = x.id; x.removeAttribute('id'); });
+  d.querySelectorAll('[data-vista], .pais, .parte').forEach(function (x) { por[x.id] = x; x.dataset.id = x.id; x.removeAttribute('id'); });
   function marcar(a, si) { if (si) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }
   function ver() {
-    var h = decodeURIComponent(location.hash.slice(1)), el = por[h], vista = el && el.closest('[data-vista]') || vistas[0];
+    var h = decodeURIComponent(location.hash.slice(1)).replace(/^noticias-(?=\d)/, 'noticias-peru-'), el = por[h], vista = el && el.closest('[data-vista]') || vistas[0];
     vistas.forEach(function (v) { v.hidden = v !== vista; });
     d.querySelectorAll('.principal a').forEach(function (a) { marcar(a, a.getAttribute('href') === '#' + vista.dataset.id); });
-    var partes = vista.querySelectorAll('.parte'), una = el && el.classList.contains('parte') ? el : partes[0];
+    // En Noticias, primero el país y dentro de él el día.
+    var pais = el && el.closest('.pais') || vista.querySelector('.pais');
+    vista.querySelectorAll('.pais').forEach(function (p) { p.hidden = p !== pais; });
+    vista.querySelectorAll('.paises a').forEach(function (a) { marcar(a, a.getAttribute('href') === '#' + pais.dataset.id); });
+    var partes = vista.querySelectorAll('.parte'), una = el && el.classList.contains('parte') ? el : (pais || vista).querySelector('.parte');
     partes.forEach(function (p) { p.hidden = p !== una; });
     vista.querySelectorAll('.lista a, .dias a').forEach(function (a) { marcar(a, una && a.getAttribute('href') === '#' + una.dataset.id); });
     var doble = vista.querySelector('.doble'), dentro = !!(el && el.classList.contains('ficha')), antes = doble && doble.hasAttribute('data-detalle');
