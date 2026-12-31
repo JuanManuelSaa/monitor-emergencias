@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'sha256-6ICll0jKkDXv71IdOhDoEab45izGNJq9EwelvGSZBXU='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Monitor de emergencias</title><style>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; script-src 'sha256-RFnK1P57I8W2G/VOpwIc6VySTnII961wH2rLOefhYkQ='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex"><link rel="icon" href="data:,"><title>Monitor de emergencias</title><style>
 :root { color-scheme: light dark; --fondo:#f6f7f9; --panel:#fff; --suave:#eef2f8; --tinta:#1d2433; --tinta2:#4a5568; --linea:#dde2ea; --acento:#2a5fb0; --marca:#1f3864; --aviso:#fff0c2; --aviso-t:#6b4a00; }
 @media (prefers-color-scheme: dark) { :root { --fondo:#101318; --panel:#191d24; --suave:#242b36; --tinta:#eef1f6; --tinta2:#aab4c3; --linea:#303845; --acento:#86b0f2; --marca:#c9dafa; --aviso:#4a3a10; --aviso-t:#ffe3a0; } }
 * { box-sizing: border-box; }
@@ -22909,12 +22909,13 @@ footer { margin: 2rem 0; }
   function vale(p) { return !p.dataset.grupo || toca(p.dataset.grupo); }
   // 'lluvias:12 huaico:' -> valores de los eventos elegidos
   function partes(t) { return t.split(' ').map(function (p) { return p.split(':'); }).filter(function (p) { return elegido(p[0]); }).map(function (p) { return p[1]; }); }
+  function une(a) { var u = a[a.length - 1]; return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + (/^«?i/i.test(u) ? ' e ' : ' y ') + u; }
   function dia(f) { return f.split('-').reverse().join('/'); }
   function filtrar() {
     var marcadas = casillas.filter(function (c) { return c.checked; }), nombres = marcadas.map(function (c) { return c.parentNode.textContent.trim(); });
-    var lista = nombres.map(function (n) { return '«' + n + '»'; }), ultimo = lista.pop(), etiqueta = !ultimo ? '' : lista.length ? ' de los eventos ' + lista.join(', ') + ' y ' + ultimo : ' del evento ' + ultimo;
+    var lista = nombres.map(function (n) { return '«' + n + '»'; }), etiqueta = !lista.length ? '' : (lista.length > 1 ? ' de los eventos ' : ' del evento ') + une(lista);
     activos = marcadas.map(function (c) { return c.value; });
-    d.getElementById('elegidos').textContent = !nombres.length ? 'todos' : nombres.length < 3 ? nombres.join(' y ') : nombres.length + ' elegidos'; d.getElementById('todos').disabled = !nombres.length;
+    d.getElementById('elegidos').textContent = !nombres.length ? 'todos' : nombres.length < 3 ? une(nombres) : nombres.length + ' elegidos'; d.getElementById('todos').disabled = !nombres.length;
     d.querySelectorAll('[data-ev]').forEach(function (x) { x.hidden = !toca(x.dataset.ev); });
     d.querySelectorAll('[data-ninguno]').forEach(function (x) { x.hidden = toca(x.dataset.ninguno); });
     d.querySelectorAll('[data-etiqueta]').forEach(function (x) { x.textContent = etiqueta; });
