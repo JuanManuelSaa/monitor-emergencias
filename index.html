@@ -36,6 +36,7 @@ summary { cursor: pointer; } details { margin: 1rem 0 0; } .lateral details { ma
 .tabla-ancha { overflow-x: auto; margin: .5rem 0; } .tabla { border-collapse: collapse; width: 100%; font-size: .87rem; }
 .tabla th { text-align: left; background: var(--suave); } .tabla th, .tabla td { padding: .35rem .5rem; border-bottom: 1px solid var(--linea); }
 .tabla .num { text-align: right; font-variant-numeric: tabular-nums; } .tabla .fija { white-space: nowrap; }
+.tabla tr.actual td { font-weight: 600; background: var(--suave); border-top: 2px solid var(--linea); } .tabla td { vertical-align: top; } .departamento { margin: .6rem 0; padding: .7rem .9rem; } .departamento td:last-child { min-width: 13rem; }
 .evoluciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: .75rem 1.25rem; }
 .evolucion { margin: 0; } .evolucion svg { width: 100%; height: auto; display: block; }
 .evolucion text { font-size: 11px; fill: var(--tinta2); } .evolucion .titulo { font-size: 13px; font-weight: 600; fill: var(--tinta); }
@@ -60,6 +61,7 @@ footer { margin: 2rem 0; }
 <main class="ancho">
   <nav class="pestanas principal" aria-label="Secciones">
     <a href="#novedades">Novedades</a>
+    <a href="#consolidado">CONSOLIDADO</a>
     <a href="#tumbes">Tumbes</a>
     <a href="#piura">Piura</a>
     <a href="#lambayeque">Lambayeque</a>
@@ -219,6 +221,2204 @@ footer { margin: 2rem 0; }
         </li>
       </ul>
     </div>
+  </section>
+  <section id="consolidado" data-vista aria-label="Consolidado">
+    <h2>Consolidado por departamento</h2>
+    <p>Suma de las afectaciones que informan los reportes de INDECI guardados hasta el 31/12/2026, sin contar dos veces el mismo daño. Cubre los departamentos que sigue esta página, no todo el país.</p>
+    <p class="nota">Si un distrito aparece en un reporte departamental y en otro propio por el mismo suceso (mismo código SINPAD, o mismo evento y fecha), solo se suma el de datos más recientes. Abra un departamento para ver cada cifra, su reporte y lo que no se sumó.</p>
+    <details class="departamento panel">
+      <summary>
+        <strong>Tumbes</strong>
+        : 40 registros sumados, 2 repetidos sin sumar
+      </summary>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="" scope="col">Provincia</th>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="num" scope="col">Heridos</th>
+              <th class="num" scope="col">Damnif.</th>
+              <th class="num" scope="col">Afect.</th>
+              <th class="num" scope="col">Viv. destr.</th>
+              <th class="num" scope="col">Viv. inhab.</th>
+              <th class="num" scope="col">Viv. afect.</th>
+              <th class="fija" scope="col">Datos al</th>
+              <th class="fija" scope="col">Fuente</th>
+              <th class="" scope="col">Observación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Canoas De Punta Sal</td>
+              <td class="">Lluvias intensas (27/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">95</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">62</td>
+              <td class="fija">07/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15879-13NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CANOAS-DE-PUNTA-SAL-TUMBES-5.pdf" rel="noopener noreferrer">N.° 15879</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Casitas</td>
+              <td class="">Lluvias intensas (07/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">261</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">91</td>
+              <td class="fija">07/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17095-7DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASITAS-TUMBES-3.pdf" rel="noopener noreferrer">N.° 17095</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Zorritos</td>
+              <td class="">Lluvias intensas (22/10, 27/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">213</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">102</td>
+              <td class="fija">09/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/10/REPORTE-COMPLEMENTARIO-N.%C2%BA-15708-9NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-ZORRITOS-TUMBES-3.pdf" rel="noopener noreferrer">N.° 15708</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Zorritos</td>
+              <td class="">Oleaje anómalo (19/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">36</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">12</td>
+              <td class="fija">21/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16263-21NOV2026-OLEAJE-AN%C3%93MALO-EN-EL-DISTRITO-DE-ZORRITOS-TUMBES-1.pdf" rel="noopener noreferrer">N.° 16263</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Zorritos</td>
+              <td class="">Incendio urbano (24/10)</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="fija">30/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/INFORME-DE-EMERGENCIA-N.%C2%BA-2633-30NOV2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-ZORRITOS-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2633</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Zorritos</td>
+              <td class="">Lluvias intensas (30/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">336*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">84*</td>
+              <td class="fija">30/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16711-30NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-ZORRITOS-TUMBES-1-1.pdf" rel="noopener noreferrer">N.° 16711</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 17870: el departamental incluye códigos SINPAD cuya fecha no indica.</td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Zorritos</td>
+              <td class="">Lluvias intensas (05/12, 07/12)</td>
+              <td class="num">—</td>
+              <td class="num">8*</td>
+              <td class="num">134*</td>
+              <td class="num">—</td>
+              <td class="num">4*</td>
+              <td class="num">41*</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870 (departamental)</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 16711: el departamental incluye códigos SINPAD cuya fecha no indica.</td>
+            </tr>
+            <tr>
+              <td class="">Contralmirante Villar</td>
+              <td class="fija">Zorritos</td>
+              <td class="">Incendio urbano (11/12)</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">14/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17388-14DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-ZORRITOS-TUMBES-1.pdf" rel="noopener noreferrer">N.° 17388</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Corrales</td>
+              <td class="">Lluvias intensas (14/11, 25/11, 27/11)</td>
+              <td class="num">—</td>
+              <td class="num">48</td>
+              <td class="num">340</td>
+              <td class="num">1</td>
+              <td class="num">9</td>
+              <td class="num">79</td>
+              <td class="fija">28/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16599-28NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CORRALES-TUMBES-2.pdf" rel="noopener noreferrer">N.° 16599</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Corrales</td>
+              <td class="">Lluvias intensas (12/10, 26/10, 01/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">232*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">202*</td>
+              <td class="fija">30/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16694-30NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CORRALES-TUMBES-4.pdf" rel="noopener noreferrer">N.° 16694</a></td>
+              <td class="">*Para observación: Muy pocas personas afectadas (232) para 202 viviendas afectadas.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">La Cruz</td>
+              <td class="">Lluvias intensas (27/10)</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">108</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">40</td>
+              <td class="fija">13/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/INFORME-DE-EMERGENCIA-N.%C2%BA-2574-13NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LA-CRUZ-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2574</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">La Cruz</td>
+              <td class="">Lluvias intensas (14/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">202</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">75</td>
+              <td class="fija">19/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16171-19NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LA-CRUZ-TUMBES.2docx.pdf" rel="noopener noreferrer">N.° 16171</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">La Cruz</td>
+              <td class="">Vientos fuertes (30/11)</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">14</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">4</td>
+              <td class="fija">05/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16998-5DIC2026-VIENTOS-FUERTES-EN-EL-DISTRITO-DE-LA-CRUZ-TUMBES-2.pdf" rel="noopener noreferrer">N.° 16998</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">La Cruz</td>
+              <td class="">Lluvias intensas (29/11, 30/11, 04/12, 05/12)</td>
+              <td class="num">—</td>
+              <td class="num">12</td>
+              <td class="num">220</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">93</td>
+              <td class="fija">07/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17048-7DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LA-CRUZ-TUMBES-7.pdf" rel="noopener noreferrer">N.° 17048</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">La Cruz</td>
+              <td class="">Lluvias intensas (02/11, 07/12)</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">183</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">67</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">La Cruz</td>
+              <td class="">Vientos fuertes (16/12)</td>
+              <td class="num">—</td>
+              <td class="num">11</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">2</td>
+              <td class="fija">17/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17532-17DIC2026-VIENTOS-FUERTES-EN-EL-DISTRITO-DE-LA-CRUZ-TUMBES-1.pdf" rel="noopener noreferrer">N.° 17532</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Pampas De Hospital</td>
+              <td class="">Lluvias intensas (27/09)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">17</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">10</td>
+              <td class="fija">04/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16918-4DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-PAMPAS-DE-HOSPITAL-TUMBES-3.pdf" rel="noopener noreferrer">N.° 16918</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Pampas De Hospital</td>
+              <td class="">Lluvias intensas (28/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">75</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">25</td>
+              <td class="fija">07/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17061-7DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-PAMPAS-DE-HOSPITAL-TUMBES-2.pdf" rel="noopener noreferrer">N.° 17061</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Jacinto</td>
+              <td class="">Vientos fuertes (19/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">23/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/10/REPORTE-COMPLEMENTARIO-N.%C2%BA-16319-23NOV2026-VIENTOS-FUERTES-EN-EL-DISTRITO-DE-SAN-JACINTO-TUMBES-3.pdf" rel="noopener noreferrer">N.° 16319</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Jacinto</td>
+              <td class="">Lluvias intensas (04/11)</td>
+              <td class="num">—</td>
+              <td class="num">10*</td>
+              <td class="num">738*</td>
+              <td class="num">—</td>
+              <td class="num">5*</td>
+              <td class="num">736*</td>
+              <td class="fija">26/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16518-26NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAN-JACINTO-TUMBES-5.pdf" rel="noopener noreferrer">N.° 16518</a></td>
+              <td class="">*Para observación: Muy pocas personas afectadas (738) para 736 viviendas afectadas. Posible repetición con el reporte N.° 17870: los sucesos están a 3 días o menos.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Jacinto</td>
+              <td class="">Lluvias intensas (02/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">40*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">20*</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870 (departamental)</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 16518: los sucesos están a 3 días o menos.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Jacinto</td>
+              <td class="">Colapso de estructura por agente climático (14/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17457-15DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-SAN-JACINTO-TUMBES-2.pdf" rel="noopener noreferrer">N.° 17457</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Juan De La Virgen</td>
+              <td class="">Lluvias intensas (05/06)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">382*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">138*</td>
+              <td class="fija">20/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/INFORME-DE-EMERGENCIA-N.%C2%BA-2603-20NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LA-VIRGEN-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2603</a></td>
+              <td class="">*Para observación: El reporte fecha el suceso el 05/06/2026, mucho antes de publicarse: puede ser una errata o un suceso anterior a la temporada.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Juan De La Virgen</td>
+              <td class="">Inundación por desborde de río (27/11)</td>
+              <td class="num">—</td>
+              <td class="num">150</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">30</td>
+              <td class="num">—</td>
+              <td class="fija">27/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16594-27NOV2026-INUNDACI%C3%93N-POR-DESBORDE-DE-R%C3%8DO-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LA-VIRGEN-TUMBES-1.pdf" rel="noopener noreferrer">N.° 16594</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Juan De La Virgen</td>
+              <td class="">Lluvias intensas (02/11, 04/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">9*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3*</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870 (departamental)</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 17139: los sucesos están a 3 días o menos.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Juan De La Virgen</td>
+              <td class="">Lluvias intensas (05/11)</td>
+              <td class="num">—</td>
+              <td class="num">2*</td>
+              <td class="num">63*</td>
+              <td class="num">—</td>
+              <td class="num">1*</td>
+              <td class="num">38*</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17139-8DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LA-VIRGEN-TUMBES-3.pdf" rel="noopener noreferrer">N.° 17139</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 17870: los sucesos están a 3 días o menos.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">San Juan De La Virgen</td>
+              <td class="">Lluvias intensas (28/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">71*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">32*</td>
+              <td class="fija">30/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2758-30DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LA-VIRGEN-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2758</a></td>
+              <td class="">*Para observación: Está por revisar a qué emergencia pertenece este reporte.</td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Tumbes</td>
+              <td class="">Lluvias intensas (25/09)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">10</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="fija">07/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15633-7NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TUMBES-TUMBES-1.pdf" rel="noopener noreferrer">N.° 15633</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Tumbes</td>
+              <td class="">Incendio urbano (09/09)</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">17/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/09/INFORME-DE-EMERGENCIA-N.%C2%BA-2588-17NOV2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-TUMBES-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2588</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Tumbes</td>
+              <td class="">Lluvias intensas (20/10, 25/10)</td>
+              <td class="num">—</td>
+              <td class="num">15</td>
+              <td class="num">242</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">69</td>
+              <td class="fija">27/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16591-27NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TUMBES-TUMBES-6.pdf" rel="noopener noreferrer">N.° 16591</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Tumbes</td>
+              <td class="">Lluvias intensas (01/11, 02/11, 30/11, 04/12, 07/12)</td>
+              <td class="num">—</td>
+              <td class="num">12</td>
+              <td class="num">817</td>
+              <td class="num">1</td>
+              <td class="num">5</td>
+              <td class="num">265</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Tumbes</td>
+              <td class="fija">Tumbes</td>
+              <td class="">Lluvias intensas (25/11)</td>
+              <td class="num">—</td>
+              <td class="num">2*</td>
+              <td class="num">274*</td>
+              <td class="num">1*</td>
+              <td class="num">1*</td>
+              <td class="num">101*</td>
+              <td class="fija">30/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2759-30DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TUMBES-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2759</a></td>
+              <td class="">*Para observación: Está por revisar a qué emergencia pertenece este reporte.</td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Aguas Verdes</td>
+              <td class="">Lluvias intensas (27/10)</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">11</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">10</td>
+              <td class="fija">13/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/10/REPORTE-COMPLEMENTARIO-N.%C2%BA-15876-13NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-AGUAS-VERDES-TUMBES-2.pdf" rel="noopener noreferrer">N.° 15876</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Aguas Verdes</td>
+              <td class="">Lluvias intensas (15/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">80</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">20</td>
+              <td class="fija">17/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16013-17NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-AGUAS-VERDES-TUMBES-1.pdf" rel="noopener noreferrer">N.° 16013</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Aguas Verdes</td>
+              <td class="">Incendio urbano (10/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">22/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16921-4DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-AGUAS-VERDES-TUMBES-3.pdf" rel="noopener noreferrer">N.° 16921</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Aguas Verdes</td>
+              <td class="">Lluvias intensas (01/11, 02/11)</td>
+              <td class="num">—</td>
+              <td class="num">316</td>
+              <td class="num">120</td>
+              <td class="num">—</td>
+              <td class="num">107</td>
+              <td class="num">50</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Matapalo</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">12</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="fija">21/10/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/10/REPORTE-COMPLEMENTARIO-N.%C2%BA-16928-4DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MATAPALO-TUMBES-2.pdf" rel="noopener noreferrer">N.° 16928</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Zarumilla</td>
+              <td class="">Vientos fuertes (04/11)</td>
+              <td class="num">—</td>
+              <td class="num">9</td>
+              <td class="num">56</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">13</td>
+              <td class="fija">06/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16919-4DIC2026-VIENTOS-FUERTES-EN-EL-DISTRITO-DE-ZARUMILLA-TUMBES-2.pdf" rel="noopener noreferrer">N.° 16919</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Zarumilla</td>
+              <td class="">Incendio urbano (25/11)</td>
+              <td class="num">—</td>
+              <td class="num">8</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="fija">25/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17305-12DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-ZARUMILLA-TUMBES-3.pdf" rel="noopener noreferrer">N.° 17305</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Zarumilla</td>
+              <td class="fija">Zarumilla</td>
+              <td class="">Lluvias intensas (27/10, 01/11, 06/11)</td>
+              <td class="num">—</td>
+              <td class="num">38</td>
+              <td class="num">1,139</td>
+              <td class="num">7</td>
+              <td class="num">11</td>
+              <td class="num">482</td>
+              <td class="fija">31/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-18073-31DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-ZARUMILLA-TUMBES-4.pdf" rel="noopener noreferrer">N.° 18073</a></td>
+              <td class=""></td>
+            </tr>
+            <tr class="actual">
+              <td class="">Total</td>
+              <td class="fija"></td>
+              <td class=""></td>
+              <td class="num">2</td>
+              <td class="num">659*</td>
+              <td class="num">6,537*</td>
+              <td class="num">11*</td>
+              <td class="num">198*</td>
+              <td class="num">2,978*</td>
+              <td class="fija"></td>
+              <td class="fija"></td>
+              <td class=""></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>No se sumaron, porque repiten un daño ya contado</h3>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="" scope="col">Cifras</th>
+              <th class="fija" scope="col">Reporte no sumado</th>
+              <th class="fija" scope="col">En su lugar</th>
+              <th class="" scope="col">Motivo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fija">Zarumilla</td>
+              <td class="">Lluvias intensas</td>
+              <td class="">18 damnificadas · 716 afectadas · 2 viviendas destruidas</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870</a></td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-18073-31DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-ZARUMILLA-TUMBES-4.pdf" rel="noopener noreferrer">N.° 18073</a></td>
+              <td class="">Mismo evento y fecha del suceso: 27/10/2026, 06/11/2026</td>
+            </tr>
+            <tr>
+              <td class="fija">Tumbes</td>
+              <td class="">Lluvias intensas</td>
+              <td class="">80 afectadas · 40 viviendas afectadas</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16550-27NOV2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TUMBES-TUMBES-3.pdf" rel="noopener noreferrer">N.° 16550</a></td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2759-30DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TUMBES-TUMBES-1.pdf" rel="noopener noreferrer">N.° 2759</a></td>
+              <td class="">Mismo evento y fecha del suceso: 25/11/2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">9 de sus 45 emergencias no traen cifras de personas ni viviendas y no aportan a la suma.</p>
+    </details>
+    <details class="departamento panel">
+      <summary>
+        <strong>Piura</strong>
+        : 50 registros sumados, 1 repetido sin sumar
+      </summary>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="" scope="col">Provincia</th>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="num" scope="col">Fallec.</th>
+              <th class="num" scope="col">Heridos</th>
+              <th class="num" scope="col">Damnif.</th>
+              <th class="num" scope="col">Afect.</th>
+              <th class="num" scope="col">Viv. destr.</th>
+              <th class="num" scope="col">Viv. inhab.</th>
+              <th class="num" scope="col">Viv. afect.</th>
+              <th class="fija" scope="col">Datos al</th>
+              <th class="fija" scope="col">Fuente</th>
+              <th class="" scope="col">Observación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Frías</td>
+              <td class="">Lluvias intensas (03/12)</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">06/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17015-6DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-FRIAS-PIURA-2.pdf" rel="noopener noreferrer">N.° 17015</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Lagunas</td>
+              <td class="">Lluvias intensas (21/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">149</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">57</td>
+              <td class="fija">11/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2687-11DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LAGUNAS-PIURA-3.pdf" rel="noopener noreferrer">N.° 2687</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Montero</td>
+              <td class="">Lluvias intensas (27/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">131</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">53</td>
+              <td class="fija">11/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2684-11DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MONTERO-PIURA-2.pdf" rel="noopener noreferrer">N.° 2684</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Sapillica</td>
+              <td class="">Huaico (15/11, 22/11, 23/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">84*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">28*</td>
+              <td class="fija">28/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17049-7DIC2026-HUAICO-EN-EL-DEPARTAMENTO-DE-PIURA-7.pdf" rel="noopener noreferrer">N.° 17049 (departamental)</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 16904: los sucesos están a 3 días o menos.</td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Sapillica</td>
+              <td class="">Lluvias intensas (26/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">15*</td>
+              <td class="num">277*</td>
+              <td class="num">—</td>
+              <td class="num">9*</td>
+              <td class="num">90*</td>
+              <td class="fija">03/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16904-3DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAPILLICA-PIURA-2.pdf" rel="noopener noreferrer">N.° 16904</a></td>
+              <td class="">*Para observación: Posible repetición con el reporte N.° 17049: los sucesos están a 3 días o menos.</td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Sapillica</td>
+              <td class="">Deslizamiento (11/12)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">191</td>
+              <td class="num">—</td>
+              <td class="num">41</td>
+              <td class="num">15</td>
+              <td class="num">—</td>
+              <td class="fija">24/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17814-24DIC2026-DESLIZAMIENTO-EN-EL-DISTRITO-DE-SAPILLICA-PIURA-10.pdf" rel="noopener noreferrer">N.° 17814</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Sapillica</td>
+              <td class="">Lluvias intensas (26/12)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">28/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17927-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAPILLICA-PIURA-2.pdf" rel="noopener noreferrer">N.° 17927</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Sicchez</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">12</td>
+              <td class="num">47</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">27</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ayabaca</td>
+              <td class="fija">Suyo</td>
+              <td class="">Lluvias intensas (29/11, 08/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">10</td>
+              <td class="num">320</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">45</td>
+              <td class="fija">11/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17280-11DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SUYO-PIURA-2.pdf" rel="noopener noreferrer">N.° 17280</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huancabamba</td>
+              <td class="fija">Canchaque</td>
+              <td class="">Lluvias intensas (28/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">9*</td>
+              <td class="num">118*</td>
+              <td class="num">2*</td>
+              <td class="num">3*</td>
+              <td class="num">81*</td>
+              <td class="fija">11/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2685-11DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CANCHAQUE-PIURA-1.pdf" rel="noopener noreferrer">N.° 2685</a></td>
+              <td class="">*Para observación: Muy pocas personas afectadas (118) para 81 viviendas afectadas.</td>
+            </tr>
+            <tr>
+              <td class="">Huancabamba</td>
+              <td class="fija">El Carmen De La Frontera</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">17</td>
+              <td class="num">9</td>
+              <td class="num">—</td>
+              <td class="num">7</td>
+              <td class="num">4</td>
+              <td class="fija">04/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2668-8DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-EL-CARMEN-DE-LA-FRONTERA-PIURA-2.pdf" rel="noopener noreferrer">N.° 2668</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huancabamba</td>
+              <td class="fija">Huarmaca</td>
+              <td class="">Lluvias intensas (04/12)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">06/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17039-6DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-HUARMACA-PIURA-2.pdf" rel="noopener noreferrer">N.° 17039</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huancabamba</td>
+              <td class="fija">San Miguel De El Faique</td>
+              <td class="">Lluvias intensas (28/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">7</td>
+              <td class="num">476</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">232</td>
+              <td class="fija">09/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2672-9DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAN-MIGUEL-DE-EL-FAIQUE-PIURA-2.pdf" rel="noopener noreferrer">N.° 2672</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huancabamba</td>
+              <td class="fija">Sondorillo</td>
+              <td class="">Incendio urbano (26/12)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">27/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17902-27DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SONDORILLO-PIURA-1.pdf" rel="noopener noreferrer">N.° 17902</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropon</td>
+              <td class="fija">Chulucanas</td>
+              <td class="">Inundación (29/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">300</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">100</td>
+              <td class="num">—</td>
+              <td class="fija">30/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-18058-30DIC2026-INUNDACION-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA-2.pdf" rel="noopener noreferrer">N.° 18058</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Buenos Aires</td>
+              <td class="">Lluvias intensas (28/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">62</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">22</td>
+              <td class="fija">02/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17132-8DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-BUENOS-AIRES-PIURA-5.pdf" rel="noopener noreferrer">N.° 17132</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Chulucanas</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">18</td>
+              <td class="num">7</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Chulucanas</td>
+              <td class="">Lluvias intensas (19/11, 22/11, 26/11, 27/11, 05/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">43</td>
+              <td class="num">571</td>
+              <td class="num">—</td>
+              <td class="num">19</td>
+              <td class="num">230</td>
+              <td class="fija">18/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2738-22DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA-11.pdf" rel="noopener noreferrer">N.° 2738</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Chulucanas</td>
+              <td class="">Colapso de estructura por agente climático (25/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">28/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17940-28DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA-1.pdf" rel="noopener noreferrer">N.° 17939</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Morropón</td>
+              <td class="">Lluvias intensas (27/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">100</td>
+              <td class="num">500</td>
+              <td class="num">—</td>
+              <td class="num">25</td>
+              <td class="num">125</td>
+              <td class="fija">28/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17936-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MORROPON-PIURA-1.pdf" rel="noopener noreferrer">N.° 17936</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Salitral</td>
+              <td class="">Lluvias intensas (28/10, 01/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">18</td>
+              <td class="num">202</td>
+              <td class="num">2</td>
+              <td class="num">5</td>
+              <td class="num">50</td>
+              <td class="fija">06/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17040-6DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SALITRAL-PIURA-7.pdf" rel="noopener noreferrer">N.° 17040</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Morropón</td>
+              <td class="fija">Yamango</td>
+              <td class="">Lluvias intensas (28/10, 23/11, 26/11, 03/12, 09/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">240</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">140</td>
+              <td class="fija">12/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17310-12DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-YAMANGO-PIURA-8.pdf" rel="noopener noreferrer">N.° 17310</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Paita</td>
+              <td class="fija">Paita</td>
+              <td class="">Incendio urbano (09/11)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">17</td>
+              <td class="num">8</td>
+              <td class="num">6</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="fija">11/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15826-11NOV2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-PAITA-PIURA-3.pdf" rel="noopener noreferrer">N.° 15826</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Paita</td>
+              <td class="fija">Vichayal</td>
+              <td class="">Colapso de estructura por agente climático (27/10)</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">27/10/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17122-8DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-VICHAYAL-PIURA-3.pdf" rel="noopener noreferrer">N.° 17122</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Paita</td>
+              <td class="fija">Vichayal</td>
+              <td class="">Lluvias intensas (23/11, 30/11, 09/12, 11/12)</td>
+              <td class="num">1*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">421*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">381*</td>
+              <td class="fija">12/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17293-12DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-VICHAYAL-PIURA-1.pdf" rel="noopener noreferrer">N.° 17293</a></td>
+              <td class="">*Para observación: Muy pocas personas afectadas (421) para 381 viviendas afectadas.</td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Castilla</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">74</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">20</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Castilla</td>
+              <td class="">Incendio urbano (18/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="fija">18/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17580-18DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-CASTILLA-PIURA-1.pdf" rel="noopener noreferrer">N.° 17580</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Castilla</td>
+              <td class="">Lluvias intensas (26/11, 22/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">43</td>
+              <td class="num">2,928</td>
+              <td class="num">—</td>
+              <td class="num">9</td>
+              <td class="num">796</td>
+              <td class="fija">29/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-18059-30DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CASTILLA-PIURA-12.pdf" rel="noopener noreferrer">N.° 18059</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Catacaos</td>
+              <td class="">Incendio urbano (19/03)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1*</td>
+              <td class="fija">14/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-15934-14NOV2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-CATACAOS-PIURA-1.pdf" rel="noopener noreferrer">N.° 15934</a></td>
+              <td class="">*Para observación: El reporte fecha el suceso el 19/03/2026, mucho antes de publicarse: puede ser una errata o un suceso anterior a la temporada.</td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Catacaos</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">13</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">La Unión</td>
+              <td class="">Lluvias intensas (22/12, 23/12)</td>
+              <td class="num">2</td>
+              <td class="num">1</td>
+              <td class="num">179</td>
+              <td class="num">1,075</td>
+              <td class="num">—</td>
+              <td class="num">64</td>
+              <td class="num">327</td>
+              <td class="fija">24/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17815-24DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LA-UNION-PIURA-3.pdf" rel="noopener noreferrer">N.° 17815</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Las Lomas</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Piura</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">84</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">36</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Tambo Grande</td>
+              <td class="">Lluvias intensas (20/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">7</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="fija">24/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894 (departamental)</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Tambo Grande</td>
+              <td class="">Lluvias intensas (22/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">107</td>
+              <td class="num">171</td>
+              <td class="num">—</td>
+              <td class="num">41</td>
+              <td class="num">74</td>
+              <td class="fija">01/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.%C2%BA-16901-3DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TAMBO-GRANDE-PIURA-7.pdf" rel="noopener noreferrer">N.° 16901</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Tambo Grande</td>
+              <td class="">Lluvias intensas (26/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">6</td>
+              <td class="num">152</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">77</td>
+              <td class="fija">09/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17176-9DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TAMBO-GRANDE-PIURA-2.pdf" rel="noopener noreferrer">N.° 17176</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Tambogrande</td>
+              <td class="">Lluvias intensas (05/12, 06/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">105</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">21</td>
+              <td class="fija">07/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17060-7DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TAMBOGRANDE-PIURA-2.pdf" rel="noopener noreferrer">N.° 17060</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Tambogrande</td>
+              <td class="">Lluvias intensas (23/12, 25/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">137</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">33</td>
+              <td class="fija">26/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17912-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TAMBOGRANDE-PIURA-3.pdf" rel="noopener noreferrer">N.° 17912</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Piura</td>
+              <td class="fija">Veintiséis De Octubre</td>
+              <td class="">Incendio urbano (13/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="fija">08/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17138-8DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-VEINTISEIS-DE-OCTUBRE-PIURA-2.pdf" rel="noopener noreferrer">N.° 17138</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Sechura</td>
+              <td class="fija">Vice</td>
+              <td class="">Lluvias intensas (01/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">140</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">35</td>
+              <td class="fija">02/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17582-18DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-VICE-PIURA-3.pdf" rel="noopener noreferrer">N.° 17582</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Sullana</td>
+              <td class="fija">Bellavista</td>
+              <td class="">Incendio urbano (04/10)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">26/10/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/10/REPORTE-COMPLEMENTARIO-N.%C2%BA-16011-16NOV2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-BELLAVISTA-PIURA-4.pdf" rel="noopener noreferrer">N.° 16011</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Sullana</td>
+              <td class="fija">Marcavelica</td>
+              <td class="">Lluvias intensas (22/11, 26/11, 01/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">21</td>
+              <td class="num">393</td>
+              <td class="num">—</td>
+              <td class="num">7</td>
+              <td class="num">119</td>
+              <td class="fija">05/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16987-5DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MARCAVELICA-PIURA-4.pdf" rel="noopener noreferrer">N.° 16987</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Sullana</td>
+              <td class="fija">Querecotillo</td>
+              <td class="">Lluvias intensas (26/11, 27/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">47*</td>
+              <td class="num">13*</td>
+              <td class="num">—</td>
+              <td class="num">8*</td>
+              <td class="num">43*</td>
+              <td class="fija">05/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16981-1DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-QUERECOTILLO-PIURA-3.pdf" rel="noopener noreferrer">N.° 16981</a></td>
+              <td class="">*Para observación: Muy pocas personas afectadas (13) para 43 viviendas afectadas.</td>
+            </tr>
+            <tr>
+              <td class="">Sullana</td>
+              <td class="fija">Querecotillo</td>
+              <td class="">Lluvias intensas (22/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">23/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-PRELIMINAR-N.o-1258-23DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-QUERECOTILLO-PIURA.pdf" rel="noopener noreferrer">N.° 1258</a></td>
+              <td class="">*Para observación: Cifra de una evaluación preliminar, sin tabla de daños.</td>
+            </tr>
+            <tr>
+              <td class="">Talara</td>
+              <td class="fija">El Alto</td>
+              <td class="">Vientos fuertes (21/10)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="fija">22/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/INFORME-DE-EMERGENCIA-N.%C2%BA-2612-22NVO2026-VIENTOS-FUERTES-EN-EL-DISTRITO-DE-EL-ALTO-PIURA-1.pdf" rel="noopener noreferrer">N.° 2612</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Talara</td>
+              <td class="fija">Los Órganos</td>
+              <td class="">Lluvias intensas (03/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">261</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">75</td>
+              <td class="fija">11/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17284-11DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-LOS-ORGANOS-PIURA-2.pdf" rel="noopener noreferrer">N.° 17284</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Talara</td>
+              <td class="fija">Máncora</td>
+              <td class="">Incendio urbano (12/10)</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">15</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="fija">26/10/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17123-8DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-MANCORA-PIURA-4.pdf" rel="noopener noreferrer">N.° 17123</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Talara</td>
+              <td class="fija">Máncora</td>
+              <td class="">Lluvias intensas (02/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">126</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">68</td>
+              <td class="fija">09/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17158-9DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MANCORA-PIURA-6.pdf" rel="noopener noreferrer">N.° 17158</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Talara</td>
+              <td class="fija">Máncora</td>
+              <td class="">Incendio urbano (16/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">17/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17555-17DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-MANCORA-PIURA-1.pdf" rel="noopener noreferrer">N.° 17555</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Talara</td>
+              <td class="fija">Pariñas</td>
+              <td class="">Lluvias intensas (27/12)</td>
+              <td class="num">1*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">28/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-PRELIMINAR-N.o-1273-28DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-PARINAS-PIURA-1.pdf" rel="noopener noreferrer">N.° 1273</a></td>
+              <td class="">*Para observación: Cifra de una evaluación preliminar, sin tabla de daños.</td>
+            </tr>
+            <tr class="actual">
+              <td class="">Total</td>
+              <td class="fija"></td>
+              <td class=""></td>
+              <td class="num">12*</td>
+              <td class="num">3</td>
+              <td class="num">1,188*</td>
+              <td class="num">9,319*</td>
+              <td class="num">54*</td>
+              <td class="num">335*</td>
+              <td class="num">3,311*</td>
+              <td class="fija"></td>
+              <td class="fija"></td>
+              <td class=""></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>No se sumaron, porque repiten un daño ya contado</h3>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="" scope="col">Cifras</th>
+              <th class="fija" scope="col">Reporte no sumado</th>
+              <th class="fija" scope="col">En su lugar</th>
+              <th class="" scope="col">Motivo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fija">Máncora</td>
+              <td class="">Lluvias intensas</td>
+              <td class="">120 afectadas · 30 viviendas afectadas</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894</a></td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17158-9DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MANCORA-PIURA-6.pdf" rel="noopener noreferrer">N.° 17158</a></td>
+              <td class="">Mismo código SINPAD 274723</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">33 de sus 77 emergencias no traen cifras de personas ni viviendas y no aportan a la suma.</p>
+    </details>
+    <details class="departamento panel">
+      <summary>
+        <strong>Lima</strong>
+        : 26 registros sumados
+      </summary>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="" scope="col">Provincia</th>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="num" scope="col">Desap.</th>
+              <th class="num" scope="col">Damnif.</th>
+              <th class="num" scope="col">Afect.</th>
+              <th class="num" scope="col">Viv. destr.</th>
+              <th class="num" scope="col">Viv. inhab.</th>
+              <th class="num" scope="col">Viv. afect.</th>
+              <th class="fija" scope="col">Datos al</th>
+              <th class="fija" scope="col">Fuente</th>
+              <th class="" scope="col">Observación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="">Barranca</td>
+              <td class="fija">Paramonga</td>
+              <td class="">Incendio urbano (14/12)</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17470-15DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-PARAMONGA-LIMA-2.pdf" rel="noopener noreferrer">N.° 17470</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Barranca</td>
+              <td class="fija">Supe</td>
+              <td class="">Incendio urbano (18/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">22/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17736-22DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SUPE-LIMA-1.pdf" rel="noopener noreferrer">N.° 17736</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Callao</td>
+              <td class="fija">Ventanilla</td>
+              <td class="">Incendio urbano (19/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">11*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3*</td>
+              <td class="fija">20/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17649-19DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-VENTANILLA-LIMA-2.pdf" rel="noopener noreferrer">N.° 17649</a></td>
+              <td class="">*Para observación: INDECI lo publica en Lima; según el INEI pertenece a Callao. Posible repetición con el reporte N.° 17907: mismo distrito y fecha (19/12/2026).</td>
+            </tr>
+            <tr>
+              <td class="">Callao</td>
+              <td class="fija">Ventanilla</td>
+              <td class="">Incendio urbano (19/12)</td>
+              <td class="num">—</td>
+              <td class="num">4*</td>
+              <td class="num">1*</td>
+              <td class="num">1*</td>
+              <td class="num">—</td>
+              <td class="num">1*</td>
+              <td class="fija">27/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17907-27DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-VENTANILLA-LIMA-3.pdf" rel="noopener noreferrer">N.° 17907</a></td>
+              <td class="">*Para observación: INDECI lo publica en Lima; según el INEI pertenece a Callao. Posible repetición con el reporte N.° 17649: mismo distrito y fecha (19/12/2026).</td>
+            </tr>
+            <tr>
+              <td class="">Cañete</td>
+              <td class="fija">Imperial</td>
+              <td class="">Incendio urbano (21/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">8</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">22/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17729-22DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-IMPERIAL-LIMA-1.pdf" rel="noopener noreferrer">N.° 17729</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huarochiri</td>
+              <td class="fija">Santa Eulalia</td>
+              <td class="">Incendio urbano (11/12)</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17461-15DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SANTA-EULALIA-LIMA-1.pdf" rel="noopener noreferrer">N.° 17461</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huaura</td>
+              <td class="fija">Caleta De Carquín</td>
+              <td class="">Oleaje anómalo (24/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">24</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">8</td>
+              <td class="fija">30/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17803-24DIC2026-OLEAJE-ANOMALO-EN-EL-DISTRITO-DE-CALETA-DE-CARQUIN-LIMA-4.pdf" rel="noopener noreferrer">N.° 17803</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Huaura</td>
+              <td class="fija">Huacho</td>
+              <td class="">Oleaje anómalo (29/11)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">17/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17562-17DIC2026-OLEAJE-ANOMALO-EN-EL-DISTRITO-DE-HUACHO-LIMA-2.pdf" rel="noopener noreferrer">N.° 17562</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Comas</td>
+              <td class="">Derrumbe de roca (19/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2*</td>
+              <td class="fija">20/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17672-20DIC2026-DERRUMBE-DE-ROCAS-EN-EL-DISTRITO-DE-COMAS-LIMA-1.pdf" rel="noopener noreferrer">N.° 17672</a></td>
+              <td class="">*Para observación: Cifra de una evaluación preliminar, sin tabla de daños.</td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">El Agustino</td>
+              <td class="">Incendio urbano (25/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17822-25DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-EL-AGUSTINO-LIMA-1.pdf" rel="noopener noreferrer">N.° 17822</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Independencia</td>
+              <td class="">Incendio urbano (26/12)</td>
+              <td class="num">—</td>
+              <td class="num">8</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="fija">28/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17939-28DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-INDEPENDENCIA-LIMA-2.pdf" rel="noopener noreferrer">N.° 17937</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">La Victoria</td>
+              <td class="">Incendio urbano (21/12)</td>
+              <td class="num">—</td>
+              <td class="num">15*</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2*</td>
+              <td class="num">—</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17827-25DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-LA-VICTORIA-LIMA-3.pdf" rel="noopener noreferrer">N.° 17827</a></td>
+              <td class="">*Para observación: La fecha de los datos que dice el PDF no puede ser correcta.</td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">La Victoria</td>
+              <td class="">Incendio urbano (13/12)</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17832-25DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-LA-VICTORIA.-LIMA-3.pdf" rel="noopener noreferrer">N.° 17832</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Lima</td>
+              <td class="">Incendio urbano (20/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">20/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17654-20DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-LIMA-LIMA-1.pdf" rel="noopener noreferrer">N.° 17654</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Los Olivos</td>
+              <td class="">Incendio urbano (25/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17823-25DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-LOS-OLIVOS-LIMA-1.pdf" rel="noopener noreferrer">N.° 17823</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Lurigancho Chosica</td>
+              <td class="">Incendio urbano (15/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17478-15DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-LURIGANCHO-CHOSICA-LIMA-2.pdf" rel="noopener noreferrer">N.° 17478</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Puente Piedra</td>
+              <td class="">Incendio urbano (06/12)</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17428-15DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-PUENTE-PIEDRA-LIMA-2.pdf" rel="noopener noreferrer">N.° 17428</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Bartolo</td>
+              <td class="">Oleaje anómalo (23/11)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">6</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">6</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17432-15DIC2026-OLEAJE-ANOMALO-EN-EL-DISTRITO-DE-SAN-BARTOLO-LIMA-4.pdf" rel="noopener noreferrer">N.° 17432</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Borja</td>
+              <td class="">Incendio urbano (14/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="fija">16/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17498-16DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SAN-BORJA-LIMA-1.pdf" rel="noopener noreferrer">N.° 17498</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Juan De Lurigancho</td>
+              <td class="">Lluvias intensas (20/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="fija">21/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17700-21DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LURIGANCHO-LIMA-1.pdf" rel="noopener noreferrer">N.° 17700</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Juan De Lurigancho</td>
+              <td class="">Incendio urbano (18/12)</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">22/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17738-22DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LURIGANCHO-LIMA-2.pdf" rel="noopener noreferrer">N.° 17738</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Juan De Lurigancho</td>
+              <td class="">Incendio urbano (25/12)</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17891-27DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SAN-JUAN-DE-LURIGANCHO-LIMA-2.pdf" rel="noopener noreferrer">N.° 17891</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Martín De Porres</td>
+              <td class="">Incendio urbano (21/12)</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="fija">21/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17686-21DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SAN-MARTIN-DE-PORRES-LIMA-1.pdf" rel="noopener noreferrer">N.° 17686</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">San Martín De Porres</td>
+              <td class="">Incendio urbano (23/12)</td>
+              <td class="num">—</td>
+              <td class="num">9</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">2</td>
+              <td class="num">—</td>
+              <td class="fija">24/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17791-24DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SAN-MARTIN-DE-PORRES-LIMA-1-1.pdf" rel="noopener noreferrer">N.° 17791</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Santa Anita</td>
+              <td class="">Incendio urbano (16/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">16/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17516-16DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-SANTA-ANITA-LIMA-1.pdf" rel="noopener noreferrer">N.° 17516</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lima</td>
+              <td class="fija">Villa María Del Triunfo</td>
+              <td class="">Incendio urbano (15/12)</td>
+              <td class="num">—</td>
+              <td class="num">7</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17829-25DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-VILLA-MARIA-DEL-TRIUNFO-LIMA-2.pdf" rel="noopener noreferrer">N.° 17829</a></td>
+              <td class=""></td>
+            </tr>
+            <tr class="actual">
+              <td class="">Total</td>
+              <td class="fija"></td>
+              <td class=""></td>
+              <td class="num">1</td>
+              <td class="num">63*</td>
+              <td class="num">63*</td>
+              <td class="num">9*</td>
+              <td class="num">10*</td>
+              <td class="num">30*</td>
+              <td class="fija"></td>
+              <td class="fija"></td>
+              <td class=""></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">16 de sus 42 emergencias no traen cifras de personas ni viviendas y no aportan a la suma.</p>
+    </details>
+    <details class="departamento panel">
+      <summary>
+        <strong>Lambayeque</strong>
+        : 7 registros sumados
+      </summary>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="" scope="col">Provincia</th>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="num" scope="col">Damnif.</th>
+              <th class="num" scope="col">Afect.</th>
+              <th class="num" scope="col">Viv. destr.</th>
+              <th class="num" scope="col">Viv. inhab.</th>
+              <th class="num" scope="col">Viv. afect.</th>
+              <th class="fija" scope="col">Datos al</th>
+              <th class="fija" scope="col">Fuente</th>
+              <th class="" scope="col">Observación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="">Chiclayo</td>
+              <td class="fija">Chongoyape</td>
+              <td class="">Lluvias intensas (26/11, 30/11, 02/12)</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="fija">09/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17440-15DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHONGOYAPE-LAMBAYEQUE-10.pdf" rel="noopener noreferrer">N.° 17440</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Chiclayo</td>
+              <td class="fija">Pimentel</td>
+              <td class="">Lluvias intensas (06/12)</td>
+              <td class="num">—</td>
+              <td class="num">34</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">10</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17441-15DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-PIMENTEL-LAMBAYEQUE-3.pdf" rel="noopener noreferrer">N.° 17441</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Chiclayo</td>
+              <td class="fija">Pimentel</td>
+              <td class="">Incendio urbano (07/12)</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">15/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17443-15DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-PIMENTEL-LAMBAYEQUE-2.pdf" rel="noopener noreferrer">N.° 17443</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Ferreñafe</td>
+              <td class="fija">Ferreñafe</td>
+              <td class="">Lluvias intensas (26/11)</td>
+              <td class="num">7</td>
+              <td class="num">101</td>
+              <td class="num">5</td>
+              <td class="num">—</td>
+              <td class="num">44</td>
+              <td class="fija">25/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2748-25DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-FERRENAFE-LAMBAYEQUE-1.pdf" rel="noopener noreferrer">N.° 2748</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lambayeque</td>
+              <td class="fija">Mórrope</td>
+              <td class="">Inundación por desborde de río (06/12)</td>
+              <td class="num">12</td>
+              <td class="num">1,271</td>
+              <td class="num">—</td>
+              <td class="num">3</td>
+              <td class="num">377</td>
+              <td class="fija">29/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17952-29DIC2026-INUNDACION-POR-DESBORDE-DE-RIO-EN-EL-DISTRITO-DE-MORROPE-LAMBAYEQUE-3.pdf" rel="noopener noreferrer">N.° 17952</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lambayeque</td>
+              <td class="fija">Olmos</td>
+              <td class="">Lluvias intensas (06/12, 11/12)</td>
+              <td class="num">105</td>
+              <td class="num">1,470</td>
+              <td class="num">—</td>
+              <td class="num">40</td>
+              <td class="num">556</td>
+              <td class="fija">17/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17550-17DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-OLMOS-LAMBAYEQUE-2.pdf" rel="noopener noreferrer">N.° 17550</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Lambayeque</td>
+              <td class="fija">Tùcume</td>
+              <td class="">Incendio urbano (15/11)</td>
+              <td class="num">7</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="fija">16/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17500-16DIC2026-INCENDIO-URBANO-EN-EL-DISTRITO-DE-TUCUME-LAMBAYEQUE-2.pdf" rel="noopener noreferrer">N.° 17500</a></td>
+              <td class=""></td>
+            </tr>
+            <tr class="actual">
+              <td class="">Total</td>
+              <td class="fija"></td>
+              <td class=""></td>
+              <td class="num">137</td>
+              <td class="num">2,876</td>
+              <td class="num">6</td>
+              <td class="num">49</td>
+              <td class="num">987</td>
+              <td class="fija"></td>
+              <td class="fija"></td>
+              <td class=""></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">7 de sus 14 emergencias no traen cifras de personas ni viviendas y no aportan a la suma.</p>
+    </details>
+    <details class="departamento panel">
+      <summary>
+        <strong>La Libertad</strong>
+        : 3 registros sumados
+      </summary>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="" scope="col">Provincia</th>
+              <th class="fija" scope="col">Distrito</th>
+              <th class="" scope="col">Evento</th>
+              <th class="num" scope="col">Fallec.</th>
+              <th class="num" scope="col">Heridos</th>
+              <th class="num" scope="col">Damnif.</th>
+              <th class="num" scope="col">Afect.</th>
+              <th class="num" scope="col">Viv. destr.</th>
+              <th class="num" scope="col">Viv. afect.</th>
+              <th class="fija" scope="col">Datos al</th>
+              <th class="fija" scope="col">Fuente</th>
+              <th class="" scope="col">Observación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="">Ascope</td>
+              <td class="fija">Chicama</td>
+              <td class="">Lluvias intensas (27/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">207</td>
+              <td class="num">179</td>
+              <td class="num">25</td>
+              <td class="num">65</td>
+              <td class="fija">28/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17969-29DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHICAMA-LA-LIBERTAD-7.pdf" rel="noopener noreferrer">N.° 17969</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Otuzco</td>
+              <td class="fija">Mache</td>
+              <td class="">Huaico (02/12)</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">11</td>
+              <td class="num">—</td>
+              <td class="num">4</td>
+              <td class="fija">19/12/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2728-19DIC2026-HUAICO-EN-EL-DISTRITO-DE-MACHE-LA-LIBERTAD-1.pdf" rel="noopener noreferrer">N.° 2728</a></td>
+              <td class=""></td>
+            </tr>
+            <tr>
+              <td class="">Sánchez Carrión</td>
+              <td class="fija">Huamachuco</td>
+              <td class="">Tormenta eléctrica (20/11)</td>
+              <td class="num">1</td>
+              <td class="num">1</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="fija">23/11/2026</td>
+              <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16324-23NOV2026-TORMENTAS-EL%C3%89CTRICAS-EN-EL-DISTRITO-DE-HUAMACHUCO-LA-LIBERTAD-1.pdf" rel="noopener noreferrer">N.° 16324</a></td>
+              <td class=""></td>
+            </tr>
+            <tr class="actual">
+              <td class="">Total</td>
+              <td class="fija"></td>
+              <td class=""></td>
+              <td class="num">1</td>
+              <td class="num">1</td>
+              <td class="num">207</td>
+              <td class="num">190</td>
+              <td class="num">25</td>
+              <td class="num">69</td>
+              <td class="fija"></td>
+              <td class="fija"></td>
+              <td class=""></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">13 de sus 16 emergencias no traen cifras de personas ni viviendas y no aportan a la suma.</p>
+    </details>
+    <h3>Cuadro consolidado</h3>
+    <div class="tabla-ancha">
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th class="fija" scope="col">Departamento</th>
+            <th class="num" scope="col">Fallec.</th>
+            <th class="num" scope="col">Desap.</th>
+            <th class="num" scope="col">Heridos</th>
+            <th class="num" scope="col">Damnif.</th>
+            <th class="num" scope="col">Afect.</th>
+            <th class="num" scope="col">Viv. destr.</th>
+            <th class="num" scope="col">Viv. inhab.</th>
+            <th class="num" scope="col">Viv. afect.</th>
+            <th class="" scope="col">Observación</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="fija">Tumbes</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+            <td class="num">2</td>
+            <td class="num">659*</td>
+            <td class="num">6,537*</td>
+            <td class="num">11*</td>
+            <td class="num">198*</td>
+            <td class="num">2,978*</td>
+            <td class="">*Para observación (10 de 40 registros)</td>
+          </tr>
+          <tr>
+            <td class="fija">Piura</td>
+            <td class="num">12*</td>
+            <td class="num">—</td>
+            <td class="num">3</td>
+            <td class="num">1,188*</td>
+            <td class="num">9,319*</td>
+            <td class="num">54*</td>
+            <td class="num">335*</td>
+            <td class="num">3,311*</td>
+            <td class="">*Para observación (8 de 50 registros)</td>
+          </tr>
+          <tr>
+            <td class="fija">Lima</td>
+            <td class="num">—</td>
+            <td class="num">1</td>
+            <td class="num">—</td>
+            <td class="num">63*</td>
+            <td class="num">63*</td>
+            <td class="num">9*</td>
+            <td class="num">10*</td>
+            <td class="num">30*</td>
+            <td class="">*Para observación (4 de 26 registros)</td>
+          </tr>
+          <tr>
+            <td class="fija">Lambayeque</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+            <td class="num">—</td>
+            <td class="num">137</td>
+            <td class="num">2,876</td>
+            <td class="num">6</td>
+            <td class="num">49</td>
+            <td class="num">987</td>
+            <td class=""></td>
+          </tr>
+          <tr>
+            <td class="fija">La Libertad</td>
+            <td class="num">1</td>
+            <td class="num">—</td>
+            <td class="num">1</td>
+            <td class="num">207</td>
+            <td class="num">190</td>
+            <td class="num">25</td>
+            <td class="num">—</td>
+            <td class="num">69</td>
+            <td class=""></td>
+          </tr>
+          <tr class="actual">
+            <td class="fija">Total</td>
+            <td class="num">13*</td>
+            <td class="num">1</td>
+            <td class="num">6</td>
+            <td class="num">2,254*</td>
+            <td class="num">18,985*</td>
+            <td class="num">105*</td>
+            <td class="num">592*</td>
+            <td class="num">7,375*</td>
+            <td class="">*Para observación (22 de 126 registros)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="nota">* Para observación: la suma incluye alguna cifra que puede estar repetida o tener un error; el motivo figura en el detalle del departamento. — es dato no reportado.</p>
+    <h3>Fuentes</h3>
+    <p>
+      Las cifras provienen de los reportes complementarios y preliminares del COEN - INDECI, publicados en portal.indeci.gob.pe: 
+      Tumbes, 35 reportes desde el 01/11/2026
+       (el departamental es el <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17870-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-TUMBES-TUMBES-31.pdf" rel="noopener noreferrer">N.° 17870</a>)
+      ; 
+      Piura, 44 reportes desde el 01/11/2026
+       (los departamentales son <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17049-7DIC2026-HUAICO-EN-EL-DEPARTAMENTO-DE-PIURA-7.pdf" rel="noopener noreferrer">N.° 17049</a> y <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17894-27DIC2026-LLUVIAS-INTENSAS-EN-EL-DEPARTAMENTO-DE-PIURA-23.pdf" rel="noopener noreferrer">N.° 17894</a>)
+      ; 
+      Lima, 26 reportes desde el 15/12/2026
+      ; 
+      Lambayeque, 7 reportes desde el 15/12/2026
+      ; 
+      La Libertad, 3 reportes desde el 01/11/2026
+      . Cada fila del detalle enlaza el PDF del que sale su cifra. La provincia y el departamento de cada distrito se comprobaron con la <a href="https://proyectos.inei.gob.pe/web/biblioineipub/bancopub/Est/Lib0361/anexo.htm" rel="noopener noreferrer">relación de distritos del INEI</a>.
+    </p>
+    <p class="nota">
+      Un reporte no se pudo leer y no está incluido: <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-18023-30DIC2026-INUNDACION-POR-SATURACION-DEL-SUELO-EN-LIMA-LIMA-1.pdf" rel="noopener noreferrer">REPORTE COMPLEMENTARIO N.o 18023 30DIC2026 INUNDACION POR SATURACION DEL SUELO EN LIMA LIMA 1</a>.
+    </p>
   </section>
   <section id="tumbes" data-vista aria-label="Tumbes">
     <p>
@@ -3485,7 +5685,7 @@ footer { margin: 2rem 0; }
           </ul>
         </details>
         <details class="dia">
-          <summary>Último reporte del 28/12/2026 (4)</summary>
+          <summary>Último reporte del 28/12/2026 (5)</summary>
           <ul class="lista">
             <li>
               <a href="#e311">
@@ -3496,6 +5696,17 @@ footer { margin: 2rem 0; }
                 </div>
                 <div class="dato">100 damnificadas · 500 afectadas · 25 viviendas inhabitables</div>
                 <span class="nota">Datos al 28/12/2026 · Ocurrido el 27/12/2026</span>
+              </a>
+            </li>
+            <li>
+              <a href="#e90">
+                <div class="titular">
+                  <strong>Colapso de estructura por agente climático – Chulucanas</strong>
+                   
+                  <span class="serie">Emergencia con diversos reportes (2)</span>
+                </div>
+                <div class="dato">2 afectadas · 1 vivienda afectada</div>
+                <span class="nota">Datos al 28/12/2026 · Ocurrido el 25/12/2026</span>
               </a>
             </li>
             <li>
@@ -3586,21 +5797,6 @@ footer { margin: 2rem 0; }
               <a href="#e91">
                 <div class="titular">
                   <strong>Lluvias intensas – Amotape</strong>
-                   
-                </div>
-                <div class="dato">Sin cifras de personas o viviendas</div>
-                <span class="nota">Ocurrido el 25/12/2026</span>
-              </a>
-            </li>
-          </ul>
-        </details>
-        <details class="dia">
-          <summary>Último reporte del 25/12/2026 (1)</summary>
-          <ul class="lista">
-            <li>
-              <a href="#e90">
-                <div class="titular">
-                  <strong>Colapso de estructura por agente climático – Chulucanas</strong>
                    
                 </div>
                 <div class="dato">Sin cifras de personas o viviendas</div>
@@ -4881,6 +7077,64 @@ footer { margin: 2rem 0; }
             <p class="nota">Cada reporte reemplaza al anterior; no se suman. — es dato no reportado.</p>
           </details>
         </article>
+        <article class="ficha panel parte" id="e90">
+          <a class="volver" href="#piura">← Volver a la lista</a>
+          <h2>
+            Colapso de estructura por agente climático – Chulucanas
+             
+            <span class="serie">Emergencia con diversos reportes (2)</span>
+          </h2>
+          <p class="nota">
+            Ocurrido el 25/12/2026
+             
+          </p>
+          <div class="valores">
+            <div>
+              <b>2</b>
+              Personas afectadas
+            </div>
+            <div>
+              <b>1</b>
+              Viviendas afectadas
+            </div>
+          </div>
+          <p class="nota">
+            Datos al 28/12/2026, 22:16, según el <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17940-28DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA-1.pdf" rel="noopener noreferrer">reporte N.° 17939</a> del 28/12/2026.
+          </p>
+          <details>
+            <summary>Cifras en cada reporte (2)</summary>
+            <div class="tabla-ancha">
+              <table class="tabla">
+                <thead>
+                  <tr>
+                    <th class="fija" scope="col">Reporte</th>
+                    <th class="fija" scope="col">Fecha</th>
+                    <th class="fija" scope="col">Datos al</th>
+                    <th class="num" scope="col">Afect.</th>
+                    <th class="num" scope="col">Viv. afect.</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17940-28DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA-1.pdf" rel="noopener noreferrer">N.° 17939</a></td>
+                    <td class="fija">28/12/2026 22:16</td>
+                    <td class="fija">28/12/2026</td>
+                    <td class="num">2</td>
+                    <td class="num">1</td>
+                  </tr>
+                  <tr>
+                    <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-PRELIMINAR-N.o-1267-25DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA.pdf" rel="noopener noreferrer">N.° 1267</a></td>
+                    <td class="fija">25/12/2026 22:20</td>
+                    <td class="fija">25/12/2026</td>
+                    <td class="num">—</td>
+                    <td class="num">—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="nota">Cada reporte reemplaza al anterior; no se suman. — es dato no reportado.</p>
+          </details>
+        </article>
         <article class="ficha panel parte" id="e290">
           <a class="volver" href="#piura">← Volver a la lista</a>
           <h2>
@@ -5430,43 +7684,6 @@ footer { margin: 2rem 0; }
                     <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17875-26DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-AMOTAPE-PIURA-1.pdf" rel="noopener noreferrer">N.° 17875</a></td>
                     <td class="fija">26/12/2026 21:10</td>
                     <td class="fija">26/12/2026</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="nota">Cada reporte reemplaza al anterior; no se suman. — es dato no reportado.</p>
-          </details>
-        </article>
-        <article class="ficha panel parte" id="e90">
-          <a class="volver" href="#piura">← Volver a la lista</a>
-          <h2>
-            Colapso de estructura por agente climático – Chulucanas
-             
-          </h2>
-          <p class="nota">
-            Ocurrido el 25/12/2026
-             
-          </p>
-          <p>Los reportes del periodo no traen cifras de personas ni viviendas.</p>
-          <p class="nota">
-            Último: <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-PRELIMINAR-N.o-1267-25DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA.pdf" rel="noopener noreferrer">reporte N.° 1267</a> del 25/12/2026.
-          </p>
-          <details>
-            <summary>Cifras en cada reporte (1)</summary>
-            <div class="tabla-ancha">
-              <table class="tabla">
-                <thead>
-                  <tr>
-                    <th class="fija" scope="col">Reporte</th>
-                    <th class="fija" scope="col">Fecha</th>
-                    <th class="fija" scope="col">Datos al</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-PRELIMINAR-N.o-1267-25DIC2026-COLAPSO-DE-ESTRUCTURA-POR-AGENTE-CLIMATICO-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA.pdf" rel="noopener noreferrer">N.° 1267</a></td>
-                    <td class="fija">25/12/2026 22:20</td>
-                    <td class="fija">25/12/2026</td>
                   </tr>
                 </tbody>
               </table>
@@ -6632,7 +8849,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 18/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -7875,7 +10091,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Sucesos desde el 05/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -8576,7 +10791,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 26/11/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -8739,32 +10953,39 @@ footer { margin: 2rem 0; }
     </p>
     <aside class="mayor" aria-label="Emergencia con mayor afectación">
       <div class="rotulo">Emergencia con mayor afectación</div>
-      <h2>Inundación por desborde de río – Mórrope</h2>
+      <h2>Lluvias intensas – Olmos</h2>
       <p class="nota">
-        Ocurrido el 06/12/2026
+        Sucesos desde el 06/12/2026
          
-        <span class="marca">Cifra por verificar</span>
       </p>
       <div class="valores">
         <div>
-          <b>392</b>
+          <b>105</b>
           Personas damnificadas
         </div>
         <div>
-          <b>1,281</b>
+          <b>1,470</b>
           Personas afectadas
         </div>
+        <div>
+          <b>40</b>
+          Viviendas inhabitables
+        </div>
+        <div>
+          <b>556</b>
+          Viviendas afectadas
+        </div>
       </div>
-      <p class="nota">Datos al 29/12/2026, según el reporte N.° 17952.</p>
+      <p class="nota">Datos al 17/12/2026, según el reporte N.° 17550.</p>
       <p>
         <strong>Su reporte</strong>
       </p>
       <ul class="reportes">
-        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17952-29DIC2026-INUNDACION-POR-DESBORDE-DE-RIO-EN-EL-DISTRITO-DE-MORROPE-LAMBAYEQUE-3.pdf" rel="noopener noreferrer">N.° 17952</a> del 29/12/2026
+        <li><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17550-17DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-OLMOS-LAMBAYEQUE-2.pdf" rel="noopener noreferrer">N.° 17550</a> del 17/12/2026
         </li>
       </ul>
       <p>
-        <a href="#e315">Ver su ficha y evolución</a>
+        <a href="#e106">Ver su ficha y evolución</a>
       </p>
       <p class="nota">Es la que tiene más personas damnificadas y afectadas en su último reporte con cifras, entre las emergencias del periodo. Cambia sola cuando otra la supera.</p>
     </aside>
@@ -8795,7 +11016,7 @@ footer { margin: 2rem 0; }
                   <strong>Inundación por desborde de río – Mórrope</strong>
                    
                 </div>
-                <div class="dato">392 damnificadas · 1,281 afectadas</div>
+                <div class="dato">12 damnificadas · 1,271 afectadas · 3 viviendas inhabitables</div>
                 <span class="nota">Datos al 29/12/2026 · Ocurrido el 06/12/2026</span>
               </a>
             </li>
@@ -9002,16 +11223,23 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 06/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
-              <b>392</b>
+              <b>12</b>
               Personas damnificadas
             </div>
             <div>
-              <b>1,281</b>
+              <b>1,271</b>
               Personas afectadas
+            </div>
+            <div>
+              <b>3</b>
+              Viviendas inhabitables
+            </div>
+            <div>
+              <b>377</b>
+              Viviendas afectadas
             </div>
           </div>
           <p class="nota">
@@ -9028,6 +11256,8 @@ footer { margin: 2rem 0; }
                     <th class="fija" scope="col">Datos al</th>
                     <th class="num" scope="col">Damnif.</th>
                     <th class="num" scope="col">Afect.</th>
+                    <th class="num" scope="col">Viv. inhab.</th>
+                    <th class="num" scope="col">Viv. afect.</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -9035,8 +11265,10 @@ footer { margin: 2rem 0; }
                     <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17952-29DIC2026-INUNDACION-POR-DESBORDE-DE-RIO-EN-EL-DISTRITO-DE-MORROPE-LAMBAYEQUE-3.pdf" rel="noopener noreferrer">N.° 17952</a></td>
                     <td class="fija">29/12/2026 07:09</td>
                     <td class="fija">29/12/2026</td>
-                    <td class="num">392</td>
-                    <td class="num">1,281</td>
+                    <td class="num">12</td>
+                    <td class="num">1,271</td>
+                    <td class="num">3</td>
+                    <td class="num">377</td>
                   </tr>
                 </tbody>
               </table>
@@ -10455,7 +12687,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 19/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -10504,13 +12735,13 @@ footer { margin: 2rem 0; }
                 <g class="franja">
                   <rect x="42" y="22" width="15.95" height="124" class="zona"></rect>
                   <line class="cursor" x1="48" x2="48" y1="52" y2="146"></line>
-                  <text x="4" y="33" text-anchor="start" class="lectura">1 (por verificar) · Rep. 17645, 19/12 23:35</text>
+                  <text x="4" y="33" text-anchor="start" class="lectura">1 · Rep. 17645, 19/12 23:35</text>
                   <text x="4" y="46" text-anchor="start" class="lectura menor">Datos al 19/12/2026</text>
                 </g>
                 <g class="franja">
                   <rect x="57.95" y="22" width="111.1" height="124" class="zona"></rect>
                   <line class="cursor" x1="67.9" x2="67.9" y1="52" y2="146"></line>
-                  <text x="4" y="33" text-anchor="start" class="lectura">1 (por verificar) · Rep. 17662, 20/12 16:30</text>
+                  <text x="4" y="33" text-anchor="start" class="lectura">1 · Rep. 17662, 20/12 16:30</text>
                   <text x="4" y="46" text-anchor="start" class="lectura menor">Datos al 20/12/2026</text>
                 </g>
                 <g class="franja">
@@ -10522,7 +12753,7 @@ footer { margin: 2rem 0; }
                 <g class="franja">
                   <rect x="271.1" y="22" width="6.89999999999998" height="124" class="zona"></rect>
                   <line class="cursor" x1="272" x2="272" y1="52" y2="146"></line>
-                  <text x="4" y="33" text-anchor="start" class="lectura">1 (por verificar) · Rep. 17907, 27/12 21:40</text>
+                  <text x="4" y="33" text-anchor="start" class="lectura">1 · Rep. 17907, 27/12 21:40</text>
                   <text x="4" y="46" text-anchor="start" class="lectura menor">Datos al 27/12/2026</text>
                 </g>
               </svg>
@@ -10555,7 +12786,7 @@ footer { margin: 2rem 0; }
                 <g class="franja">
                   <rect x="57.95" y="22" width="111.1" height="124" class="zona"></rect>
                   <line class="cursor" x1="67.9" x2="67.9" y1="52" y2="146"></line>
-                  <text x="4" y="33" text-anchor="start" class="lectura">1 (por verificar) · Rep. 17662, 20/12 16:30</text>
+                  <text x="4" y="33" text-anchor="start" class="lectura">1 · Rep. 17662, 20/12 16:30</text>
                   <text x="4" y="46" text-anchor="start" class="lectura menor">Datos al 20/12/2026</text>
                 </g>
                 <g class="franja">
@@ -11492,7 +13723,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 18/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -11646,7 +13876,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 19/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -11845,7 +14074,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 29/11/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -12323,7 +14551,6 @@ footer { margin: 2rem 0; }
       <p class="nota">
         Ocurrido el 27/12/2026
          
-        <span class="marca">Cifra por verificar</span>
       </p>
       <div class="valores">
         <div>
@@ -12570,7 +14797,6 @@ footer { margin: 2rem 0; }
           <p class="nota">
             Ocurrido el 27/12/2026
              
-            <span class="marca">Cifra por verificar</span>
           </p>
           <div class="valores">
             <div>
@@ -12640,7 +14866,7 @@ footer { margin: 2rem 0; }
                 <g class="franja">
                   <rect x="208.2" y="22" width="69.8" height="124" class="zona"></rect>
                   <line class="cursor" x1="272" x2="272" y1="52" y2="146"></line>
-                  <text x="4" y="33" text-anchor="start" class="lectura">207 (por verificar) · Rep. 17969, 29/12 13:30</text>
+                  <text x="4" y="33" text-anchor="start" class="lectura">207 · Rep. 17969, 29/12 13:30</text>
                   <text x="4" y="46" text-anchor="start" class="lectura menor">Datos al 28/12/2026 (repite los anteriores)</text>
                 </g>
               </svg>
@@ -12684,7 +14910,7 @@ footer { margin: 2rem 0; }
                 <g class="franja">
                   <rect x="128.8" y="22" width="79.4" height="124" class="zona"></rect>
                   <line class="cursor" x1="144.4" x2="144.4" y1="52" y2="146"></line>
-                  <text x="4" y="33" text-anchor="start" class="lectura">179 (por verificar) · Rep. 17928, 28/12 15:17</text>
+                  <text x="4" y="33" text-anchor="start" class="lectura">179 · Rep. 17928, 28/12 15:17</text>
                   <text x="4" y="46" text-anchor="start" class="lectura menor">Datos al 28/12/2026</text>
                 </g>
                 <g class="franja">
@@ -14616,7 +16842,7 @@ footer { margin: 2rem 0; }
     </div>
   </section>
   <footer class="nota">
-    <p>Página no oficial. Las emergencias son solo del Perú y salen de los reportes que publica INDECI; las noticias, de los medios e instituciones enlazados. Cada cifra es la del reporte más reciente y reemplaza a la anterior: puede subir o bajar. No se suman reportes ni emergencias. Ante cualquier duda, vale el reporte original enlazado.</p>
+    <p>Página no oficial. Las emergencias son solo del Perú y salen de los reportes que publica INDECI; las noticias, de los medios e instituciones enlazados. Cada cifra es la del reporte más reciente y reemplaza a la anterior: puede subir o bajar. Solo la sección Consolidado suma emergencias, sin repetir las que figuran en dos reportes. Ante cualquier duda, vale el reporte original enlazado.</p>
   </footer>
 </main><script>
 (function () {
