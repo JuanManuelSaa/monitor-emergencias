@@ -3741,7 +3741,6 @@ footer { margin: 2rem 0; }
       <h3>Cifras de fuente interna</h3>
       <p class="nota">Estas cifras provienen de una fuente interna; no son una publicación de INDECI. Están por confirmar y pueden cambiar. Cuentan los daños por la fecha del suceso y no se suman a las del cuadro anterior: son otra medición. Abra un departamento para ver el detalle.</p>
       <p class="nota">Para que se puedan comparar, la columna «Reportes de INDECI» de esta parte cuenta solo sucesos asociados a lluvias y ocurridos en el mismo periodo que la fuente interna. Por eso no siempre es igual al cuadro anterior.</p>
-      <p class="nota">Posibles causas de la diferencia: reportes que no se encontraron en el portal de INDECI, reportes que no traen cifras de personas ni viviendas, o cifras actualizadas en fechas distintas. La diferencia, por sí sola, no permite afirmar que INDECI no publicó un reporte ni cuál de las cifras es la correcta.</p>
       <details class="departamento panel">
         <summary>
           <strong>Tumbes</strong><span data-ev="lluvias inundacion colapso">: <span data-n="lluvias:60 inundacion:7 colapso:1" data-uno="suceso" data-varios="sucesos" data-cuenta>68 sucesos</span>; personas damnificadas: <span data-n="lluvias:460 inundacion:214 colapso:">674</span>; afectadas: <span data-n="lluvias:16555 inundacion:104 colapso:">16,659</span></span><span data-ninguno="lluvias inundacion colapso" hidden>: sin sucesos</span></summary>
@@ -6277,6 +6276,322 @@ footer { margin: 2rem 0; }
           </details>
         </div>
       </details>
+      <h3>¿Por qué difieren las cifras?</h3>
+      <p class="nota">Posibles causas de la diferencia: reportes que no se encontraron en el portal de INDECI, reportes que no traen cifras de personas ni viviendas, o cifras actualizadas en fechas distintas. La diferencia, por sí sola, no permite afirmar que INDECI no publicó un reporte ni cuál de las cifras es la correcta.</p>
+      <p>De dónde sale la diferencia en personas afectadas, con todos los eventos (este cuadro no cambia con el filtro):</p>
+      <div class="tabla-ancha">
+        <table class="tabla">
+          <thead>
+            <tr>
+              <th class="fija" scope="col">Departamento</th>
+              <th class="num" scope="col">Fuente interna</th>
+              <th class="num" scope="col">Reportes de INDECI</th>
+              <th class="num" scope="col">Diferencia</th>
+              <th class="num" scope="col">Sin reporte encontrado</th>
+              <th class="num" scope="col">Reporte sin cifras</th>
+              <th class="num" scope="col">Cifras distintas</th>
+              <th class="num" scope="col">Otros sucesos</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fija">Tumbes</td>
+              <td class="num">16,659</td>
+              <td class="num">6,145</td>
+              <td class="num">10,514</td>
+              <td class="num">3,798</td>
+              <td class="num">3,738</td>
+              <td class="num">2,981</td>
+              <td class="num">-3</td>
+            </tr>
+            <tr>
+              <td class="fija">Piura</td>
+              <td class="num">52,045</td>
+              <td class="num">9,303</td>
+              <td class="num">42,742</td>
+              <td class="num">38,926</td>
+              <td class="num">2,735</td>
+              <td class="num">1,581</td>
+              <td class="num">-500</td>
+            </tr>
+            <tr>
+              <td class="fija">Lambayeque</td>
+              <td class="num">14,203</td>
+              <td class="num">4,527</td>
+              <td class="num">9,676</td>
+              <td class="num">4,045</td>
+              <td class="num">5,851</td>
+              <td class="num">-220</td>
+              <td class="num">0</td>
+            </tr>
+            <tr>
+              <td class="fija">Lima</td>
+              <td class="num">1,258</td>
+              <td class="num">38</td>
+              <td class="num">1,220</td>
+              <td class="num">963</td>
+              <td class="num">0</td>
+              <td class="num">281</td>
+              <td class="num">-24</td>
+            </tr>
+            <tr>
+              <td class="fija">La Libertad</td>
+              <td class="num">1,401</td>
+              <td class="num">190</td>
+              <td class="num">1,211</td>
+              <td class="num">1,076</td>
+              <td class="num">300</td>
+              <td class="num">-165</td>
+              <td class="num">0</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">«Sin reporte encontrado»: códigos SINPAD que no aparecen en los reportes guardados del portal. «Reporte sin cifras»: el reporte existe, pero no informa personas ni viviendas. «Cifras distintas»: ambos informan, con valores diferentes. «Otros sucesos»: restan los que solo cuentan los reportes de INDECI.</p>
+      <div class="ejemplo">
+        <h4>El caso de Piura</h4>
+        <ul>
+          <li>
+            <strong>Códigos sin reporte encontrado. </strong>
+            Es la causa principal: 197 de los 258 códigos SINPAD de la fuente interna no aparecen en ningún reporte guardado. Reúnen 5,366 personas damnificadas y 38,926 afectadas, el 91 % de la diferencia. Es posible que no se hayan publicado en la web, pero también que el reporte no cite su código o que el portal no lo muestre en su listado.
+          </li>
+          <li>
+            <strong>Reportes sin cifras de daños a personas. </strong>
+            El suceso sí tiene reporte, pero este no informa personas ni viviendas. Explica 3,978 damnificadas y 2,735 afectadas.
+             Algunos reportes indican que sus formularios o empadronamientos estaban pendientes de enviar o aprobar: <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17892-27DIC2026-INUNDACION-POR-SATURACION-DE-SUELO-PARA-DRENAJE-EN-EL-DISTRITO-DE-PIURA-PIURA-18.pdf" rel="noopener noreferrer">N.° 17892</a>, <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16975-5DIC2026-INUNDACION-EN-EL-DISTRITO-DE-SULLANA-PIURA-3.pdf" rel="noopener noreferrer">N.° 16975</a>.
+          </li>
+          <li>
+            <strong>Cifras distintas. </strong>
+            El mismo código figura en ambos lados con valores diferentes. Puede deberse a que el reporte se emitió antes de terminar la evaluación: el <a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16987-5DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MARCAVELICA-PIURA-4.pdf" rel="noopener noreferrer">N.° 16987</a>, por ejemplo, dice que parte de sus formularios estaba pendiente de enviar. No siempre es menor: en algunos casos el reporte da más personas que la fuente interna.
+          </li>
+          <li>
+            <strong>Nombre del evento. </strong>
+            Un mismo suceso puede llamarse «lluvias» en la fuente interna e «inundación» o «huaico» en el reporte. No cambia los totales, pero sí lo que se ve al filtrar por evento.
+          </li>
+        </ul>
+        <p>Ejemplos de códigos encontrados y no encontrados. Son los de más personas en cada situación, no la lista completa:</p>
+        <div class="tabla-ancha">
+          <table class="tabla">
+            <thead>
+              <tr>
+                <th class="" scope="col">Situación</th>
+                <th class="" scope="col">Código SINPAD</th>
+                <th class="" scope="col">Distrito</th>
+                <th class="" scope="col">Suceso</th>
+                <th class="num" scope="col">Damnif. (interna)</th>
+                <th class="num" scope="col">Afect. (interna)</th>
+                <th class="num" scope="col">Damnif. (reporte)</th>
+                <th class="num" scope="col">Afect. (reporte)</th>
+                <th class="fija" scope="col">Reporte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="">Encontrado: coincide</td>
+                <td class="">276288</td>
+                <td class="">Sapillica</td>
+                <td class="">26/11/2026</td>
+                <td class="num">15</td>
+                <td class="num">277</td>
+                <td class="num">15</td>
+                <td class="num">277</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16904-3DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-SAPILLICA-PIURA-2.pdf" rel="noopener noreferrer">N.° 16904</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: coincide</td>
+                <td class="">277296</td>
+                <td class="">Sapillica</td>
+                <td class="">10/12/2026</td>
+                <td class="num">191</td>
+                <td class="num">—</td>
+                <td class="num">191</td>
+                <td class="num">—</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17814-24DIC2026-DESLIZAMIENTO-EN-EL-DISTRITO-DE-SAPILLICA-PIURA-10.pdf" rel="noopener noreferrer">N.° 17814</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: coincide</td>
+                <td class="">276311</td>
+                <td class="">Tambo Grande</td>
+                <td class="">26/11/2026</td>
+                <td class="num">6</td>
+                <td class="num">152</td>
+                <td class="num">6</td>
+                <td class="num">152</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17176-9DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-TAMBO-GRANDE-PIURA-2.pdf" rel="noopener noreferrer">N.° 17176</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: reporte sin cifras</td>
+                <td class="">276302, 276439, 276699</td>
+                <td class="">Piura</td>
+                <td class="">26/11/2026</td>
+                <td class="num">3,752</td>
+                <td class="num">679</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17892-27DIC2026-INUNDACION-POR-SATURACION-DE-SUELO-PARA-DRENAJE-EN-EL-DISTRITO-DE-PIURA-PIURA-18.pdf" rel="noopener noreferrer">N.° 17892</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: reporte sin cifras</td>
+                <td class="">273574</td>
+                <td class="">Veintiseis De Octubre</td>
+                <td class="">20/10/2026</td>
+                <td class="num">—</td>
+                <td class="num">956</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/10/REPORTE-COMPLEMENTARIO-N.%C2%BA-14631-20OCT2026-LLUVIAS-INTENSAS-EN-LA-REGI%C3%93N-PIURA-4.pdf" rel="noopener noreferrer">N.° 14631</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: reporte sin cifras</td>
+                <td class="">276289</td>
+                <td class="">Sullana</td>
+                <td class="">26/11/2026</td>
+                <td class="num">37</td>
+                <td class="num">434</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16975-5DIC2026-INUNDACION-EN-EL-DISTRITO-DE-SULLANA-PIURA-3.pdf" rel="noopener noreferrer">N.° 16975</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: cifras distintas</td>
+                <td class="">275883, 276314, 276720, 276935</td>
+                <td class="">Marcavelica</td>
+                <td class="">22/11/2026</td>
+                <td class="num">93</td>
+                <td class="num">1,681</td>
+                <td class="num">21</td>
+                <td class="num">393</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-16987-5DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-MARCAVELICA-PIURA-4.pdf" rel="noopener noreferrer">N.° 16987</a></td>
+              </tr>
+              <tr>
+                <td class="">Encontrado: cifras distintas</td>
+                <td class="">275669, 275838, 276257, 276389, 276964</td>
+                <td class="">Chulucanas</td>
+                <td class="">19/11/2026</td>
+                <td class="num">83</td>
+                <td class="num">1,051</td>
+                <td class="num">43</td>
+                <td class="num">571</td>
+                <td class="fija"><a href="https://portal.indeci.gob.pe/wp-content/uploads/2026/12/INFORME-DE-EMERGENCIA-N.o-2738-22DIC2026-LLUVIAS-INTENSAS-EN-EL-DISTRITO-DE-CHULUCANAS-PIURA-11.pdf" rel="noopener noreferrer">N.° 2738</a></td>
+              </tr>
+              <tr>
+                <td class="">No encontrado</td>
+                <td class="">276992</td>
+                <td class="">La Arena</td>
+                <td class="">05/12/2026</td>
+                <td class="num">5</td>
+                <td class="num">4,008</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija">No encontrado</td>
+              </tr>
+              <tr>
+                <td class="">No encontrado</td>
+                <td class="">276870</td>
+                <td class="">Veintiseis De Octubre</td>
+                <td class="">03/12/2026</td>
+                <td class="num">830</td>
+                <td class="num">3,020</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija">No encontrado</td>
+              </tr>
+              <tr>
+                <td class="">No encontrado</td>
+                <td class="">274831</td>
+                <td class="">La Huaca</td>
+                <td class="">04/11/2026</td>
+                <td class="num">32</td>
+                <td class="num">3,135</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija">No encontrado</td>
+              </tr>
+              <tr>
+                <td class="">No encontrado</td>
+                <td class="">276295</td>
+                <td class="">Veintiseis De Octubre</td>
+                <td class="">26/11/2026</td>
+                <td class="num">425</td>
+                <td class="num">1,921</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija">No encontrado</td>
+              </tr>
+              <tr>
+                <td class="">No encontrado</td>
+                <td class="">276286</td>
+                <td class="">Cura Mori</td>
+                <td class="">26/11/2026</td>
+                <td class="num">127</td>
+                <td class="num">1,462</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija">No encontrado</td>
+              </tr>
+              <tr>
+                <td class="">No encontrado</td>
+                <td class="">276918</td>
+                <td class="">San Miguel De El Faique</td>
+                <td class="">04/12/2026</td>
+                <td class="num">47</td>
+                <td class="num">1,443</td>
+                <td class="num">—</td>
+                <td class="num">—</td>
+                <td class="fija">No encontrado</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="nota">Se buscó cada código en los reportes guardados, emitidos desde el 01/10/2026. «No encontrado» describe esa búsqueda; no prueba que INDECI no lo haya publicado. Las cifras de la fuente interna están por confirmar.</p>
+      </div>
+    </article>
+    <article class="metodologia">
+      <h3>Metodología</h3>
+      <h4>Cómo se cuentan los reportes de INDECI</h4>
+      <ul>
+        <li>
+          <strong>Origen: </strong>
+          reportes preliminares y complementarios del COEN - INDECI, descargados de su portal varias veces al día. El cuadro consolidado suma los emitidos desde el 01/11/2026.
+        </li>
+        <li>
+          <strong>Una cifra por emergencia: </strong>
+          de cada emergencia vale el reporte más reciente con cifras. Reemplaza al anterior; no se le suma.
+        </li>
+        <li>
+          <strong>Sin repetir: </strong>
+          si un distrito aparece en dos reportes por el mismo suceso (mismo código SINPAD, o mismo evento y fecha), se cuenta solo el de datos más recientes.
+        </li>
+        <li>
+          <strong>Dudas: </strong>
+          lo que puede estar repetido o tener un error se suma y se marca con asterisco. Un dato no reportado (—) no se toma como cero.
+        </li>
+        <li>
+          <strong>Alcance: </strong>
+          el cuadro consolidado incluye todos los eventos, también incendios.
+        </li>
+      </ul>
+      <h4>Cómo se cuenta la fuente interna</h4>
+      <ul>
+        <li>
+          <strong>Origen: </strong>
+          un registro interno de daños asociados a lluvias, con datos al 28/12/2026. Es una foto de esa fecha: no se actualiza sola.
+        </li>
+        <li>
+          <strong>Una fila por código SINPAD: </strong>
+          cada código se cuenta una vez, en la fecha del suceso (desde el 01/10/2026), no en la de publicación.
+        </li>
+        <li>
+          <strong>Revisión: </strong>
+          se comprobó que los subtotales sean la suma de sus códigos. No se sumó un código que parece repetido. Las cifras dudosas se suman y se avisan en cada departamento.
+        </li>
+        <li>
+          <strong>Lo que mide: </strong>
+          afectaciones por suceso. Una persona afectada por dos sucesos puede contarse dos veces.
+        </li>
+      </ul>
+      <h4>Cómo se comparan</h4>
+      <p>Para la comparación, de los reportes de INDECI se toman solo los sucesos asociados a lluvias del mismo periodo. Cada código se une a un reporte si este lo cita o si coinciden distrito, evento y fecha; los casos ambiguos no se unen. Las dos mediciones nunca se suman entre sí.</p>
     </article>
     <h3>Fuentes</h3>
     <p>
